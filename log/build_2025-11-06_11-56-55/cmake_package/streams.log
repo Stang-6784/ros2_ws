@@ -1,0 +1,51 @@
+[0.014s] Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/cmake_package -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/cmake_package
+[0.212s] -- The C compiler identification is GNU 11.4.0
+[0.356s] -- The CXX compiler identification is GNU 11.4.0
+[0.373s] -- Detecting C compiler ABI info
+[0.472s] -- Detecting C compiler ABI info - done
+[0.477s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.477s] -- Detecting C compile features
+[0.478s] -- Detecting C compile features - done
+[0.483s] -- Detecting CXX compiler ABI info
+[0.569s] -- Detecting CXX compiler ABI info - done
+[0.575s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.575s] -- Detecting CXX compile features
+[0.575s] -- Detecting CXX compile features - done
+[0.584s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.727s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.842s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.924s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.924s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/stang/ros2_ws/cmake_package/include>
+[0.924s] -- Configured cppcheck exclude dirs and/or files: 
+[0.925s] -- Added test 'lint_cmake' to check CMake code style
+[0.927s] -- Added test 'uncrustify' to check C / C++ code style
+[0.927s] -- Configured uncrustify additional arguments: 
+[0.928s] -- Added test 'xmllint' to check XML markup files
+[0.930s] -- Configuring done
+[0.935s] -- Generating done
+[0.936s] -- Build files have been written to: /home/stang/ros2_ws/build/cmake_package
+[0.943s] Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/cmake_package -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/cmake_package
+[0.943s] Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/cmake_package -- -j8 -l8
+[1.003s] [ 50%] [32mBuilding CXX object CMakeFiles/my_node.dir/src/my_node.cpp.o[0m
+[1.062s] [100%] [32m[1mLinking CXX executable my_node[0m
+[1.107s] [100%] Built target my_node
+[1.119s] Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/cmake_package -- -j8 -l8
+[1.129s] Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/cmake_package
+[1.137s] -- Install configuration: ""
+[1.137s] -- Installing: /home/stang/ros2_ws/install/cmake_package/lib/cmake_package/my_node
+[1.137s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/ament_index/resource_index/package_run_dependencies/cmake_package
+[1.137s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/ament_index/resource_index/parent_prefix_path/cmake_package
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/environment/ament_prefix_path.sh
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/environment/ament_prefix_path.dsv
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/environment/path.sh
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/environment/path.dsv
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/local_setup.bash
+[1.138s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/local_setup.sh
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/local_setup.zsh
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/local_setup.dsv
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/package.dsv
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/ament_index/resource_index/packages/cmake_package
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/cmake/cmake_packageConfig.cmake
+[1.139s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/cmake/cmake_packageConfig-version.cmake
+[1.140s] -- Installing: /home/stang/ros2_ws/install/cmake_package/share/cmake_package/package.xml
+[1.143s] Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/cmake_package

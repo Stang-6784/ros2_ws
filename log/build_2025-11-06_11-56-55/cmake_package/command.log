@@ -1,0 +1,6 @@
+Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/cmake_package -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/cmake_package
+Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/cmake_package -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/cmake_package
+Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/cmake_package -- -j8 -l8
+Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/cmake_package -- -j8 -l8
+Invoking command in '/home/stang/ros2_ws/build/cmake_package': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/cmake_package
+Invoked command in '/home/stang/ros2_ws/build/cmake_package' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/cmake_package
