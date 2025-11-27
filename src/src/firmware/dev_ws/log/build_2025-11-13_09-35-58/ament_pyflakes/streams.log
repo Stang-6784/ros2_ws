@@ -1,0 +1,37 @@
+[0.587s] Invoking command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_pyflakes': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_pyflakes build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/install.log --single-version-externally-managed install_data
+[0.739s] running egg_info
+[0.740s] creating ../../../build/ament_pyflakes/ament_pyflakes.egg-info
+[0.740s] writing ../../../build/ament_pyflakes/ament_pyflakes.egg-info/PKG-INFO
+[0.741s] writing dependency_links to ../../../build/ament_pyflakes/ament_pyflakes.egg-info/dependency_links.txt
+[0.741s] writing entry points to ../../../build/ament_pyflakes/ament_pyflakes.egg-info/entry_points.txt
+[0.745s] writing requirements to ../../../build/ament_pyflakes/ament_pyflakes.egg-info/requires.txt
+[0.745s] writing top-level names to ../../../build/ament_pyflakes/ament_pyflakes.egg-info/top_level.txt
+[0.748s] writing manifest file '../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[0.749s] reading manifest file '../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[0.749s] writing manifest file '../../../build/ament_pyflakes/ament_pyflakes.egg-info/SOURCES.txt'
+[0.750s] running build
+[0.750s] running build_py
+[0.750s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build
+[0.750s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib
+[0.750s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[0.750s] copying ament_pyflakes/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[0.751s] copying ament_pyflakes/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib/ament_pyflakes
+[0.751s] running install
+[0.751s] running install_lib
+[0.751s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[0.751s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib/ament_pyflakes/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[0.752s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build/lib/ament_pyflakes/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes
+[0.752s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes/main.py to main.cpython-310.pyc
+[0.754s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes/__init__.py to __init__.cpython-310.pyc
+[0.755s] running install_data
+[0.755s] copying package.xml -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/share/ament_pyflakes
+[0.758s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/share/ament_index
+[0.760s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/share/ament_index/resource_index
+[0.760s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/share/ament_index/resource_index/packages
+[0.760s] copying resource/ament_pyflakes -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/share/ament_index/resource_index/packages
+[0.760s] running install_egg_info
+[0.760s] Copying ../../../build/ament_pyflakes/ament_pyflakes.egg-info to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages/ament_pyflakes-0.12.14-py3.10.egg-info
+[0.760s] running install_scripts
+[0.774s] Installing ament_pyflakes script to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/bin
+[0.774s] writing list of installed files to '/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/install.log'
+[0.822s] Invoked command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_pyflakes' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pyflakes/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pycodestyle/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_pyflakes build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_pyflakes/install.log --single-version-externally-managed install_data

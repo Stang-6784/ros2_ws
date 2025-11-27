@@ -1,0 +1,112 @@
+[0.508s] Invoking command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_copyright': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_copyright build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/install.log --single-version-externally-managed install_data
+[0.660s] running egg_info
+[0.660s] creating ../../../build/ament_copyright/ament_copyright.egg-info
+[0.662s] writing ../../../build/ament_copyright/ament_copyright.egg-info/PKG-INFO
+[0.663s] writing dependency_links to ../../../build/ament_copyright/ament_copyright.egg-info/dependency_links.txt
+[0.664s] writing entry points to ../../../build/ament_copyright/ament_copyright.egg-info/entry_points.txt
+[0.664s] writing requirements to ../../../build/ament_copyright/ament_copyright.egg-info/requires.txt
+[0.664s] writing top-level names to ../../../build/ament_copyright/ament_copyright.egg-info/top_level.txt
+[0.665s] writing manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[0.665s] reading manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[0.665s] writing manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[0.666s] running build
+[0.666s] running build_py
+[0.667s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build
+[0.667s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib
+[0.667s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.668s] copying ament_copyright/parser.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.668s] copying ament_copyright/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.668s] copying ament_copyright/licenses.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.669s] copying ament_copyright/pytest_marker.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.669s] copying ament_copyright/copyright_names.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.669s] copying ament_copyright/crawler.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.669s] copying ament_copyright/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright
+[0.669s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.670s] copying ament_copyright/template/mit_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.670s] copying ament_copyright/template/bsd_3clause_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.671s] copying ament_copyright/template/apache2_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.671s] copying ament_copyright/template/mit0_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.671s] copying ament_copyright/template/lgplv3_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.671s] copying ament_copyright/template/gplv3_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.673s] copying ament_copyright/template/lgplv3_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.673s] copying ament_copyright/template/bsd2_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.673s] copying ament_copyright/template/bsd_2clause_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.674s] copying ament_copyright/template/apache2_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.674s] copying ament_copyright/template/bsd2_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.674s] copying ament_copyright/template/bsd_2clause_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.675s] copying ament_copyright/template/lgplv3_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.675s] copying ament_copyright/template/bsd_3clause_header_0.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/boost1_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/mit_header_0.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/bsd_3clause_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/boost1_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/mit_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/gplv3_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.676s] copying ament_copyright/template/bsd2_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.678s] copying ament_copyright/template/boost1_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.679s] copying ament_copyright/template/mit_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.679s] copying ament_copyright/template/gplv3_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.679s] copying ament_copyright/template/mit0_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.679s] copying ament_copyright/template/mit0_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.680s] copying ament_copyright/template/bsd_3clause_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.680s] copying ament_copyright/template/bsd_2clause_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.680s] copying ament_copyright/template/apache2_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template
+[0.681s] running install
+[0.681s] running install_lib
+[0.690s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.690s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/parser.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.690s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.690s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/licenses.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.690s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.690s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.691s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.691s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.691s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.692s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.692s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.692s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.692s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.693s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.693s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header_0.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_header_0.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.694s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.697s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.697s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.698s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.699s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd2_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.700s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/boost1_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.700s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.700s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/gplv3_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.700s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.702s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/mit0_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.702s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_license.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.702s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_header.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.703s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/template/apache2_contributing.txt -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/template
+[0.703s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/pytest_marker.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.703s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/copyright_names.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.703s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/crawler.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.703s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build/lib/ament_copyright/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/parser.py to parser.cpython-310.pyc
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/main.py to main.cpython-310.pyc
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/licenses.py to licenses.cpython-310.pyc
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/pytest_marker.py to pytest_marker.cpython-310.pyc
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/copyright_names.py to copyright_names.cpython-310.pyc
+[0.703s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/crawler.py to crawler.cpython-310.pyc
+[0.804s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright/__init__.py to __init__.cpython-310.pyc
+[0.804s] running install_data
+[0.806s] copying package.xml -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/share/ament_copyright
+[0.806s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/share/ament_index
+[0.806s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/share/ament_index/resource_index
+[0.806s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/share/ament_index/resource_index/packages
+[0.806s] copying resource/ament_copyright -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/share/ament_index/resource_index/packages
+[0.806s] running install_egg_info
+[0.806s] Copying ../../../build/ament_copyright/ament_copyright.egg-info to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages/ament_copyright-0.12.14-py3.10.egg-info
+[0.806s] running install_scripts
+[0.807s] Installing ament_copyright script to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/bin
+[0.807s] writing list of installed files to '/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/install.log'
+[0.840s] Invoked command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_copyright' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_copyright build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_copyright/install.log --single-version-externally-managed install_data

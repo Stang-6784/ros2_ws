@@ -1,0 +1,37 @@
+[0.944s] Invoking command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_clang_tidy': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_clang_tidy build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/install.log --single-version-externally-managed install_data
+[1.102s] running egg_info
+[1.103s] creating ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info
+[1.103s] writing ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/PKG-INFO
+[1.104s] writing dependency_links to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/dependency_links.txt
+[1.105s] writing entry points to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/entry_points.txt
+[1.105s] writing requirements to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/requires.txt
+[1.106s] writing top-level names to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/top_level.txt
+[1.106s] writing manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.107s] reading manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.108s] writing manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.121s] running build
+[1.121s] running build_py
+[1.122s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.123s] copying ament_clang_tidy/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.123s] copying ament_clang_tidy/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.123s] running install
+[1.123s] running install_lib
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[1.123s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[1.123s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build/lib/ament_clang_tidy/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy
+[1.123s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy/main.py to main.cpython-310.pyc
+[1.123s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy/__init__.py to __init__.cpython-310.pyc
+[1.123s] running install_data
+[1.123s] copying package.xml -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/share/ament_clang_tidy
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/share/ament_index
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/share/ament_index/resource_index
+[1.123s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[1.123s] copying resource/ament_clang_tidy -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[1.123s] running install_egg_info
+[1.125s] Copying ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages/ament_clang_tidy-0.12.14-py3.10.egg-info
+[1.126s] running install_scripts
+[1.148s] Installing ament_clang_tidy script to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/bin
+[1.148s] writing list of installed files to '/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/install.log'
+[1.225s] Invoked command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_clang_tidy' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_clang_tidy/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_clang_tidy build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_clang_tidy/install.log --single-version-externally-managed install_data

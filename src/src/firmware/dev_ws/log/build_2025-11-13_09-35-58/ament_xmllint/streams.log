@@ -1,0 +1,40 @@
+[0.672s] Invoking command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_xmllint': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_xmllint build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/install.log --single-version-externally-managed install_data
+[0.829s] running egg_info
+[0.830s] creating ../../../build/ament_xmllint/ament_xmllint.egg-info
+[0.830s] writing ../../../build/ament_xmllint/ament_xmllint.egg-info/PKG-INFO
+[0.830s] writing dependency_links to ../../../build/ament_xmllint/ament_xmllint.egg-info/dependency_links.txt
+[0.830s] writing entry points to ../../../build/ament_xmllint/ament_xmllint.egg-info/entry_points.txt
+[0.830s] writing requirements to ../../../build/ament_xmllint/ament_xmllint.egg-info/requires.txt
+[0.831s] writing top-level names to ../../../build/ament_xmllint/ament_xmllint.egg-info/top_level.txt
+[0.831s] writing manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[0.832s] reading manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[0.833s] writing manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[0.938s] running build
+[0.938s] running build_py
+[0.938s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build
+[0.939s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib
+[0.939s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint
+[0.939s] copying ament_xmllint/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint
+[0.939s] copying ament_xmllint/pytest_marker.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint
+[0.939s] copying ament_xmllint/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint
+[0.941s] running install
+[0.941s] running install_lib
+[0.946s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[0.946s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint/main.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[0.947s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint/pytest_marker.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[0.948s] copying /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build/lib/ament_xmllint/__init__.py -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint
+[0.948s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/main.py to main.cpython-310.pyc
+[0.948s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/pytest_marker.py to pytest_marker.cpython-310.pyc
+[0.948s] byte-compiling /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint/__init__.py to __init__.cpython-310.pyc
+[0.949s] running install_data
+[0.949s] copying package.xml -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/share/ament_xmllint
+[0.949s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/share/ament_index
+[0.949s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/share/ament_index/resource_index
+[0.949s] creating /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/share/ament_index/resource_index/packages
+[0.949s] copying resource/ament_xmllint -> /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/share/ament_index/resource_index/packages
+[0.949s] running install_egg_info
+[0.949s] Copying ../../../build/ament_xmllint/ament_xmllint.egg-info to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages/ament_xmllint-0.12.14-py3.10.egg-info
+[0.951s] running install_scripts
+[0.967s] Installing ament_xmllint script to /home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/bin
+[0.967s] writing list of installed files to '/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/install.log'
+[1.224s] Invoked command in '/home/stang/ros2_ws/src/src/firmware/dev_ws/ament/ament_lint/ament_xmllint' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint PATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/bin:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_xmllint/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_copyright/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_pep257/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_flake8/lib/python3.10/site-packages:/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_lint/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_xmllint build --build-base /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/build install --record /home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_xmllint/install.log --single-version-externally-managed install_data

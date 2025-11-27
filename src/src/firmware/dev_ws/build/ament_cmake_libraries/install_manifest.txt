@@ -1,0 +1,17 @@
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_index/resource_index/package_run_dependencies/ament_cmake_libraries
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_index/resource_index/parent_prefix_path/ament_cmake_libraries
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/environment/ament_prefix_path.sh
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/environment/ament_prefix_path.dsv
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/environment/path.sh
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/environment/path.dsv
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/local_setup.bash
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/local_setup.sh
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/local_setup.zsh
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/local_setup.dsv
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/package.dsv
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_index/resource_index/packages/ament_cmake_libraries
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/cmake/ament_cmake_libraries-extras.cmake
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/cmake/ament_cmake_librariesConfig.cmake
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/cmake/ament_cmake_librariesConfig-version.cmake
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/package.xml
+/home/stang/ros2_ws/src/src/firmware/dev_ws/install/ament_cmake_libraries/share/ament_cmake_libraries/cmake/ament_libraries_deduplicate.cmake

@@ -1,0 +1,40 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/CMakeFiles/depender"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/CMakeFiles/depender.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/CMakeFiles/depender-complete.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-build.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-configure.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-download.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-install.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-mkdir.rule"
+		},
+		{
+			"file" : "/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_vendor_package/test/depender-prefix/src/depender-stamp/depender-patch.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"depender"
+		],
+		"name" : "depender"
+	}
+}
