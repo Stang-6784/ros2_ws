@@ -1,0 +1,39 @@
+[0.061s] Invoking command in '/home/stang/ros2_ws/src/build/microcdr': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/microcdr
+[0.113s] -- Setting build type to 'Release' as none was specified.
+[0.142s] -- The C compiler identification is GNU 11.4.0
+[0.151s] -- Detecting C compiler ABI info
+[0.834s] -- Detecting C compiler ABI info - done
+[0.841s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.841s] -- Detecting C compile features
+[0.841s] -- Detecting C compile features - done
+[0.925s] -- The CXX compiler identification is GNU 11.4.0
+[0.934s] -- Detecting CXX compiler ABI info
+[1.058s] -- Detecting CXX compiler ABI info - done
+[1.066s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.067s] -- Detecting CXX compile features
+[1.067s] -- Detecting CXX compile features - done
+[1.076s] -- Configuring done
+[1.079s] -- Generating done
+[1.080s] -- Build files have been written to: /home/stang/ros2_ws/src/build/microcdr
+[1.096s] Invoked command in '/home/stang/ros2_ws/src/build/microcdr' returned '0': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/microcdr
+[1.097s] Invoking command in '/home/stang/ros2_ws/src/build/microcdr': /usr/bin/cmake --build /home/stang/ros2_ws/src/build/microcdr -- -j12 -l12
+[1.174s] [ 12%] [34m[1mCreating directories for 'ucdr'[0m
+[1.295s] [ 25%] [34m[1mNo download step for 'ucdr'[0m
+[1.799s] [ 37%] [34m[1mNo update step for 'ucdr'[0m
+[1.813s] [ 50%] [34m[1mNo patch step for 'ucdr'[0m
+[1.814s] [ 62%] [34m[1mPerforming configure step for 'ucdr'[0m
+[1.814s] loading initial cache file /home/stang/ros2_ws/src/build/microcdr/ucdr-prefix/tmp/ucdr-cache-Release.cmake
+[1.819s] -- Configuring done
+[1.826s] -- Generating done
+[1.827s] -- Build files have been written to: /home/stang/ros2_ws/src/build/microcdr
+[1.878s] [ 75%] [34m[1mPerforming build step for 'ucdr'[0m
+[1.934s] [ 16%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/common.c.o[0m
+[1.934s] [ 33%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.o[0m
+[1.935s] [ 66%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/string.c.o[0m
+[1.935s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/basic.c.o[0m
+[1.935s] [ 50%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/array.c.o[0m
+[2.346s] [100%] [32m[1mLinking C static library libmicrocdr.a[0m
+[2.438s] [100%] Built target microcdr
+[2.468s] [34m[1mNo install step for 'ucdr'[0m
+[2.495s] [34m[1mCompleted 'ucdr'[0m
+[2.533s] Built target ucdr

@@ -1,0 +1,1 @@
+Invoking command in '/home/stang/ros2_ws/src/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/micro_ros_msgs

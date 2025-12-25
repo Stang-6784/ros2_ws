@@ -1,0 +1,260 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-296d9505ff71298df7a0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				},
+				{
+					"build" : "rosidl_typesupport_microxrcedds_test_msg__py",
+					"jsonFile" : "directory-rosidl_typesupport_microxrcedds_test_msg__py-791afb41e138e6d7db0d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_test_msg/rosidl_typesupport_microxrcedds_test_msg__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "rosidl_typesupport_microxrcedds_test_msg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rosidl_typesupport_microxrcedds_test_msg_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rosidl_typesupport_microxrcedds_test_msg_egg-43ea3ca0ffe99b49db4f.json",
+					"name" : "ament_cmake_python_build_rosidl_typesupport_microxrcedds_test_msg_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rosidl_typesupport_microxrcedds_test_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rosidl_typesupport_microxrcedds_test_msg-b4f0f9dc648082a0820e.json",
+					"name" : "ament_cmake_python_copy_rosidl_typesupport_microxrcedds_test_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg-cef182f9505923cd8108.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__cpp-a30f553ea11b17a612a0.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__py::@3b3c039035fde3142653",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__py-94a6def8f804c218a526.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_c-723a27ebafe536b29c75.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_py-ba881ea269209efa9aa6.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c-5f0d69366cc3ae507fcd.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c__pyext-a6a752434f2c43225137.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_cpp-e9f13c05943126e78be1.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c-61077dd3eea84a273a88.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c__pyext-dd0700fad8b39068d487.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_cpp-4d2cb9face9a54a7d73e.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c-a0d425f1388552adece2.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c__pyext-89e136346fb83fdc73ac.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_cpp-d0f54aaa434348735c58.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c-9d1e6d1f104c7377a809.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c__pyext-e371ab14e496927c8101.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_cpp-37d47879ce4d6dc15a31.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg__rosidl_typesupport_microxrcedds_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosidl_typesupport_microxrcedds_test_msg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosidl_typesupport_microxrcedds_test_msg_uninstall-5d7d6407ea58bd9bd999.json",
+					"name" : "rosidl_typesupport_microxrcedds_test_msg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-049cba5416abdb2684fd.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_test_msg",
+		"source" : "/home/stang/ros2_ws/src/microros_ws/src/uros/rosidl_typesupport_microxrcedds/test/msg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

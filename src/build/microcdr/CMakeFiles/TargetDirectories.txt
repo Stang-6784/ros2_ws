@@ -1,0 +1,7 @@
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/microcdr.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/edit_cache.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/rebuild_cache.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/list_install_components.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/install.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/install/local.dir
+/home/stang/ros2_ws/src/build/microcdr/CMakeFiles/install/strip.dir

@@ -1,0 +1,35 @@
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target micro_ros_utilities[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[ 30%] Built target micro_ros_utilities
+[ 50%] Built target gtest_main
+[ 70%] Built target gtest
+[35m[1mConsolidate compiler generated dependencies of target micro_ros_utilities_test[0m
+[100%] Built target micro_ros_utilities_test
+-- Install configuration: ""
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/visibility_control.h
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/string_utilities.h
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/type_utilities.h
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/lib/libmicro_ros_utilities.a
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.sh
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.dsv
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/package_run_dependencies/micro_ros_utilities
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/parent_prefix_path/micro_ros_utilities
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.sh
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.dsv
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.sh
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.dsv
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.bash
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.sh
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.zsh
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.dsv
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.dsv
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/packages/micro_ros_utilities
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig.cmake
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig-version.cmake
+-- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.xml

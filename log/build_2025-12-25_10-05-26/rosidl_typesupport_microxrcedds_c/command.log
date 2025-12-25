@@ -1,0 +1,1 @@
+Invoking command in '/home/stang/ros2_ws/build/rosidl_typesupport_microxrcedds_c': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/rosidl_typesupport_microxrcedds_c -- -j12 -l12

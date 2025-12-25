@@ -1,0 +1,13 @@
+# Target labels
+ static_type_handling
+# Source files and their labels
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/static_type_handling
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/static_type_handling.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/static_type_handling-complete.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-build.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-configure.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-download.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-install.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-mkdir.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-patch.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-stamp/static_type_handling-update.rule

@@ -1,0 +1,210 @@
+[0.089s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/micro_ros_setup -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/micro_ros_setup
+[0.298s] -- The C compiler identification is GNU 11.4.0
+[0.661s] -- The CXX compiler identification is GNU 11.4.0
+[0.674s] -- Detecting C compiler ABI info
+[0.809s] -- Detecting C compiler ABI info - done
+[0.819s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.820s] -- Detecting C compile features
+[0.820s] -- Detecting C compile features - done
+[0.823s] -- Detecting CXX compiler ABI info
+[0.952s] -- Detecting CXX compiler ABI info - done
+[0.958s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.958s] -- Detecting CXX compile features
+[0.959s] -- Detecting CXX compile features - done
+[0.997s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.271s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.766s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.007s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.063s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.067s] -- Added test 'lint_cmake' to check CMake code style
+[2.070s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.086s] -- Added test 'xmllint' to check XML markup files
+[2.089s] -- Configuring done
+[2.097s] -- Generating done
+[2.103s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_setup
+[2.161s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/micro_ros_setup -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/micro_ros_setup
+[2.162s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_setup -- -j12 -l12
+[2.215s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_setup -- -j12 -l12
+[2.243s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_setup
+[2.254s] -- Install configuration: ""
+[2.254s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/ament_index/resource_index/package_run_dependencies/micro_ros_setup
+[2.255s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/ament_index/resource_index/parent_prefix_path/micro_ros_setup
+[2.255s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/environment/ament_prefix_path.sh
+[2.255s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/environment/ament_prefix_path.dsv
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/environment/path.sh
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/environment/path.dsv
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.bash
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.sh
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.zsh
+[2.256s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.dsv
+[2.257s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv
+[2.257s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/ament_index/resource_index/packages/micro_ros_setup
+[2.258s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/cmake/micro_ros_setupConfig.cmake
+[2.258s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/cmake/micro_ros_setupConfig-version.cmake
+[2.258s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.xml
+[2.258s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config
+[2.259s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos
+[2.259s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21
+[2.259s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/board.repos
+[2.259s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/client-colcon.meta
+[2.260s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/configure.sh
+[2.261s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/flash.sh
+[2.261s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/package.xml
+[2.262s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/client_uros_packages.repos
+[2.262s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/create.sh
+[2.263s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/crazyflie21/build.sh
+[2.267s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze
+[2.267s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/board.repos
+[2.268s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/client-colcon.meta
+[2.269s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/configure.sh
+[2.269s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/flash.sh
+[2.270s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/package.xml
+[2.271s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/client_uros_packages.repos
+[2.271s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/create.sh
+[2.271s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/build.sh
+[2.272s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi
+[2.272s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/board.repos
+[2.273s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/client-colcon.meta
+[2.276s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/configure.sh
+[2.277s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/flash.sh
+[2.278s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/package.xml
+[2.280s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/client_uros_packages.repos
+[2.280s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/create.sh
+[2.280s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/build.sh
+[2.281s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg
+[2.281s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/board.repos
+[2.282s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/client-colcon.meta
+[2.282s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/configure.sh
+[2.283s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/flash.sh
+[2.284s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/package.xml
+[2.284s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/client_uros_packages.repos
+[2.285s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/create.sh
+[2.285s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/build.sh
+[2.286s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407
+[2.286s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/board.repos
+[2.287s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/client-colcon.meta
+[2.288s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/configure.sh
+[2.289s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/flash.sh
+[2.289s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/package.xml
+[2.290s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/client_uros_packages.repos
+[2.290s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/create.sh
+[2.292s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/build.sh
+[2.292s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/list_apps.sh
+[2.293s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re
+[2.293s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/board.repos
+[2.294s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/client-colcon.meta
+[2.295s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/configure.sh
+[2.296s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/flash.sh
+[2.297s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/package.xml
+[2.298s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/client_uros_packages.repos
+[2.298s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/create.sh
+[2.298s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/build.sh
+[2.299s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/dev_ros2_packages.txt
+[2.300s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/dev_uros_packages.repos
+[2.301s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32
+[2.301s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/README.md
+[2.301s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/board.repos
+[2.302s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/client-colcon.meta
+[2.302s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/configure.sh
+[2.303s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/flash.sh
+[2.304s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/package.xml
+[2.305s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/client_uros_packages.repos
+[2.305s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/create.sh
+[2.306s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/freertos/esp32/build.sh
+[2.308s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android
+[2.308s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic
+[2.308s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/client-colcon.meta
+[2.308s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/flash.sh
+[2.310s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/package.xml
+[2.311s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/client_uros_packages.repos
+[2.312s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/create.sh
+[2.314s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/generic/build.sh
+[2.314s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/dev_ros2_packages.txt
+[2.315s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/android/dev_uros_packages.repos
+[2.315s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian
+[2.316s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic
+[2.316s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/client-colcon.meta
+[2.316s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/configure.sh
+[2.317s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/flash.sh
+[2.318s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/supported_platforms
+[2.318s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/client_uros_packages.repos
+[2.319s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/create.sh
+[2.320s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/generic/build.sh
+[2.320s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/dev_ros2_packages.txt
+[2.321s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/raspbian/dev_uros_packages.repos
+[2.322s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/client_ros2_packages.txt
+[2.323s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr
+[2.323s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic
+[2.323s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/board.repos
+[2.324s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/client-colcon.meta
+[2.324s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/configure.sh
+[2.325s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/flash.sh
+[2.326s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/supported_platforms
+[2.327s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/package.xml
+[2.327s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/client_uros_packages.repos
+[2.327s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/create.sh
+[2.328s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/generic/build.sh
+[2.329s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/list_apps.sh
+[2.329s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/dev_ros2_packages.txt
+[2.331s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/zephyr/dev_uros_packages.repos
+[2.331s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed
+[2.332s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic
+[2.332s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/board.repos
+[2.332s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/flash.sh
+[2.333s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/supported_platforms
+[2.334s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/package.xml
+[2.335s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/client_uros_packages.repos
+[2.335s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/create.sh
+[2.336s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/generic/build.sh
+[2.337s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/list_apps.sh
+[2.338s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/dev_ros2_packages.txt
+[2.340s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/mbed/dev_uros_packages.repos
+[2.340s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra
+[2.341s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5
+[2.341s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/board.repos
+[2.342s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/client-colcon.meta
+[2.342s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/configure.sh
+[2.343s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/flash.sh
+[2.343s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/client_uros_packages.repos
+[2.345s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/create.sh
+[2.346s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/ra6m5/build.sh
+[2.348s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/list_apps.sh
+[2.348s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/dev_ros2_packages.txt
+[2.349s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/renesas_ra/dev_uros_packages.repos
+[2.349s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host
+[2.350s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic
+[2.350s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/client-host-colcon.meta
+[2.350s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/flash.sh
+[2.351s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/package.xml
+[2.352s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/create.sh
+[2.353s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/build.sh
+[2.353s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/generic/client_host_packages.repos
+[2.354s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/client_ros2_packages.txt
+[2.355s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/dev_ros2_packages.txt
+[2.355s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/host/dev_uros_packages.repos
+[2.356s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/agent_ros2_packages.txt
+[2.357s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/utils.sh
+[2.358s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/agent_uros_packages.repos
+[2.359s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/client_uros_packages.repos
+[2.362s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib
+[2.362s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic
+[2.363s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/demo_toolchain.cmake
+[2.364s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/client-colcon.meta
+[2.364s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/flash.sh
+[2.364s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/package.xml
+[2.365s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/client_uros_packages.repos
+[2.365s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/create.sh
+[2.365s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/generic/build.sh
+[2.366s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/dev_ros2_packages.txt
+[2.366s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/./config/generate_lib/dev_uros_packages.repos
+[2.370s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/create_ws.sh
+[2.371s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/create_agent_ws.sh
+[2.371s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/create_firmware_ws.sh
+[2.372s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/configure_firmware.sh
+[2.372s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/flash_firmware.sh
+[2.372s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/build_firmware.sh
+[2.373s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/build_agent.sh
+[2.373s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/yaml_filter.py
+[2.374s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/clean_env.sh
+[2.375s] -- Installing: /home/stang/ros2_ws/install/micro_ros_setup/lib/micro_ros_setup/component
+[2.416s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_setup

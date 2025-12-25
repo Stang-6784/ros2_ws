@@ -1,0 +1,18 @@
+{
+  "package_name": "visualization_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/ImageMarker.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarker.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarkerControl.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarkerFeedback.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarkerInit.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarkerPose.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/InteractiveMarkerUpdate.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/Marker.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/MarkerArray.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/MenuEntry.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/MeshFile.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:msg/UVCoordinate.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs:srv/GetInteractiveMarkers.srv"
+  ]
+}

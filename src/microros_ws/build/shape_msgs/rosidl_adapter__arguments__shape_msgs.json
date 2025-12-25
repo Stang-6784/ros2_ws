@@ -1,0 +1,9 @@
+{
+  "package_name": "shape_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/shape_msgs:msg/Mesh.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/shape_msgs:msg/MeshTriangle.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/shape_msgs:msg/Plane.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/shape_msgs:msg/SolidPrimitive.msg"
+  ]
+}

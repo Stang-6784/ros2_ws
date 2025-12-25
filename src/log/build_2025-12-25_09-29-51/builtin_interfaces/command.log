@@ -1,0 +1,1 @@
+Invoking command in '/home/stang/ros2_ws/src/build/builtin_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/builtin_interfaces -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/builtin_interfaces

@@ -1,0 +1,59 @@
+[0.075s] Invoking command in '/home/stang/ros2_ws/build/std_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/std_srvs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/std_srvs
+[0.097s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.261s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.263s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.266s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.295s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.794s] -- Configuring incomplete, errors occurred!
+[0.794s] See also "/home/stang/ros2_ws/build/std_srvs/CMakeFiles/CMakeOutput.log".
+[0.795s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[0.795s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name std_srvs
+[0.795s]   --arguments-file
+[0.795s]   /home/stang/ros2_ws/build/std_srvs/rosidl_adapter__arguments__std_srvs.json
+[0.795s]   --output-dir /home/stang/ros2_ws/build/std_srvs/rosidl_adapter/std_srvs
+[0.795s]   --output-file
+[0.795s]   /home/stang/ros2_ws/build/std_srvs/rosidl_adapter/std_srvs.idls) returned
+[0.795s]   error code 1:
+[0.795s] 
+[0.795s]   AttributeError processing template 'srv.idl.em'
+[0.795s] 
+[0.795s]   Traceback (most recent call last):
+[0.795s] 
+[0.795s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 51, in evaluate_template
+[0.795s]       em.BUFFERED_OPT: True,
+[0.795s] 
+[0.795s]   AttributeError: module 'em' has no attribute 'BUFFERED_OPT'
+[0.795s] 
+[0.795s]   
+[0.795s] 
+[0.795s]   During handling of the above exception, another exception occurred:
+[0.795s] 
+[0.795s]   
+[0.795s] 
+[0.795s]   Traceback (most recent call last):
+[0.795s] 
+[0.795s]     File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[0.795s]       return _run_code(code, main_globals, None,
+[0.796s]     File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[0.796s]       exec(code, run_globals)
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.796s]       sys.exit(main())
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[0.796s]       abs_idl_file = convert_to_idl(
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 24, in convert_to_idl
+[0.796s]       return convert_srv_to_idl(
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/srv/__init__.py", line 39, in convert_srv_to_idl
+[0.796s]       expand_template('srv.idl.em', data, output_file, encoding='iso-8859-1')
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 23, in expand_template
+[0.796s]       content = evaluate_template(template_name, data)
+[0.796s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 69, in evaluate_template
+[0.796s]       _interpreter.shutdown()
+[0.796s] 
+[0.796s]   AttributeError: 'NoneType' object has no attribute 'shutdown'
+[0.796s] 
+[0.796s] Call Stack (most recent call first):
+[0.796s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[0.796s]   CMakeLists.txt:21 (rosidl_generate_interfaces)
+[0.796s] 
+[0.796s] [0m
+[0.846s] Invoked command in '/home/stang/ros2_ws/build/std_srvs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/std_srvs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/std_srvs

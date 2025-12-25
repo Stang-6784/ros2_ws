@@ -1,0 +1,286 @@
+[0.059s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs
+[0.136s] -- The C compiler identification is GNU 11.4.0
+[0.204s] -- The CXX compiler identification is GNU 11.4.0
+[0.213s] -- Detecting C compiler ABI info
+[0.307s] -- Detecting C compiler ABI info - done
+[0.316s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.316s] -- Detecting C compile features
+[0.317s] -- Detecting C compile features - done
+[0.321s] -- Detecting CXX compiler ABI info
+[0.428s] -- Detecting CXX compiler ABI info - done
+[0.437s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.437s] -- Detecting CXX compile features
+[0.437s] -- Detecting CXX compile features - done
+[0.439s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.609s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.717s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.720s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.729s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.774s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.813s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.169s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.478s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.751s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.791s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.792s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.835s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.836s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.836s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.836s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.864s] -- Found PythonExtra: .so  
+[1.920s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.931s] -- Added test 'lint_cmake' to check CMake code style
+[1.939s] -- Added test 'xmllint' to check XML markup files
+[1.950s] -- Configuring done
+[2.051s] -- Generating done
+[2.073s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs
+[2.087s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs
+[2.088s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs -- -j12 -l12
+[2.151s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.182s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.183s] [  4%] Built target ament_cmake_python_copy_micro_ros_msgs
+[3.123s] running egg_info
+[3.164s] creating micro_ros_msgs.egg-info
+[3.164s] writing micro_ros_msgs.egg-info/PKG-INFO
+[3.164s] writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
+[3.164s] writing top-level names to micro_ros_msgs.egg-info/top_level.txt
+[3.164s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.164s] reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.165s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.352s] [  4%] Built target ament_cmake_python_build_micro_ros_msgs_egg
+[3.433s] [  4%] Built target micro_ros_msgs__cpp
+[3.462s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.466s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.490s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.534s] [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o[0m
+[3.545s] [ 14%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o[0m
+[3.560s] [ 17%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o[0m
+[3.817s] [ 19%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so[0m
+[3.990s] [ 19%] Built target micro_ros_msgs__rosidl_generator_c
+[4.028s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.028s] [ 23%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.086s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.493s] [ 27%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[4.520s] [ 29%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[4.668s] [ 31%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[5.487s] [ 34%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/graph__type_support.cpp.o[0m
+[5.525s] [ 36%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/node__type_support.cpp.o[0m
+[5.796s] [ 38%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/graph__type_support.c.o[0m
+[5.914s] [ 40%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/node__type_support.c.o[0m
+[5.978s] [ 42%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/entity__type_support.c.o[0m
+[5.990s] [ 44%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/graph__type_support.cpp.o[0m
+[6.002s] [ 46%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/entity__type_support.cpp.o[0m
+[6.293s] [ 48%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/node__type_support.cpp.o[0m
+[6.317s] [ 51%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[6.397s] [ 53%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/entity__type_support.cpp.o[0m
+[6.505s] [ 55%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[6.611s] [ 57%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_typesupport_introspection_c.so[0m
+[6.629s] [ 59%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[7.193s] [ 59%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c
+[7.199s] [ 61%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/graph__type_support_c.cpp.o[0m
+[7.332s] [ 63%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/entity__type_support_c.cpp.o[0m
+[7.333s] [ 65%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/node__type_support_c.cpp.o[0m
+[7.429s] [ 68%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_c.so[0m
+[8.209s] [ 68%] Built target micro_ros_msgs__rosidl_typesupport_c
+[8.814s] [ 70%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_cpp.so[0m
+[8.964s] [ 70%] Built target micro_ros_msgs__rosidl_typesupport_cpp
+[9.922s] [ 72%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[10.474s] [ 72%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+[10.566s] [ 74%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.818s] [ 74%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+[10.839s] [ 76%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[11.012s] [ 76%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp
+[11.082s] [ 76%] Built target micro_ros_msgs
+[11.126s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[12.177s] [ 78%] Built target micro_ros_msgs__py
+[12.253s] [ 80%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_graph_s.c.o[0m
+[12.274s] [ 82%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c.o[0m
+[12.290s] [ 85%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o[0m
+[12.604s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so[0m
+[12.767s] [ 87%] Built target micro_ros_msgs__rosidl_generator_py
+[12.841s] [ 89%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[12.872s] [ 91%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[12.895s] [ 93%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[13.162s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[13.185s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[13.207s] [100%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[13.283s] [100%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext
+[13.309s] [100%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c__pyext
+[13.361s] [100%] Built target micro_ros_msgs__rosidl_typesupport_c__pyext
+[13.458s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs -- -j12 -l12
+[13.458s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs
+[13.485s] -- Install configuration: ""
+[13.485s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs
+[13.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.487s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h
+[13.488s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h
+[13.488s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.c
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.c
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h
+[13.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.c
+[13.490s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h
+[13.491s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h
+[13.491s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h
+[13.491s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h
+[13.492s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h
+[13.493s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h
+[13.495s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh
+[13.500s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv
+[13.501s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so
+[13.502s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so" to ""
+[13.503s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.512s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.512s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.513s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h
+[13.513s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h
+[13.513s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h
+[13.513s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[13.513s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so
+[13.513s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[13.513s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.513s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.514s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.514s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[13.514s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h
+[13.514s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h
+[13.516s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h
+[13.517s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[13.517s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[13.517s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[13.517s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so
+[13.517s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so" to ""
+[13.517s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so
+[13.518s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so" to ""
+[13.518s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.518s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp
+[13.518s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp
+[13.518s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp
+[13.520s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp
+[13.520s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp
+[13.520s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp
+[13.528s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp
+[13.529s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp
+[13.529s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp
+[13.532s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp
+[13.532s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.532s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.532s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[13.537s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.537s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp
+[13.538s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/dds_fastrtps
+[13.539s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp
+[13.540s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp
+[13.540s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so
+[13.541s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[13.542s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[13.543s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[13.545s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[13.545s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp
+[13.546s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.cpp
+[13.546s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp
+[13.551s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp
+[13.551s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.cpp
+[13.551s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.cpp
+[13.551s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so
+[13.551s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so
+[13.552s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so" to ""
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/dependency_links.txt
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/top_level.txt
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/SOURCES.txt
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/PKG-INFO
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node_s.c
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py
+[13.552s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity_s.c
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph_s.c
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[13.553s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[13.666s] Listing '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs'...
+[13.666s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py'...
+[13.666s] Listing '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg'...
+[13.667s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py'...
+[13.667s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py'...
+[13.667s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py'...
+[13.667s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py'...
+[13.671s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[13.671s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[13.671s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[13.671s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[13.672s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[13.676s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[13.677s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so
+[13.679s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so" to ""
+[13.680s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl
+[13.683s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl
+[13.684s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl
+[13.687s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg
+[13.690s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg
+[13.690s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg
+[13.691s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs
+[13.691s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs
+[13.695s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh
+[13.695s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv
+[13.695s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh
+[13.695s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv
+[13.695s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash
+[13.696s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh
+[13.696s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh
+[13.696s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv
+[13.696s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv
+[13.697s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs
+[13.697s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake
+[13.704s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake
+[13.707s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[13.708s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[13.711s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake
+[13.713s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[13.714s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake
+[13.714s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[13.714s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake
+[13.714s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[13.715s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake
+[13.719s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake
+[13.720s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.xml
+[13.784s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/micro_ros_msgs

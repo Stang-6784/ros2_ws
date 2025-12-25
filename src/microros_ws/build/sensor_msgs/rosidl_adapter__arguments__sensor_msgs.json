@@ -1,0 +1,33 @@
+{
+  "package_name": "sensor_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/BatteryState.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/CameraInfo.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/ChannelFloat32.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/CompressedImage.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/FluidPressure.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Illuminance.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Image.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Imu.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/JointState.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Joy.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/JoyFeedback.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/JoyFeedbackArray.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/LaserEcho.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/LaserScan.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/MagneticField.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/MultiDOFJointState.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/MultiEchoLaserScan.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/NavSatFix.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/NavSatStatus.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/PointCloud.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/PointCloud2.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/PointField.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Range.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/RegionOfInterest.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/RelativeHumidity.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/Temperature.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:msg/TimeReference.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs:srv/SetCameraInfo.srv"
+  ]
+}

@@ -1,0 +1,15 @@
+[0.360s] Invoking command in '/home/stang/ros2_ws/build/microcdr': /usr/bin/cmake --build /home/stang/ros2_ws/build/microcdr -- -j12 -l12
+[1.092s] [100%] Built target microcdr
+[1.132s] Invoked command in '/home/stang/ros2_ws/build/microcdr' returned '0': /usr/bin/cmake --build /home/stang/ros2_ws/build/microcdr -- -j12 -l12
+[1.151s] Invoking command in '/home/stang/ros2_ws/build/microcdr': /usr/bin/cmake --install /home/stang/ros2_ws/build/microcdr
+[1.159s] -- Install configuration: "Release"
+[1.159s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/lib/libmicrocdr.a
+[1.160s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/include/ucdr
+[1.160s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/include/ucdr/microcdr.h
+[1.160s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/include/ucdr/visibility.h
+[1.160s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/include/ucdr/config.h
+[1.161s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrTargets.cmake
+[1.161s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrTargets-release.cmake
+[1.162s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrConfig.cmake
+[1.162s] -- Up-to-date: /home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrConfigVersion.cmake
+[1.233s] Invoked command in '/home/stang/ros2_ws/build/microcdr' returned '0': /usr/bin/cmake --install /home/stang/ros2_ws/build/microcdr

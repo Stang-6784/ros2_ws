@@ -1,0 +1,52 @@
+[0.068s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/microcdr
+[0.089s] -- Setting build type to 'Release' as none was specified.
+[0.148s] -- The C compiler identification is GNU 11.4.0
+[0.157s] -- Detecting C compiler ABI info
+[0.265s] -- Detecting C compiler ABI info - done
+[0.273s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.274s] -- Detecting C compile features
+[0.274s] -- Detecting C compile features - done
+[0.344s] -- The CXX compiler identification is GNU 11.4.0
+[0.352s] -- Detecting CXX compiler ABI info
+[0.461s] -- Detecting CXX compiler ABI info - done
+[0.468s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.468s] -- Detecting CXX compile features
+[0.469s] -- Detecting CXX compile features - done
+[0.476s] -- Configuring done
+[0.481s] -- Generating done
+[0.483s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/microcdr
+[0.488s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/microcdr
+[0.497s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/microcdr -- -j12 -l12
+[0.573s] [ 12%] [34m[1mCreating directories for 'ucdr'[0m
+[0.688s] [ 25%] [34m[1mNo download step for 'ucdr'[0m
+[0.723s] [ 37%] [34m[1mNo update step for 'ucdr'[0m
+[0.762s] [ 50%] [34m[1mNo patch step for 'ucdr'[0m
+[0.796s] [ 62%] [34m[1mPerforming configure step for 'ucdr'[0m
+[0.808s] loading initial cache file /home/stang/ros2_ws/src/microros_ws/build/microcdr/ucdr-prefix/tmp/ucdr-cache-Release.cmake
+[0.814s] -- Configuring done
+[0.819s] -- Generating done
+[0.821s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/microcdr
+[0.848s] [ 75%] [34m[1mPerforming build step for 'ucdr'[0m
+[0.914s] [ 16%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.o[0m
+[0.915s] [ 66%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/string.c.o[0m
+[0.915s] [ 66%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/basic.c.o[0m
+[0.915s] [ 66%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/common.c.o[0m
+[0.915s] [ 83%] [32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/array.c.o[0m
+[1.479s] [100%] [32m[1mLinking C static library libmicrocdr.a[0m
+[2.828s] [100%] Built target microcdr
+[2.963s] [34m[1mNo install step for 'ucdr'[0m
+[3.136s] [34m[1mCompleted 'ucdr'[0m
+[3.440s] Built target ucdr
+[3.521s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/microcdr -- -j12 -l12
+[3.522s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/microcdr
+[3.548s] -- Install configuration: "Release"
+[3.548s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/lib/libmicrocdr.a
+[3.577s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/include/ucdr
+[3.577s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/include/ucdr/microcdr.h
+[3.577s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/include/ucdr/visibility.h
+[3.579s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/include/ucdr/config.h
+[3.590s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/share/microcdr/cmake/microcdrTargets.cmake
+[3.590s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/share/microcdr/cmake/microcdrTargets-release.cmake
+[3.590s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/share/microcdr/cmake/microcdrConfig.cmake
+[3.591s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/microcdr/share/microcdr/cmake/microcdrConfigVersion.cmake
+[3.600s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/microcdr

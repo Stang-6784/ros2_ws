@@ -1,0 +1,8 @@
+/home/stang/ros2_ws/install/microcdr/lib/libmicrocdr.a
+/home/stang/ros2_ws/install/microcdr/include/ucdr/microcdr.h
+/home/stang/ros2_ws/install/microcdr/include/ucdr/visibility.h
+/home/stang/ros2_ws/install/microcdr/include/ucdr/config.h
+/home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrTargets.cmake
+/home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrTargets-release.cmake
+/home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrConfig.cmake
+/home/stang/ros2_ws/install/microcdr/share/microcdr/cmake/microcdrConfigVersion.cmake

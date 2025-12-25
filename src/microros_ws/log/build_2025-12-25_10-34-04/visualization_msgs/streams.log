@@ -1,0 +1,601 @@
+[0.030s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs
+[0.096s] -- The C compiler identification is GNU 11.4.0
+[0.156s] -- The CXX compiler identification is GNU 11.4.0
+[0.167s] -- Detecting C compiler ABI info
+[0.254s] -- Detecting C compiler ABI info - done
+[0.260s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.260s] -- Detecting C compile features
+[0.260s] -- Detecting C compile features - done
+[0.263s] -- Detecting CXX compiler ABI info
+[0.369s] -- Detecting CXX compiler ABI info - done
+[0.375s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.377s] -- Detecting CXX compile features
+[0.377s] -- Detecting CXX compile features - done
+[0.381s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.550s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.648s] -- Found builtin_interfaces: 1.2.2 (/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/share/builtin_interfaces/cmake)
+[0.685s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.692s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.701s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.713s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.728s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.742s] -- Found geometry_msgs: 4.9.0 (/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake)
+[0.766s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.776s] -- Found sensor_msgs: 4.9.0 (/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/share/sensor_msgs/cmake)
+[1.176s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.180s] -- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.182s] -- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.186s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.667s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.855s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.877s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.880s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.907s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.907s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.907s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.908s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.928s] -- Found PythonExtra: .so  
+[2.009s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[2.012s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[2.022s] -- Configuring done
+[2.126s] -- Generating done
+[2.145s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/visualization_msgs
+[2.161s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/visualization_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs
+[2.163s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/visualization_msgs -- -j12 -l12
+[2.224s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.243s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.254s] [  1%] Built target ament_cmake_python_copy_visualization_msgs
+[2.520s] running egg_info
+[2.520s] creating visualization_msgs.egg-info
+[2.521s] writing visualization_msgs.egg-info/PKG-INFO
+[2.521s] writing dependency_links to visualization_msgs.egg-info/dependency_links.txt
+[2.521s] writing top-level names to visualization_msgs.egg-info/top_level.txt
+[2.522s] writing manifest file 'visualization_msgs.egg-info/SOURCES.txt'
+[2.524s] reading manifest file 'visualization_msgs.egg-info/SOURCES.txt'
+[2.525s] writing manifest file 'visualization_msgs.egg-info/SOURCES.txt'
+[2.578s] [  1%] Built target ament_cmake_python_build_visualization_msgs_egg
+[5.646s] [  1%] Built target visualization_msgs__cpp
+[5.874s] [  2%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.874s] [  3%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.882s] [  3%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.329s] [  4%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker_pose__functions.c.o[0m
+[7.331s] [  4%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker__functions.c.o[0m
+[7.331s] [  5%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker_feedback__functions.c.o[0m
+[7.331s] [  7%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/image_marker__functions.c.o[0m
+[7.332s] [  7%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker_control__functions.c.o[0m
+[7.334s] [  8%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker_init__functions.c.o[0m
+[7.336s] [  8%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/interactive_marker_update__functions.c.o[0m
+[7.337s] [  9%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/marker_array__functions.c.o[0m
+[7.337s] [ 10%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/marker__functions.c.o[0m
+[7.708s] [ 11%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/srv/detail/get_interactive_markers__functions.c.o[0m
+[7.708s] [ 11%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/uv_coordinate__functions.c.o[0m
+[7.708s] [ 12%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/menu_entry__functions.c.o[0m
+[7.716s] [ 13%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_c.dir/rosidl_generator_c/visualization_msgs/msg/detail/mesh_file__functions.c.o[0m
+[7.782s] [ 14%] [32m[1mLinking C shared library libvisualization_msgs__rosidl_generator_c.so[0m
+[7.826s] [ 16%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker_feedback__type_support.cpp.o[0m
+[7.829s] [ 16%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker_init__type_support.cpp.o[0m
+[7.829s] [ 17%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker__type_support.cpp.o[0m
+[7.829s] [ 18%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker_pose__type_support.cpp.o[0m
+[7.829s] [ 18%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/marker__type_support.cpp.o[0m
+[7.837s] [ 19%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/image_marker__type_support.cpp.o[0m
+[7.837s] [ 19%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker_control__type_support.cpp.o[0m
+[7.837s] [ 20%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/interactive_marker_update__type_support.cpp.o[0m
+[7.838s] [ 21%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/marker_array__type_support.cpp.o[0m
+[7.858s] [ 21%] Built target visualization_msgs__rosidl_generator_c
+[8.035s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.352s] [ 24%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.352s] [ 24%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.358s] [ 25%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/menu_entry__type_support.cpp.o[0m
+[8.421s] [ 26%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/mesh_file__type_support.cpp.o[0m
+[8.434s] [ 27%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/srv/get_interactive_markers__type_support.cpp.o[0m
+[8.434s] [ 27%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/image_marker__type_support.cpp.o[0m
+[8.434s] [ 28%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/visualization_msgs/msg/uv_coordinate__type_support.cpp.o[0m
+[8.484s] [ 29%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker__type_support.cpp.o[0m
+[8.494s] [ 30%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/image_marker__type_support.cpp.o[0m
+[8.538s] [ 31%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker__type_support.cpp.o[0m
+[8.570s] [ 32%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker_control__type_support.cpp.o[0m
+[8.878s] [ 33%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.cpp.o[0m
+[8.884s] [ 33%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker_init__type_support.cpp.o[0m
+[9.030s] [ 34%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker_pose__type_support.cpp.o[0m
+[9.030s] [ 35%] [32m[1mLinking CXX shared library libvisualization_msgs__rosidl_typesupport_cpp.so[0m
+[10.019s] [ 35%] Built target visualization_msgs__rosidl_typesupport_cpp
+[10.209s] [ 36%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker_control__type_support.cpp.o[0m
+[10.728s] [ 36%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/image_marker__type_support.cpp.o[0m
+[10.751s] [ 37%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/interactive_marker_update__type_support.cpp.o[0m
+[10.752s] [ 38%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/marker__type_support.cpp.o[0m
+[10.829s] [ 39%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker__type_support.cpp.o[0m
+[10.874s] [ 39%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker_feedback__type_support.cpp.o[0m
+[10.904s] [ 40%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker_control__type_support.cpp.o[0m
+[10.926s] [ 41%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/marker_array__type_support.cpp.o[0m
+[10.968s] [ 42%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker_feedback__type_support.cpp.o[0m
+[11.032s] [ 43%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker_init__type_support.cpp.o[0m
+[11.071s] [ 44%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker_init__type_support.cpp.o[0m
+[11.188s] [ 44%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker_pose__type_support.cpp.o[0m
+[11.195s] [ 44%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/menu_entry__type_support.cpp.o[0m
+[11.207s] [ 45%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker_pose__type_support.cpp.o[0m
+[11.243s] [ 46%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/image_marker__type_support.c.o[0m
+[11.251s] [ 47%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/interactive_marker_update__type_support.cpp.o[0m
+[11.323s] [ 48%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker__type_support.c.o[0m
+[11.349s] [ 49%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/interactive_marker_update__type_support.cpp.o[0m
+[11.370s] [ 50%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/marker__type_support.cpp.o[0m
+[11.424s] [ 51%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/marker__type_support.cpp.o[0m
+[11.443s] [ 51%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker_control__type_support.c.o[0m
+[11.454s] [ 52%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/marker_array__type_support.cpp.o[0m
+[11.497s] [ 52%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/marker_array__type_support.cpp.o[0m
+[11.512s] [ 53%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.c.o[0m
+[11.530s] [ 54%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker_init__type_support.c.o[0m
+[11.558s] [ 55%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/menu_entry__type_support.cpp.o[0m
+[11.620s] [ 55%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/mesh_file__type_support.cpp.o[0m
+[11.773s] [ 56%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/msg/uv_coordinate__type_support.cpp.o[0m
+[11.796s] [ 57%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/menu_entry__type_support.cpp.o[0m
+[11.810s] [ 58%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/mesh_file__type_support.cpp.o[0m
+[11.849s] [ 59%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/visualization_msgs/srv/get_interactive_markers__type_support.cpp.o[0m
+[11.849s] [ 60%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker_pose__type_support.c.o[0m
+[11.860s] [ 61%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/interactive_marker_update__type_support.c.o[0m
+[11.934s] [ 62%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/msg/detail/uv_coordinate__type_support.cpp.o[0m
+[12.169s] [ 62%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/marker__type_support.c.o[0m
+[12.179s] [ 63%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/marker_array__type_support.c.o[0m
+[12.190s] [ 64%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/mesh_file__type_support.cpp.o[0m
+[12.191s] [ 65%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/menu_entry__type_support.c.o[0m
+[12.357s] [ 66%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/uv_coordinate__type_support.c.o[0m
+[12.362s] [ 67%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/msg/detail/mesh_file__type_support.c.o[0m
+[12.389s] [ 68%] [32m[1mLinking CXX shared library libvisualization_msgs__rosidl_typesupport_c.so[0m
+[12.397s] [ 68%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/visualization_msgs/srv/detail/get_interactive_markers__type_support.c.o[0m
+[12.412s] [ 69%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/visualization_msgs/srv/detail/get_interactive_markers__type_support.cpp.o[0m
+[12.437s] [ 70%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/msg/detail/dds_fastrtps/uv_coordinate__type_support.cpp.o[0m
+[12.439s] [ 71%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/visualization_msgs/srv/detail/dds_fastrtps/get_interactive_markers__type_support.cpp.o[0m
+[12.477s] [ 72%] [32m[1mLinking C shared library libvisualization_msgs__rosidl_typesupport_introspection_c.so[0m
+[12.515s] [ 72%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker__type_support_c.cpp.o[0m
+[12.521s] [ 73%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker_control__type_support_c.cpp.o[0m
+[12.540s] [ 73%] Built target visualization_msgs__rosidl_typesupport_c
+[12.547s] [ 74%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/image_marker__type_support_c.cpp.o[0m
+[12.568s] [ 74%] Built target visualization_msgs__rosidl_typesupport_introspection_c
+[12.583s] [ 75%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker_feedback__type_support_c.cpp.o[0m
+[12.595s] [ 76%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker_init__type_support_c.cpp.o[0m
+[12.605s] [ 77%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker_pose__type_support_c.cpp.o[0m
+[12.652s] [ 77%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/interactive_marker_update__type_support_c.cpp.o[0m
+[12.695s] [ 78%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/marker__type_support_c.cpp.o[0m
+[12.821s] [ 79%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/marker_array__type_support_c.cpp.o[0m
+[13.031s] [ 80%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/menu_entry__type_support_c.cpp.o[0m
+[13.042s] [ 81%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/mesh_file__type_support_c.cpp.o[0m
+[13.070s] [ 81%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/msg/detail/uv_coordinate__type_support_c.cpp.o[0m
+[13.077s] [ 82%] [32mBuilding CXX object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/visualization_msgs/srv/detail/get_interactive_markers__type_support_c.cpp.o[0m
+[13.263s] [ 82%] [32m[1mLinking CXX shared library libvisualization_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[13.456s] [ 82%] Built target visualization_msgs__rosidl_typesupport_fastrtps_cpp
+[13.516s] [ 83%] [32m[1mLinking CXX shared library libvisualization_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[13.516s] [ 84%] [32m[1mLinking CXX shared library libvisualization_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[13.617s] [ 84%] Built target visualization_msgs__rosidl_typesupport_fastrtps_c
+[13.660s] [ 84%] Built target visualization_msgs__rosidl_typesupport_introspection_cpp
+[13.689s] [ 84%] Built target visualization_msgs
+[13.721s] [ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.315s] [ 85%] Built target visualization_msgs__py
+[16.351s] [ 87%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_s.c.o[0m
+[16.351s] [ 87%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_control_s.c.o[0m
+[16.351s] [ 87%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_init_s.c.o[0m
+[16.352s] [ 88%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_image_marker_s.c.o[0m
+[16.352s] [ 90%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_update_s.c.o[0m
+[16.352s] [ 90%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_marker_s.c.o[0m
+[16.352s] [ 90%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_pose_s.c.o[0m
+[16.352s] [ 91%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_marker_array_s.c.o[0m
+[16.352s] [ 94%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_interactive_marker_feedback_s.c.o[0m
+[16.352s] [ 94%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_menu_entry_s.c.o[0m
+[16.352s] [ 94%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_mesh_file_s.c.o[0m
+[16.353s] [ 94%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/msg/_uv_coordinate_s.c.o[0m
+[16.494s] [ 95%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_generator_py.dir/rosidl_generator_py/visualization_msgs/srv/_get_interactive_markers_s.c.o[0m
+[16.606s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/visualization_msgs/libvisualization_msgs__rosidl_generator_py.so[0m
+[16.665s] [ 96%] Built target visualization_msgs__rosidl_generator_py
+[16.692s] [ 97%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[16.692s] [ 99%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.692s] [ 98%] [32mBuilding C object CMakeFiles/visualization_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[16.824s] [100%] [32m[1mLinking C shared library rosidl_generator_py/visualization_msgs/visualization_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.825s] [100%] [32m[1mLinking C shared library rosidl_generator_py/visualization_msgs/visualization_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.825s] [100%] [32m[1mLinking C shared library rosidl_generator_py/visualization_msgs/visualization_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.879s] [100%] Built target visualization_msgs__rosidl_typesupport_fastrtps_c__pyext
+[16.879s] [100%] Built target visualization_msgs__rosidl_typesupport_c__pyext
+[16.879s] [100%] Built target visualization_msgs__rosidl_typesupport_introspection_c__pyext
+[16.895s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/visualization_msgs -- -j12 -l12
+[16.897s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/visualization_msgs
+[16.906s] -- Install configuration: ""
+[16.910s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/ament_index/resource_index/rosidl_interfaces/visualization_msgs
+[16.910s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/rosidl_generator_c__visibility_control.h
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_pose.h
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/menu_entry.h
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/marker.h
+[16.911s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__functions.h
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__type_support.h
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__functions.c
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__functions.h
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__functions.h
+[16.912s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__type_support.h
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__struct.h
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__functions.c
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__functions.c
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__struct.h
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__struct.h
+[16.913s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.h
+[16.914s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__struct.h
+[16.914s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__functions.c
+[16.914s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__functions.c
+[16.914s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__functions.c
+[16.914s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__functions.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__type_support.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__functions.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__functions.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__struct.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__functions.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__struct.h
+[16.915s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__struct.h
+[16.916s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__functions.c
+[16.916s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__type_support.h
+[16.916s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__functions.h
+[16.917s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__type_support.h
+[16.917s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.h
+[16.917s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__functions.c
+[16.917s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__functions.h
+[16.918s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__type_support.h
+[16.918s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__functions.c
+[16.918s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__struct.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__functions.c
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__functions.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__struct.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__type_support.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__functions.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__struct.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__type_support.h
+[16.919s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__functions.c
+[16.920s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__functions.c
+[16.920s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__type_support.h
+[16.920s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__functions.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__type_support.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__type_support.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_update.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/marker_array.h
+[16.921s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/uv_coordinate.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_feedback.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_control.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/mesh_file.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/image_marker.h
+[16.922s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_init.h
+[16.923s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[16.923s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[16.925s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__functions.c
+[16.925s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__functions.h
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__struct.h
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__type_support.h
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/get_interactive_markers.h
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/library_path.sh
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/library_path.dsv
+[16.926s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_generator_c.so
+[16.927s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_generator_c.so" to ""
+[16.927s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.927s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.927s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.927s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__rosidl_typesupport_fastrtps_c.h
+[16.927s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__rosidl_typesupport_fastrtps_c.h
+[16.927s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__rosidl_typesupport_fastrtps_c.h
+[16.928s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__rosidl_typesupport_fastrtps_c.h
+[16.928s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__rosidl_typesupport_fastrtps_c.h
+[16.928s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_c.h
+[16.930s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__rosidl_typesupport_fastrtps_c.h
+[16.930s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__rosidl_typesupport_fastrtps_c.h
+[16.930s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_c.h
+[16.931s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__rosidl_typesupport_fastrtps_c.h
+[16.931s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__rosidl_typesupport_fastrtps_c.h
+[16.931s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__rosidl_typesupport_fastrtps_c.h
+[16.931s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[16.931s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[16.931s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[16.932s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__rosidl_typesupport_fastrtps_c.h
+[16.932s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_fastrtps_c.so
+[16.932s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[16.933s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.933s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_pose.hpp
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_feedback.hpp
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_init.hpp
+[16.933s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/menu_entry.hpp
+[16.934s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.934s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__struct.hpp
+[16.934s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.hpp
+[16.934s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__type_support.hpp
+[16.934s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__traits.hpp
+[16.934s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__builder.hpp
+[16.935s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__traits.hpp
+[16.935s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__traits.hpp
+[16.935s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__struct.hpp
+[16.935s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__struct.hpp
+[16.936s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__type_support.hpp
+[16.936s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__traits.hpp
+[16.936s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__type_support.hpp
+[16.936s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__builder.hpp
+[16.937s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__builder.hpp
+[16.937s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__traits.hpp
+[16.937s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__type_support.hpp
+[16.937s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__traits.hpp
+[16.937s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__builder.hpp
+[16.938s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__builder.hpp
+[16.938s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__struct.hpp
+[16.938s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__struct.hpp
+[16.938s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__builder.hpp
+[16.938s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__type_support.hpp
+[16.939s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp
+[16.939s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__traits.hpp
+[16.939s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__struct.hpp
+[16.939s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__struct.hpp
+[16.940s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__traits.hpp
+[16.940s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__type_support.hpp
+[16.942s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__builder.hpp
+[16.942s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__type_support.hpp
+[16.942s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__builder.hpp
+[16.943s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__traits.hpp
+[16.943s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__traits.hpp
+[16.943s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__struct.hpp
+[16.944s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__builder.hpp
+[16.944s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__type_support.hpp
+[16.944s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__type_support.hpp
+[16.944s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__struct.hpp
+[16.944s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__builder.hpp
+[16.945s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__builder.hpp
+[16.945s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__traits.hpp
+[16.945s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__type_support.hpp
+[16.945s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__builder.hpp
+[16.945s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__traits.hpp
+[16.946s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp
+[16.946s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__type_support.hpp
+[16.946s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__struct.hpp
+[16.946s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_control.hpp
+[16.946s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/image_marker.hpp
+[16.947s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/marker.hpp
+[16.947s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker_update.hpp
+[16.947s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/interactive_marker.hpp
+[16.947s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/mesh_file.hpp
+[16.947s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/uv_coordinate.hpp
+[16.948s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[16.948s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/get_interactive_markers.hpp
+[16.948s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[16.948s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__type_support.hpp
+[16.948s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__struct.hpp
+[16.948s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__builder.hpp
+[16.948s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__traits.hpp
+[16.949s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.949s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[16.949s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__rosidl_typesupport_fastrtps_cpp.hpp
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__rosidl_typesupport_fastrtps_cpp.hpp
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_cpp.hpp
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__rosidl_typesupport_fastrtps_cpp.hpp
+[16.949s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/dds_fastrtps
+[16.950s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__rosidl_typesupport_fastrtps_cpp.hpp
+[16.950s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__rosidl_typesupport_fastrtps_cpp.hpp
+[16.950s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[16.950s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__rosidl_typesupport_fastrtps_cpp.hpp
+[16.950s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_cpp.hpp
+[16.951s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__rosidl_typesupport_fastrtps_cpp.hpp
+[16.951s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__rosidl_typesupport_fastrtps_cpp.hpp
+[16.951s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[16.951s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[16.951s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[16.951s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/dds_fastrtps
+[16.951s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__rosidl_typesupport_fastrtps_cpp.hpp
+[16.952s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_fastrtps_cpp.so
+[16.953s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[16.953s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.953s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.954s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.954s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__type_support.c
+[16.954s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__rosidl_typesupport_introspection_c.h
+[16.954s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__type_support.c
+[16.954s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__type_support.c
+[16.955s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__rosidl_typesupport_introspection_c.h
+[16.955s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__type_support.c
+[16.955s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__type_support.c
+[16.955s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__type_support.c
+[16.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__rosidl_typesupport_introspection_c.h
+[16.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__type_support.c
+[16.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__rosidl_typesupport_introspection_c.h
+[16.983s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__type_support.c
+[16.983s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__type_support.c
+[16.983s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__rosidl_typesupport_introspection_c.h
+[16.983s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__type_support.c
+[16.983s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.c
+[16.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_c.h
+[16.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__type_support.c
+[16.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__rosidl_typesupport_introspection_c.h
+[16.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[16.990s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[16.990s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[16.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__rosidl_typesupport_introspection_c.h
+[16.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__type_support.c
+[16.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_introspection_c.so
+[16.991s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_introspection_c.so" to ""
+[16.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_c.so
+[16.991s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_c.so" to ""
+[16.992s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs
+[16.992s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg
+[16.992s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__rosidl_typesupport_introspection_cpp.hpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_cpp.hpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_control__type_support.cpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__rosidl_typesupport_introspection_cpp.hpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__type_support.cpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__rosidl_typesupport_introspection_cpp.hpp
+[16.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__rosidl_typesupport_introspection_cpp.hpp
+[16.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_init__type_support.cpp
+[16.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__rosidl_typesupport_introspection_cpp.hpp
+[16.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_pose__rosidl_typesupport_introspection_cpp.hpp
+[16.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__rosidl_typesupport_introspection_cpp.hpp
+[16.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__rosidl_typesupport_introspection_cpp.hpp
+[16.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__type_support.cpp
+[16.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/menu_entry__type_support.cpp
+[16.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__rosidl_typesupport_introspection_cpp.hpp
+[16.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__type_support.cpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__type_support.cpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__type_support.cpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker__rosidl_typesupport_introspection_cpp.hpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_update__type_support.cpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/marker__type_support.cpp
+[16.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/mesh_file__rosidl_typesupport_introspection_cpp.hpp
+[16.999s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/image_marker__type_support.cpp
+[16.999s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/msg/detail/interactive_marker_feedback__type_support.cpp
+[17.000s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv
+[17.000s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail
+[17.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__rosidl_typesupport_introspection_cpp.hpp
+[17.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/include/visualization_msgs/visualization_msgs/srv/detail/get_interactive_markers__type_support.cpp
+[17.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_introspection_cpp.so
+[17.002s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[17.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_cpp.so
+[17.002s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_typesupport_cpp.so" to ""
+[17.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/pythonpath.sh
+[17.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/pythonpath.dsv
+[17.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs-4.9.0-py3.10.egg-info
+[17.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs-4.9.0-py3.10.egg-info/dependency_links.txt
+[17.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs-4.9.0-py3.10.egg-info/top_level.txt
+[17.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs-4.9.0-py3.10.egg-info/SOURCES.txt
+[17.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs-4.9.0-py3.10.egg-info/PKG-INFO
+[17.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs
+[17.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[17.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg
+[17.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_init.py
+[17.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_image_marker.py
+[17.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_mesh_file.py
+[17.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_pose.py
+[17.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker.py
+[17.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_menu_entry_s.c
+[17.006s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_pose_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_uv_coordinate_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_init_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_mesh_file_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker_array_s.c
+[17.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_control_s.c
+[17.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_feedback.py
+[17.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker.py
+[17.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_uv_coordinate.py
+[17.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_feedback_s.c
+[17.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/__init__.py
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_image_marker_s.c
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker_s.c
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_update_s.c
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_update.py
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_control.py
+[17.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_menu_entry.py
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker_array.py
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_c.c
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv
+[17.011s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv/_get_interactive_markers_s.c
+[17.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv/__init__.py
+[17.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv/_get_interactive_markers.py
+[17.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/libvisualization_msgs__rosidl_generator_py.so
+[17.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/__init__.py
+[17.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/_visualization_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[17.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.060s] Listing '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs'...
+[17.060s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/__init__.py'...
+[17.060s] Listing '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg'...
+[17.060s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/__init__.py'...
+[17.060s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_image_marker.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_control.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_feedback.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_init.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_pose.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_interactive_marker_update.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_marker_array.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_menu_entry.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_mesh_file.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/msg/_uv_coordinate.py'...
+[17.061s] Listing '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv/__init__.py'...
+[17.061s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/srv/_get_interactive_markers.py'...
+[17.064s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.065s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.065s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.066s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.066s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.066s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/local/lib/python3.10/dist-packages/visualization_msgs/visualization_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.066s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_generator_py.so
+[17.067s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib/libvisualization_msgs__rosidl_generator_py.so" to ""
+[17.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/ImageMarker.idl
+[17.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarker.idl
+[17.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerControl.idl
+[17.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerFeedback.idl
+[17.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerInit.idl
+[17.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerPose.idl
+[17.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerUpdate.idl
+[17.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/Marker.idl
+[17.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MarkerArray.idl
+[17.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MenuEntry.idl
+[17.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MeshFile.idl
+[17.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/UVCoordinate.idl
+[17.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/srv/GetInteractiveMarkers.idl
+[17.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/ImageMarker.msg
+[17.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarker.msg
+[17.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerControl.msg
+[17.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerFeedback.msg
+[17.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerInit.msg
+[17.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerPose.msg
+[17.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/InteractiveMarkerUpdate.msg
+[17.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/Marker.msg
+[17.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MarkerArray.msg
+[17.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MenuEntry.msg
+[17.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/MeshFile.msg
+[17.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/msg/UVCoordinate.msg
+[17.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/srv/GetInteractiveMarkers.srv
+[17.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/srv/GetInteractiveMarkers_Request.msg
+[17.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/srv/GetInteractiveMarkers_Response.msg
+[17.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/ament_index/resource_index/package_run_dependencies/visualization_msgs
+[17.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/ament_index/resource_index/parent_prefix_path/visualization_msgs
+[17.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/ament_prefix_path.sh
+[17.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/ament_prefix_path.dsv
+[17.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/path.sh
+[17.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/environment/path.dsv
+[17.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/local_setup.bash
+[17.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/local_setup.sh
+[17.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/local_setup.zsh
+[17.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/local_setup.dsv
+[17.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/package.dsv
+[17.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/ament_index/resource_index/packages/visualization_msgs
+[17.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_generator_cExport.cmake
+[17.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_generator_cExport-noconfig.cmake
+[17.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[17.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_generator_cppExport.cmake
+[17.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_introspection_cExport.cmake
+[17.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_cExport.cmake
+[17.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[17.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[17.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_cppExport.cmake
+[17.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[17.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_generator_pyExport.cmake
+[17.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/export_visualization_msgs__rosidl_generator_pyExport-noconfig.cmake
+[17.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/rosidl_cmake-extras.cmake
+[17.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgsConfig.cmake
+[17.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/cmake/visualization_msgsConfig-version.cmake
+[17.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/share/visualization_msgs/package.xml
+[17.088s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/visualization_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/visualization_msgs

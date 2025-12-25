@@ -1,0 +1,16 @@
+[0.060s] Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-XRCE-DDS-Client -DUCLIENT_ISOLATED_INSTALL=OFF -DUCLIENT_SUPERBUILD=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/microxrcedds_client
+[0.178s] -- The C compiler identification is GNU 11.4.0
+[0.192s] -- Detecting C compiler ABI info
+[0.560s] -- Detecting C compiler ABI info - done
+[0.565s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.565s] -- Detecting C compile features
+[0.565s] -- Detecting C compile features - done
+[0.566s] -- Setting build type to 'Release' as none was specified.
+[0.573s] -- Looking for pthread.h
+[0.743s] -- Looking for pthread.h - found
+[0.743s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.845s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.846s] -- Found Threads: TRUE  
+[0.871s] -- Configuring done
+[0.914s] -- Generating done
+[0.916s] -- Build files have been written to: /home/stang/ros2_ws/build/microxrcedds_client

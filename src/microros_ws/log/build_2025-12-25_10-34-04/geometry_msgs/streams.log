@@ -1,0 +1,1129 @@
+[0.052s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/geometry_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs
+[0.130s] -- The C compiler identification is GNU 11.4.0
+[0.215s] -- The CXX compiler identification is GNU 11.4.0
+[0.224s] -- Detecting C compiler ABI info
+[0.333s] -- Detecting C compiler ABI info - done
+[0.339s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.341s] -- Detecting C compile features
+[0.341s] -- Detecting C compile features - done
+[0.343s] -- Detecting CXX compiler ABI info
+[0.461s] -- Detecting CXX compiler ABI info - done
+[0.469s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.470s] -- Detecting CXX compile features
+[0.470s] -- Detecting CXX compile features - done
+[0.474s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.659s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.780s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.785s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.793s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.837s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.874s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/src/microros_ws/install/std_msgs/share/std_msgs/cmake)
+[1.366s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.370s] -- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.373s] -- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.376s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.645s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.017s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.041s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.044s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.082s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.082s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.082s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.082s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.104s] -- Found PythonExtra: .so  
+[2.168s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[2.168s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[2.181s] -- Configuring done
+[2.324s] -- Generating done
+[2.350s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/geometry_msgs
+[2.367s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/geometry_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs
+[2.371s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/geometry_msgs -- -j12 -l12
+[2.470s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.367s] [  0%] Built target geometry_msgs__cpp
+[6.402s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.498s] [  1%] Built target ament_cmake_python_copy_geometry_msgs
+[6.557s] [  2%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.848s] [  2%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/accel__type_support.cpp.o[0m
+[9.854s] [  2%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/accel_stamped__type_support.cpp.o[0m
+[10.476s] [  3%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/point32__type_support.cpp.o[0m
+[10.484s] [  3%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/point_stamped__type_support.cpp.o[0m
+[11.166s] [  3%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/polygon__type_support.cpp.o[0m
+[11.222s] [  4%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/polygon_instance__type_support.cpp.o[0m
+[11.985s] [  4%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.cpp.o[0m
+[12.051s] [  4%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/polygon_stamped__type_support.cpp.o[0m
+[12.667s] [  5%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose__type_support.cpp.o[0m
+[12.866s] [  5%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose2_d__type_support.cpp.o[0m
+[13.223s] [  5%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/accel__functions.c.o[0m
+[13.271s] [  5%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/accel_stamped__functions.c.o[0m
+[13.291s] [  5%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose_array__type_support.cpp.o[0m
+[13.312s] [  6%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/accel_with_covariance__functions.c.o[0m
+[13.360s] [  6%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/accel_with_covariance_stamped__functions.c.o[0m
+[13.417s] [  6%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/inertia__functions.c.o[0m
+[13.483s] [  7%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/inertia_stamped__functions.c.o[0m
+[13.504s] [  7%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/point__type_support.cpp.o[0m
+[13.545s] [  7%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/point__functions.c.o[0m
+[13.575s] [  7%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/point32__functions.c.o[0m
+[13.625s] [  7%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose_with_covariance__type_support.cpp.o[0m
+[13.662s] [  8%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/point_stamped__functions.c.o[0m
+[13.740s] [  8%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/polygon__functions.c.o[0m
+[13.817s] [  9%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/polygon_instance__functions.c.o[0m
+[13.895s] [  9%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/polygon_instance_stamped__functions.c.o[0m
+[13.973s] [  9%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/polygon_stamped__functions.c.o[0m
+[13.977s] [ 10%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose_stamped__type_support.cpp.o[0m
+[14.030s] [ 11%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/inertia_stamped__type_support.cpp.o[0m
+[14.063s] [ 11%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose2_d__functions.c.o[0m
+[14.151s] [ 12%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose__functions.c.o[0m
+[14.249s] [ 12%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose_array__functions.c.o[0m
+[14.305s] [ 13%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/quaternion__type_support.cpp.o[0m
+[14.399s] [ 14%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose_stamped__functions.c.o[0m
+[14.480s] [ 14%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose_with_covariance__functions.c.o[0m
+[14.543s] [ 14%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/quaternion_stamped__type_support.cpp.o[0m
+[14.551s] [ 15%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/transform__type_support.cpp.o[0m
+[14.601s] [ 16%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/quaternion__functions.c.o[0m
+[14.601s] [ 16%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/pose_with_covariance_stamped__functions.c.o[0m
+[14.638s] [ 16%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.cpp.o[0m
+[14.699s] [ 16%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/quaternion_stamped__functions.c.o[0m
+[14.781s] [ 16%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/transform__functions.c.o[0m
+[14.869s] [ 17%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/transform_stamped__functions.c.o[0m
+[14.916s] [ 17%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/twist__functions.c.o[0m
+[15.040s] [ 18%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/twist_stamped__functions.c.o[0m
+[15.077s] [ 18%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/inertia__type_support.cpp.o[0m
+[15.086s] [ 18%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/twist_with_covariance__functions.c.o[0m
+[15.148s] [ 18%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/twist_with_covariance_stamped__functions.c.o[0m
+[15.154s] [ 18%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.cpp.o[0m
+[15.204s] [ 18%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/transform_stamped__type_support.cpp.o[0m
+[15.218s] [ 18%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/vector3_stamped__functions.c.o[0m
+[15.230s] [ 19%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/accel_with_covariance__type_support.cpp.o[0m
+[15.269s] [ 20%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/wrench__functions.c.o[0m
+[15.343s] [ 20%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/velocity_stamped__functions.c.o[0m
+[15.385s] [ 21%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/vector3__functions.c.o[0m
+[15.443s] [ 21%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_c.dir/rosidl_generator_c/geometry_msgs/msg/detail/wrench_stamped__functions.c.o[0m
+[15.538s] [ 21%] [32m[1mLinking C shared library libgeometry_msgs__rosidl_generator_c.so[0m
+[15.709s] [ 21%] Built target geometry_msgs__rosidl_generator_c
+[15.735s] [ 22%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/vector3__type_support.cpp.o[0m
+[15.746s] [ 22%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/twist_with_covariance__type_support.cpp.o[0m
+[15.753s] [ 22%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.cpp.o[0m
+[15.826s] [ 23%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/twist_stamped__type_support.cpp.o[0m
+[15.899s] [ 23%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/twist__type_support.cpp.o[0m
+[16.075s] running egg_info
+[16.076s] creating geometry_msgs.egg-info
+[16.076s] writing geometry_msgs.egg-info/PKG-INFO
+[16.077s] writing dependency_links to geometry_msgs.egg-info/dependency_links.txt
+[16.078s] writing top-level names to geometry_msgs.egg-info/top_level.txt
+[16.078s] writing manifest file 'geometry_msgs.egg-info/SOURCES.txt'
+[16.082s] reading manifest file 'geometry_msgs.egg-info/SOURCES.txt'
+[16.085s] writing manifest file 'geometry_msgs.egg-info/SOURCES.txt'
+[16.162s] [ 23%] Built target ament_cmake_python_build_geometry_msgs_egg
+[16.205s] [ 24%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[16.394s] [ 24%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/velocity_stamped__type_support.cpp.o[0m
+[16.410s] [ 25%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/wrench__type_support.cpp.o[0m
+[16.461s] [ 25%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/wrench_stamped__type_support.cpp.o[0m
+[16.545s] [ 25%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/geometry_msgs/msg/detail/vector3_stamped__type_support.cpp.o[0m
+[17.106s] [ 26%] [32m[1mLinking CXX shared library libgeometry_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[17.267s] [ 26%] Built target geometry_msgs__rosidl_typesupport_introspection_cpp
+[17.288s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[18.061s] [ 27%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/accel_stamped__type_support.cpp.o[0m
+[18.062s] [ 27%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/accel__type_support.cpp.o[0m
+[18.100s] [ 27%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/point__type_support.cpp.o[0m
+[18.101s] [ 27%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/point32__type_support.cpp.o[0m
+[18.139s] [ 28%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/polygon__type_support.cpp.o[0m
+[18.140s] [ 28%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/polygon_instance__type_support.cpp.o[0m
+[18.180s] [ 28%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/polygon_instance_stamped__type_support.cpp.o[0m
+[18.185s] [ 28%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/polygon_stamped__type_support.cpp.o[0m
+[18.219s] [ 29%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose__type_support.cpp.o[0m
+[18.224s] [ 29%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose2_d__type_support.cpp.o[0m
+[18.258s] [ 29%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose_array__type_support.cpp.o[0m
+[18.265s] [ 30%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose_stamped__type_support.cpp.o[0m
+[18.304s] [ 30%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose_with_covariance__type_support.cpp.o[0m
+[18.342s] [ 31%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/quaternion__type_support.cpp.o[0m
+[18.386s] [ 31%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/quaternion_stamped__type_support.cpp.o[0m
+[18.429s] [ 31%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/transform__type_support.cpp.o[0m
+[18.475s] [ 32%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/transform_stamped__type_support.cpp.o[0m
+[18.513s] [ 32%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/twist__type_support.cpp.o[0m
+[18.554s] [ 33%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/pose_with_covariance_stamped__type_support.cpp.o[0m
+[18.555s] [ 33%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/twist_stamped__type_support.cpp.o[0m
+[18.599s] [ 33%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/twist_with_covariance__type_support.cpp.o[0m
+[18.602s] [ 33%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/twist_with_covariance_stamped__type_support.cpp.o[0m
+[18.646s] [ 34%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/point_stamped__type_support.cpp.o[0m
+[18.647s] [ 35%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/vector3__type_support.cpp.o[0m
+[18.691s] [ 36%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/wrench__type_support.cpp.o[0m
+[18.691s] [ 36%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/velocity_stamped__type_support.cpp.o[0m
+[18.733s] [ 36%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/wrench_stamped__type_support.cpp.o[0m
+[18.735s] [ 36%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/vector3_stamped__type_support.cpp.o[0m
+[18.779s] [ 37%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/inertia_stamped__type_support.cpp.o[0m
+[18.780s] [ 37%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/inertia__type_support.cpp.o[0m
+[18.820s] [ 37%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/accel_with_covariance_stamped__type_support.cpp.o[0m
+[18.822s] [ 38%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/geometry_msgs/msg/accel_with_covariance__type_support.cpp.o[0m
+[18.864s] [ 38%] [32m[1mLinking CXX shared library libgeometry_msgs__rosidl_typesupport_c.so[0m
+[18.925s] [ 38%] Built target geometry_msgs__rosidl_typesupport_c
+[18.939s] [ 39%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[19.403s] [ 39%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/accel__type_support.c.o[0m
+[19.403s] [ 40%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/accel_with_covariance__type_support.c.o[0m
+[19.403s] [ 40%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.c.o[0m
+[19.404s] [ 40%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/accel_stamped__type_support.c.o[0m
+[19.453s] [ 40%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/point_stamped__type_support.c.o[0m
+[19.454s] [ 41%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/point32__type_support.c.o[0m
+[19.457s] [ 41%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/polygon__type_support.c.o[0m
+[19.457s] [ 42%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/polygon_instance__type_support.c.o[0m
+[19.511s] [ 42%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/polygon_stamped__type_support.c.o[0m
+[19.512s] [ 42%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.c.o[0m
+[19.514s] [ 42%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose2_d__type_support.c.o[0m
+[19.527s] [ 43%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose_array__type_support.c.o[0m
+[19.566s] [ 43%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose_stamped__type_support.c.o[0m
+[19.569s] [ 43%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/point__type_support.c.o[0m
+[19.569s] [ 44%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose__type_support.c.o[0m
+[19.576s] [ 44%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/inertia_stamped__type_support.c.o[0m
+[19.587s] [ 45%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/inertia__type_support.c.o[0m
+[19.601s] [ 45%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/quaternion__type_support.c.o[0m
+[19.647s] [ 45%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/quaternion_stamped__type_support.c.o[0m
+[19.648s] [ 46%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/transform__type_support.c.o[0m
+[19.670s] [ 47%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.c.o[0m
+[19.670s] [ 47%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/twist__type_support.c.o[0m
+[19.683s] [ 48%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/twist_stamped__type_support.c.o[0m
+[19.699s] [ 48%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/twist_with_covariance__type_support.c.o[0m
+[19.739s] [ 48%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.c.o[0m
+[19.769s] [ 49%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/vector3__type_support.c.o[0m
+[19.774s] [ 49%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/transform_stamped__type_support.c.o[0m
+[19.777s] [ 49%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/vector3_stamped__type_support.c.o[0m
+[19.789s] [ 50%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/velocity_stamped__type_support.c.o[0m
+[19.819s] [ 50%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/wrench_stamped__type_support.c.o[0m
+[19.836s] [ 50%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/wrench__type_support.c.o[0m
+[19.866s] [ 50%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/geometry_msgs/msg/detail/pose_with_covariance__type_support.c.o[0m
+[19.927s] [ 51%] [32m[1mLinking C shared library libgeometry_msgs__rosidl_typesupport_introspection_c.so[0m
+[20.001s] [ 51%] Built target geometry_msgs__rosidl_typesupport_introspection_c
+[20.021s] [ 51%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[20.025s] [ 52%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[21.537s] [ 52%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/accel__type_support_c.cpp.o[0m
+[21.541s] [ 52%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/accel_stamped__type_support_c.cpp.o[0m
+[21.546s] [ 53%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/accel_with_covariance__type_support_c.cpp.o[0m
+[21.552s] [ 53%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/inertia__type_support_c.cpp.o[0m
+[21.556s] [ 53%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support_c.cpp.o[0m
+[21.558s] [ 54%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/inertia_stamped__type_support_c.cpp.o[0m
+[22.038s] [ 54%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/polygon__type_support_c.cpp.o[0m
+[22.078s] [ 55%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/polygon_instance__type_support_c.cpp.o[0m
+[22.078s] [ 55%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/point_stamped__type_support_c.cpp.o[0m
+[22.078s] [ 56%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/point32__type_support_c.cpp.o[0m
+[22.092s] [ 56%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/polygon_instance_stamped__type_support_c.cpp.o[0m
+[22.148s] [ 56%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/polygon_stamped__type_support_c.cpp.o[0m
+[22.298s] [ 57%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/accel__type_support.cpp.o[0m
+[22.601s] [ 57%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/accel_stamped__type_support.cpp.o[0m
+[22.602s] [ 57%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose2_d__type_support_c.cpp.o[0m
+[22.605s] [ 57%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose_array__type_support_c.cpp.o[0m
+[22.607s] [ 58%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose__type_support_c.cpp.o[0m
+[22.608s] [ 58%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/point__type_support_c.cpp.o[0m
+[22.616s] [ 59%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/accel_with_covariance__type_support.cpp.o[0m
+[22.699s] [ 60%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose_stamped__type_support_c.cpp.o[0m
+[22.758s] [ 60%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/accel_with_covariance_stamped__type_support.cpp.o[0m
+[22.799s] [ 60%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose_with_covariance__type_support_c.cpp.o[0m
+[22.804s] [ 60%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/inertia__type_support.cpp.o[0m
+[23.070s] [ 60%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support_c.cpp.o[0m
+[23.071s] [ 61%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/inertia_stamped__type_support.cpp.o[0m
+[23.287s] [ 62%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/quaternion__type_support_c.cpp.o[0m
+[23.302s] [ 62%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/quaternion_stamped__type_support_c.cpp.o[0m
+[23.327s] [ 63%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/transform__type_support_c.cpp.o[0m
+[23.339s] [ 63%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/point__type_support.cpp.o[0m
+[23.389s] [ 63%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/point32__type_support.cpp.o[0m
+[23.417s] [ 63%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/transform_stamped__type_support_c.cpp.o[0m
+[23.428s] [ 63%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/twist__type_support_c.cpp.o[0m
+[23.560s] [ 64%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/twist_stamped__type_support_c.cpp.o[0m
+[23.597s] [ 64%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/twist_with_covariance__type_support_c.cpp.o[0m
+[23.718s] [ 64%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support_c.cpp.o[0m
+[23.748s] [ 65%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/point_stamped__type_support.cpp.o[0m
+[23.931s] [ 65%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/polygon__type_support.cpp.o[0m
+[23.963s] [ 66%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/vector3__type_support_c.cpp.o[0m
+[24.045s] [ 66%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/vector3_stamped__type_support_c.cpp.o[0m
+[24.055s] [ 66%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/polygon_instance__type_support.cpp.o[0m
+[24.176s] [ 67%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/polygon_instance_stamped__type_support.cpp.o[0m
+[24.208s] [ 67%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/velocity_stamped__type_support_c.cpp.o[0m
+[24.264s] [ 68%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/wrench__type_support_c.cpp.o[0m
+[24.274s] [ 68%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/polygon_stamped__type_support.cpp.o[0m
+[24.323s] [ 69%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose__type_support.cpp.o[0m
+[24.645s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose_stamped__type_support.cpp.o[0m
+[24.666s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/accel__type_support.cpp.o[0m
+[24.685s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/accel_stamped__type_support.cpp.o[0m
+[24.698s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose_with_covariance__type_support.cpp.o[0m
+[24.757s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/geometry_msgs/msg/detail/wrench_stamped__type_support_c.cpp.o[0m
+[24.782s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose_array__type_support.cpp.o[0m
+[24.857s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose2_d__type_support.cpp.o[0m
+[25.136s] [ 70%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/pose_with_covariance_stamped__type_support.cpp.o[0m
+[25.181s] [ 71%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/quaternion__type_support.cpp.o[0m
+[25.256s] [ 71%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/point__type_support.cpp.o[0m
+[25.281s] [ 72%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/inertia_stamped__type_support.cpp.o[0m
+[25.356s] [ 72%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/transform__type_support.cpp.o[0m
+[25.398s] [ 72%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/quaternion_stamped__type_support.cpp.o[0m
+[25.403s] [ 73%] [32m[1mLinking CXX shared library libgeometry_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[25.587s] [ 74%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/transform_stamped__type_support.cpp.o[0m
+[25.601s] [ 74%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/twist__type_support.cpp.o[0m
+[25.643s] [ 74%] Built target geometry_msgs__rosidl_typesupport_fastrtps_c
+[25.680s] [ 74%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/polygon__type_support.cpp.o[0m
+[25.810s] [ 74%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/twist_stamped__type_support.cpp.o[0m
+[25.907s] [ 75%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/polygon_instance__type_support.cpp.o[0m
+[25.972s] [ 76%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/point_stamped__type_support.cpp.o[0m
+[26.021s] [ 76%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/twist_with_covariance_stamped__type_support.cpp.o[0m
+[26.036s] [ 77%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/twist_with_covariance__type_support.cpp.o[0m
+[26.361s] [ 78%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose__type_support.cpp.o[0m
+[26.371s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/vector3__type_support.cpp.o[0m
+[26.420s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/vector3_stamped__type_support.cpp.o[0m
+[26.454s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/velocity_stamped__type_support.cpp.o[0m
+[26.498s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/polygon_stamped__type_support.cpp.o[0m
+[26.532s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/polygon_instance_stamped__type_support.cpp.o[0m
+[26.569s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/point32__type_support.cpp.o[0m
+[26.805s] [ 79%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/wrench_stamped__type_support.cpp.o[0m
+[26.813s] [ 80%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/geometry_msgs/msg/wrench__type_support.cpp.o[0m
+[26.946s] [ 81%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose_stamped__type_support.cpp.o[0m
+[27.062s] [ 81%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose_with_covariance__type_support.cpp.o[0m
+[27.094s] [ 81%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose_with_covariance_stamped__type_support.cpp.o[0m
+[27.260s] [ 81%] [32m[1mLinking CXX shared library libgeometry_msgs__rosidl_typesupport_cpp.so[0m
+[27.295s] [ 81%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/quaternion_stamped__type_support.cpp.o[0m
+[27.420s] [ 81%] Built target geometry_msgs__rosidl_typesupport_cpp
+[27.604s] [ 82%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/transform_stamped__type_support.cpp.o[0m
+[27.697s] [ 82%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/twist__type_support.cpp.o[0m
+[27.721s] [ 83%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/twist_stamped__type_support.cpp.o[0m
+[27.974s] [ 83%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/twist_with_covariance__type_support.cpp.o[0m
+[28.182s] [ 83%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/twist_with_covariance_stamped__type_support.cpp.o[0m
+[28.282s] [ 84%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/vector3__type_support.cpp.o[0m
+[28.282s] [ 84%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/vector3_stamped__type_support.cpp.o[0m
+[28.541s] [ 84%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/velocity_stamped__type_support.cpp.o[0m
+[28.557s] [ 85%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/wrench__type_support.cpp.o[0m
+[28.767s] [ 85%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/transform__type_support.cpp.o[0m
+[28.821s] [ 85%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/wrench_stamped__type_support.cpp.o[0m
+[28.844s] [ 86%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/quaternion__type_support.cpp.o[0m
+[29.081s] [ 86%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose_array__type_support.cpp.o[0m
+[29.090s] [ 86%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o[0m
+[29.266s] [ 86%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/inertia__type_support.cpp.o[0m
+[29.323s] [ 86%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/accel_with_covariance_stamped__type_support.cpp.o[0m
+[29.356s] [ 87%] [32mBuilding CXX object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/geometry_msgs/msg/detail/dds_fastrtps/accel_with_covariance__type_support.cpp.o[0m
+[29.858s] [ 87%] [32m[1mLinking CXX shared library libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[29.996s] [ 87%] Built target geometry_msgs__rosidl_typesupport_fastrtps_cpp
+[30.032s] [ 87%] Built target geometry_msgs
+[30.064s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[33.246s] [ 87%] Built target geometry_msgs__py
+[33.278s] [ 88%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_accel_s.c.o[0m
+[33.278s] [ 88%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_accel_stamped_s.c.o[0m
+[33.278s] [ 88%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_accel_with_covariance_s.c.o[0m
+[33.381s] [ 89%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_polygon_instance_stamped_s.c.o[0m
+[33.386s] [ 89%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_polygon_stamped_s.c.o[0m
+[33.391s] [ 89%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose_s.c.o[0m
+[33.492s] [ 90%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose_array_s.c.o[0m
+[33.492s] [ 90%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose2_d_s.c.o[0m
+[33.494s] [ 90%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose_stamped_s.c.o[0m
+[33.599s] [ 91%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose_with_covariance_s.c.o[0m
+[33.599s] [ 91%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_pose_with_covariance_stamped_s.c.o[0m
+[33.605s] [ 92%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_quaternion_s.c.o[0m
+[33.704s] [ 92%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_quaternion_stamped_s.c.o[0m
+[33.704s] [ 92%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_polygon_instance_s.c.o[0m
+[33.723s] [ 93%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_transform_stamped_s.c.o[0m
+[33.802s] [ 93%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_twist_s.c.o[0m
+[33.856s] [ 94%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_twist_with_covariance_s.c.o[0m
+[33.903s] [ 94%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_twist_with_covariance_stamped_s.c.o[0m
+[33.960s] [ 94%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_vector3_s.c.o[0m
+[34.006s] [ 95%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_vector3_stamped_s.c.o[0m
+[34.061s] [ 95%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_velocity_stamped_s.c.o[0m
+[34.104s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_wrench_s.c.o[0m
+[34.175s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_wrench_stamped_s.c.o[0m
+[34.204s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_twist_stamped_s.c.o[0m
+[34.278s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_transform_s.c.o[0m
+[34.306s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_polygon_s.c.o[0m
+[34.377s] [ 96%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_point_s.c.o[0m
+[34.378s] [ 97%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_point_stamped_s.c.o[0m
+[34.378s] [ 97%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_point32_s.c.o[0m
+[34.379s] [ 98%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_inertia_stamped_s.c.o[0m
+[34.413s] [ 98%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_inertia_s.c.o[0m
+[34.491s] [ 99%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_generator_py.dir/rosidl_generator_py/geometry_msgs/msg/_accel_with_covariance_stamped_s.c.o[0m
+[34.591s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/geometry_msgs/libgeometry_msgs__rosidl_generator_py.so[0m
+[34.652s] [ 99%] Built target geometry_msgs__rosidl_generator_py
+[34.681s] [ 99%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[34.681s] [100%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[34.681s] [100%] [32mBuilding C object CMakeFiles/geometry_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[34.872s] [100%] [32m[1mLinking C shared library rosidl_generator_py/geometry_msgs/geometry_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[34.879s] [100%] [32m[1mLinking C shared library rosidl_generator_py/geometry_msgs/geometry_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[34.882s] [100%] [32m[1mLinking C shared library rosidl_generator_py/geometry_msgs/geometry_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[34.925s] [100%] Built target geometry_msgs__rosidl_typesupport_c__pyext
+[34.933s] [100%] Built target geometry_msgs__rosidl_typesupport_introspection_c__pyext
+[34.934s] [100%] Built target geometry_msgs__rosidl_typesupport_fastrtps_c__pyext
+[34.956s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/geometry_msgs -- -j12 -l12
+[34.959s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/geometry_msgs
+[34.968s] -- Install configuration: ""
+[34.969s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/ament_index/resource_index/rosidl_interfaces/geometry_msgs
+[34.969s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[34.969s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[34.969s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/rosidl_generator_c__visibility_control.h
+[34.969s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/wrench_stamped.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_stamped.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/quaternion_stamped.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point32.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_instance.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/vector3_stamped.h
+[34.970s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_instance_stamped.h
+[34.971s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_with_covariance.h
+[34.971s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_with_covariance_stamped.h
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_with_covariance_stamped.h
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__type_support.h
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.h
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__functions.c
+[34.972s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__functions.h
+[34.973s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__functions.c
+[34.973s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__type_support.h
+[34.973s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__struct.h
+[34.973s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__struct.h
+[34.973s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__functions.c
+[34.974s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__struct.h
+[34.974s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__struct.h
+[34.974s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__functions.c
+[34.974s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.h
+[34.974s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__type_support.h
+[34.975s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__functions.h
+[34.975s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__struct.h
+[34.975s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__functions.c
+[34.975s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__type_support.h
+[34.975s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__functions.c
+[34.976s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__type_support.h
+[34.976s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__struct.h
+[34.976s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__type_support.h
+[34.976s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__functions.c
+[34.977s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__functions.c
+[34.977s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__functions.h
+[34.977s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__functions.c
+[34.978s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__struct.h
+[34.978s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__struct.h
+[34.978s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__functions.h
+[34.978s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__type_support.h
+[34.978s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__type_support.h
+[34.979s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__struct.h
+[34.979s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__functions.c
+[34.979s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.h
+[34.979s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__type_support.h
+[34.980s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__functions.h
+[34.980s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__functions.h
+[34.980s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__functions.c
+[34.980s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__functions.h
+[34.981s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__functions.c
+[34.981s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__type_support.h
+[34.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__functions.h
+[34.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__functions.h
+[34.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__functions.c
+[34.982s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__type_support.h
+[34.986s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__struct.h
+[34.986s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__type_support.h
+[34.986s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__functions.c
+[34.986s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__functions.c
+[34.987s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__functions.h
+[34.987s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__functions.c
+[34.987s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__functions.c
+[34.987s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__type_support.h
+[34.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__type_support.h
+[34.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__struct.h
+[34.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.h
+[34.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__functions.c
+[34.988s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__struct.h
+[34.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__functions.h
+[34.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__functions.h
+[34.989s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__struct.h
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__functions.h
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__functions.c
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__type_support.h
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.h
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__type_support.h
+[34.990s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__type_support.h
+[34.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__functions.h
+[34.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__functions.h
+[34.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__type_support.h
+[34.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__functions.h
+[34.991s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__type_support.h
+[34.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__functions.c
+[34.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__functions.h
+[34.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__type_support.h
+[34.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__type_support.h
+[34.992s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__struct.h
+[34.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__functions.c
+[34.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__type_support.h
+[34.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__type_support.h
+[34.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__functions.h
+[34.993s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__functions.c
+[34.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__struct.h
+[34.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__struct.h
+[34.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__struct.h
+[34.994s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__functions.h
+[34.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__functions.h
+[34.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__type_support.h
+[34.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__functions.c
+[34.995s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__functions.c
+[34.996s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__functions.c
+[34.996s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__functions.h
+[34.997s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__functions.h
+[34.997s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__struct.h
+[34.997s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__functions.c
+[34.998s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__struct.h
+[34.998s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__functions.h
+[34.998s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__functions.c
+[34.998s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__functions.c
+[34.998s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__functions.c
+[34.999s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__struct.h
+[34.999s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__struct.h
+[34.999s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__struct.h
+[35.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__functions.c
+[35.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__struct.h
+[35.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__type_support.h
+[35.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__type_support.h
+[35.000s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__functions.h
+[35.001s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__struct.h
+[35.001s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__functions.c
+[35.001s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__functions.h
+[35.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__functions.h
+[35.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__functions.h
+[35.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__functions.h
+[35.002s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.h
+[35.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__struct.h
+[35.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__struct.h
+[35.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__functions.h
+[35.003s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.h
+[35.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__struct.h
+[35.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__functions.h
+[35.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__functions.c
+[35.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__type_support.h
+[35.004s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__functions.h
+[35.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__functions.h
+[35.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.h
+[35.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.h
+[35.005s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__struct.h
+[35.006s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/wrench.h
+[35.006s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_with_covariance_stamped.h
+[35.006s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/transform_stamped.h
+[35.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/inertia.h
+[35.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_stamped.h
+[35.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_array.h
+[35.007s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_stamped.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/vector3.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_stamped.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose2_d.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_with_covariance.h
+[35.008s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/velocity_stamped.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_with_covariance.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/inertia_stamped.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point_stamped.h
+[35.009s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/transform.h
+[35.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/quaternion.h
+[35.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/library_path.sh
+[35.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/library_path.dsv
+[35.010s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_generator_c.so
+[35.011s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_generator_c.so" to ""
+[35.011s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[35.011s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[35.012s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[35.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__rosidl_typesupport_fastrtps_c.h
+[35.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__rosidl_typesupport_fastrtps_c.h
+[35.012s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__rosidl_typesupport_fastrtps_c.h
+[35.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__rosidl_typesupport_fastrtps_c.h
+[35.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__rosidl_typesupport_fastrtps_c.h
+[35.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__rosidl_typesupport_fastrtps_c.h
+[35.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__rosidl_typesupport_fastrtps_c.h
+[35.013s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__rosidl_typesupport_fastrtps_c.h
+[35.014s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__rosidl_typesupport_fastrtps_c.h
+[35.014s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__rosidl_typesupport_fastrtps_c.h
+[35.014s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__rosidl_typesupport_fastrtps_c.h
+[35.014s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__rosidl_typesupport_fastrtps_c.h
+[35.015s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__rosidl_typesupport_fastrtps_c.h
+[35.015s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__rosidl_typesupport_fastrtps_c.h
+[35.015s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__rosidl_typesupport_fastrtps_c.h
+[35.015s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__rosidl_typesupport_fastrtps_c.h
+[35.016s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__rosidl_typesupport_fastrtps_c.h
+[35.016s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__rosidl_typesupport_fastrtps_c.h
+[35.016s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__rosidl_typesupport_fastrtps_c.h
+[35.016s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__rosidl_typesupport_fastrtps_c.h
+[35.016s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__rosidl_typesupport_fastrtps_c.h
+[35.017s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h
+[35.017s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_c.h
+[35.017s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__rosidl_typesupport_fastrtps_c.h
+[35.017s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__rosidl_typesupport_fastrtps_c.h
+[35.017s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__rosidl_typesupport_fastrtps_c.h
+[35.018s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__rosidl_typesupport_fastrtps_c.h
+[35.018s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__rosidl_typesupport_fastrtps_c.h
+[35.018s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__rosidl_typesupport_fastrtps_c.h
+[35.018s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__rosidl_typesupport_fastrtps_c.h
+[35.019s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__rosidl_typesupport_fastrtps_c.h
+[35.019s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__rosidl_typesupport_fastrtps_c.h
+[35.020s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[35.020s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so
+[35.021s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[35.021s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[35.021s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[35.021s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[35.021s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__type_support.c
+[35.021s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__rosidl_typesupport_introspection_c.h
+[35.021s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__rosidl_typesupport_introspection_c.h
+[35.022s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__type_support.c
+[35.022s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__rosidl_typesupport_introspection_c.h
+[35.022s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__rosidl_typesupport_introspection_c.h
+[35.022s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__rosidl_typesupport_introspection_c.h
+[35.022s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__rosidl_typesupport_introspection_c.h
+[35.023s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__rosidl_typesupport_introspection_c.h
+[35.023s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__rosidl_typesupport_introspection_c.h
+[35.023s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__type_support.c
+[35.023s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__rosidl_typesupport_introspection_c.h
+[35.023s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h
+[35.024s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__type_support.c
+[35.024s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__type_support.c
+[35.024s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__type_support.c
+[35.024s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__rosidl_typesupport_introspection_c.h
+[35.024s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__rosidl_typesupport_introspection_c.h
+[35.025s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__type_support.c
+[35.025s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__type_support.c
+[35.025s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__rosidl_typesupport_introspection_c.h
+[35.025s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__rosidl_typesupport_introspection_c.h
+[35.026s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__rosidl_typesupport_introspection_c.h
+[35.026s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__type_support.c
+[35.026s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__rosidl_typesupport_introspection_c.h
+[35.027s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__type_support.c
+[35.027s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__type_support.c
+[35.027s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__rosidl_typesupport_introspection_c.h
+[35.027s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__type_support.c
+[35.027s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__rosidl_typesupport_introspection_c.h
+[35.028s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__type_support.c
+[35.028s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__type_support.c
+[35.029s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__type_support.c
+[35.029s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__type_support.c
+[35.029s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__type_support.c
+[35.029s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__type_support.c
+[35.030s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__rosidl_typesupport_introspection_c.h
+[35.030s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.c
+[35.030s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__rosidl_typesupport_introspection_c.h
+[35.030s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__rosidl_typesupport_introspection_c.h
+[35.030s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__type_support.c
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__rosidl_typesupport_introspection_c.h
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__rosidl_typesupport_introspection_c.h
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__rosidl_typesupport_introspection_c.h
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__rosidl_typesupport_introspection_c.h
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__rosidl_typesupport_introspection_c.h
+[35.031s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__type_support.c
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__type_support.c
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__rosidl_typesupport_introspection_c.h
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__type_support.c
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__rosidl_typesupport_introspection_c.h
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.c
+[35.032s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__type_support.c
+[35.033s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.c
+[35.033s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__rosidl_typesupport_introspection_c.h
+[35.033s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.c
+[35.033s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__rosidl_typesupport_introspection_c.h
+[35.033s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__type_support.c
+[35.034s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__type_support.c
+[35.034s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__rosidl_typesupport_introspection_c.h
+[35.038s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__type_support.c
+[35.039s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__type_support.c
+[35.039s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__rosidl_typesupport_introspection_c.h
+[35.039s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.c
+[35.040s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[35.040s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so
+[35.041s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so" to ""
+[35.041s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_c.so
+[35.042s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_c.so" to ""
+[35.042s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[35.042s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[35.042s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/velocity_stamped.hpp
+[35.043s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_stamped.hpp
+[35.043s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_instance.hpp
+[35.043s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_instance_stamped.hpp
+[35.043s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point32.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/transform.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/inertia.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose2_d.hpp
+[35.044s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_with_covariance_stamped.hpp
+[35.045s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose.hpp
+[35.045s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/inertia_stamped.hpp
+[35.045s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point_stamped.hpp
+[35.046s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_stamped.hpp
+[35.046s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_with_covariance.hpp
+[35.046s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[35.046s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__traits.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__builder.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__struct.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__traits.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__struct.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__traits.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__type_support.hpp
+[35.047s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__traits.hpp
+[35.048s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__builder.hpp
+[35.048s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__struct.hpp
+[35.048s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__struct.hpp
+[35.049s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__struct.hpp
+[35.049s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__builder.hpp
+[35.049s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__builder.hpp
+[35.049s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__traits.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__type_support.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__traits.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__builder.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__type_support.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__traits.hpp
+[35.050s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__type_support.hpp
+[35.051s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp
+[35.051s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__struct.hpp
+[35.051s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__struct.hpp
+[35.051s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__struct.hpp
+[35.051s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__traits.hpp
+[35.052s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__builder.hpp
+[35.052s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__traits.hpp
+[35.052s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__type_support.hpp
+[35.052s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__builder.hpp
+[35.052s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__builder.hpp
+[35.053s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__type_support.hpp
+[35.053s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__traits.hpp
+[35.053s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__type_support.hpp
+[35.053s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__traits.hpp
+[35.053s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__struct.hpp
+[35.054s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__builder.hpp
+[35.054s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__traits.hpp
+[35.054s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__type_support.hpp
+[35.054s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__traits.hpp
+[35.054s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__struct.hpp
+[35.055s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__type_support.hpp
+[35.055s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__builder.hpp
+[35.055s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__traits.hpp
+[35.055s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__traits.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__builder.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__struct.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__traits.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__builder.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__traits.hpp
+[35.056s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__builder.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__traits.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__builder.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__traits.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__type_support.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__builder.hpp
+[35.057s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__struct.hpp
+[35.058s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__struct.hpp
+[35.058s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.hpp
+[35.058s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__type_support.hpp
+[35.058s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__type_support.hpp
+[35.058s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__type_support.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__traits.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__struct.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__builder.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__traits.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__traits.hpp
+[35.059s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__type_support.hpp
+[35.060s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__builder.hpp
+[35.060s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__struct.hpp
+[35.061s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__type_support.hpp
+[35.061s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__builder.hpp
+[35.061s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__struct.hpp
+[35.061s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__struct.hpp
+[35.061s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__type_support.hpp
+[35.062s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__traits.hpp
+[35.062s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__struct.hpp
+[35.062s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__struct.hpp
+[35.062s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__builder.hpp
+[35.063s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__builder.hpp
+[35.063s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__traits.hpp
+[35.063s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__struct.hpp
+[35.064s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__struct.hpp
+[35.064s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__type_support.hpp
+[35.064s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__struct.hpp
+[35.065s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__builder.hpp
+[35.065s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__traits.hpp
+[35.065s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__struct.hpp
+[35.065s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__builder.hpp
+[35.066s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__struct.hpp
+[35.066s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__traits.hpp
+[35.066s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__struct.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__type_support.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__type_support.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__type_support.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__traits.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__builder.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.hpp
+[35.067s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__builder.hpp
+[35.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__struct.hpp
+[35.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.hpp
+[35.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__type_support.hpp
+[35.068s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__type_support.hpp
+[35.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__struct.hpp
+[35.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__type_support.hpp
+[35.069s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__struct.hpp
+[35.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__struct.hpp
+[35.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__builder.hpp
+[35.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__type_support.hpp
+[35.070s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__type_support.hpp
+[35.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__traits.hpp
+[35.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__type_support.hpp
+[35.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__builder.hpp
+[35.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__builder.hpp
+[35.071s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__builder.hpp
+[35.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__builder.hpp
+[35.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__builder.hpp
+[35.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__builder.hpp
+[35.072s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__traits.hpp
+[35.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__traits.hpp
+[35.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__type_support.hpp
+[35.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__builder.hpp
+[35.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__traits.hpp
+[35.073s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__struct.hpp
+[35.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.hpp
+[35.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__traits.hpp
+[35.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.hpp
+[35.074s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_with_covariance_stamped.hpp
+[35.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/quaternion.hpp
+[35.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/wrench.hpp
+[35.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel.hpp
+[35.075s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_array.hpp
+[35.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_with_covariance.hpp
+[35.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/twist_with_covariance_stamped.hpp
+[35.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/wrench_stamped.hpp
+[35.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/point.hpp
+[35.076s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/pose_with_covariance.hpp
+[35.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon_stamped.hpp
+[35.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/polygon.hpp
+[35.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/accel_stamped.hpp
+[35.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/transform_stamped.hpp
+[35.077s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/vector3.hpp
+[35.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/vector3_stamped.hpp
+[35.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/quaternion_stamped.hpp
+[35.078s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[35.078s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[35.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[35.078s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[35.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.078s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__rosidl_typesupport_fastrtps_cpp.hpp
+[35.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__rosidl_typesupport_fastrtps_cpp.hpp
+[35.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.079s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__rosidl_typesupport_fastrtps_cpp.hpp
+[35.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/dds_fastrtps
+[35.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp
+[35.080s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__rosidl_typesupport_fastrtps_cpp.hpp
+[35.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__rosidl_typesupport_fastrtps_cpp.hpp
+[35.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__rosidl_typesupport_fastrtps_cpp.hpp
+[35.081s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__rosidl_typesupport_fastrtps_cpp.hpp
+[35.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__rosidl_typesupport_fastrtps_cpp.hpp
+[35.082s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__rosidl_typesupport_fastrtps_cpp.hpp
+[35.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__rosidl_typesupport_fastrtps_cpp.hpp
+[35.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[35.083s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__rosidl_typesupport_fastrtps_cpp.hpp
+[35.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__rosidl_typesupport_fastrtps_cpp.hpp
+[35.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__rosidl_typesupport_fastrtps_cpp.hpp
+[35.084s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__rosidl_typesupport_fastrtps_cpp.hpp
+[35.085s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so
+[35.086s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[35.086s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs
+[35.086s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg
+[35.087s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__type_support.cpp
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__type_support.cpp
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.cpp
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__rosidl_typesupport_introspection_cpp.hpp
+[35.087s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__type_support.cpp
+[35.088s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__type_support.cpp
+[35.088s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__type_support.cpp
+[35.088s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__type_support.cpp
+[35.088s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__rosidl_typesupport_introspection_cpp.hpp
+[35.089s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.089s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__type_support.cpp
+[35.089s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.089s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.089s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__type_support.cpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point_stamped__type_support.cpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__rosidl_typesupport_introspection_cpp.hpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__type_support.cpp
+[35.090s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist__type_support.cpp
+[35.091s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_array__rosidl_typesupport_introspection_cpp.hpp
+[35.091s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__type_support.cpp
+[35.091s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.091s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon__rosidl_typesupport_introspection_cpp.hpp
+[35.091s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__type_support.cpp
+[35.092s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance_stamped__type_support.cpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform__rosidl_typesupport_introspection_cpp.hpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.093s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3__rosidl_typesupport_introspection_cpp.hpp
+[35.094s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp
+[35.094s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__type_support.cpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__rosidl_typesupport_introspection_cpp.hpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance__rosidl_typesupport_introspection_cpp.hpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_with_covariance_stamped__type_support.cpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel_stamped__type_support.cpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia_stamped__type_support.cpp
+[35.095s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose__type_support.cpp
+[35.096s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/wrench__rosidl_typesupport_introspection_cpp.hpp
+[35.096s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.096s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/vector3_stamped__type_support.cpp
+[35.096s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/transform_stamped__type_support.cpp
+[35.097s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__type_support.cpp
+[35.097s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.097s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_stamped__type_support.cpp
+[35.097s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/velocity_stamped__type_support.cpp
+[35.098s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance_stamped__type_support.cpp
+[35.098s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.099s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/inertia__rosidl_typesupport_introspection_cpp.hpp
+[35.100s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/quaternion_stamped__rosidl_typesupport_introspection_cpp.hpp
+[35.100s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/point32__rosidl_typesupport_introspection_cpp.hpp
+[35.101s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/twist_with_covariance__type_support.cpp
+[35.101s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/accel__rosidl_typesupport_introspection_cpp.hpp
+[35.101s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/pose_with_covariance__rosidl_typesupport_introspection_cpp.hpp
+[35.101s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/include/geometry_msgs/geometry_msgs/msg/detail/polygon_instance__rosidl_typesupport_introspection_cpp.hpp
+[35.102s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so
+[35.102s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[35.103s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_cpp.so
+[35.103s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_typesupport_cpp.so" to ""
+[35.103s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/pythonpath.sh
+[35.104s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/pythonpath.dsv
+[35.104s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs-4.9.0-py3.10.egg-info
+[35.104s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs-4.9.0-py3.10.egg-info/dependency_links.txt
+[35.105s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs-4.9.0-py3.10.egg-info/top_level.txt
+[35.105s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs-4.9.0-py3.10.egg-info/SOURCES.txt
+[35.105s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs-4.9.0-py3.10.egg-info/PKG-INFO
+[35.105s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs
+[35.106s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/libgeometry_msgs__rosidl_generator_py.so
+[35.106s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg
+[35.106s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_velocity_stamped.py
+[35.106s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist.py
+[35.107s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_stamped.py
+[35.107s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point_stamped_s.c
+[35.107s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance_stamped.py
+[35.107s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_stamped.py
+[35.107s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_stamped_s.c
+[35.108s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point32.py
+[35.108s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform_stamped.py
+[35.108s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion_stamped.py
+[35.108s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_stamped.py
+[35.109s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion.py
+[35.109s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3_stamped.py
+[35.109s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion_s.c
+[35.109s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance_s.c
+[35.109s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench.py
+[35.110s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_velocity_stamped_s.c
+[35.110s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point_stamped.py
+[35.111s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_s.c
+[35.111s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform_stamped_s.c
+[35.111s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_stamped_s.c
+[35.111s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia_s.c
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance.py
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_s.c
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3.py
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion_stamped_s.c
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon.py
+[35.112s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench_stamped.py
+[35.113s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench_s.c
+[35.113s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point.py
+[35.113s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance_stamped.py
+[35.113s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance.py
+[35.113s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance.py
+[35.114s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance_s.c
+[35.114s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_s.c
+[35.114s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance_stamped_s.c
+[35.114s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_array.py
+[35.115s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose.py
+[35.115s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_stamped_s.c
+[35.115s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench_stamped_s.c
+[35.115s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_s.c
+[35.116s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3_s.c
+[35.116s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia_stamped.py
+[35.116s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel.py
+[35.117s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3_stamped_s.c
+[35.117s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/__init__.py
+[35.117s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance_stamped.py
+[35.117s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance_s.c
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_stamped_s.c
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia.py
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia_stamped_s.c
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance_s.c
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform_s.c
+[35.118s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose2_d.py
+[35.119s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform.py
+[35.119s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance_stamped.py
+[35.120s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance_stamped_s.c
+[35.120s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance_stamped_s.c
+[35.120s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_array_s.c
+[35.120s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point_s.c
+[35.120s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point32_s.c
+[35.121s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance_stamped_s.c
+[35.121s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance.py
+[35.121s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_stamped.py
+[35.121s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose2_d_s.c
+[35.122s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[35.122s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[35.123s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[35.123s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[35.123s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/__init__.py
+[35.124s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[35.124s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/_geometry_msgs_s.ep.rosidl_typesupport_c.c
+[35.185s] Listing '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs'...
+[35.185s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/__init__.py'...
+[35.185s] Listing '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg'...
+[35.185s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/__init__.py'...
+[35.185s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_accel_with_covariance_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_inertia_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point32.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_point_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_instance_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_polygon_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose2_d.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_array.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_pose_with_covariance_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_quaternion_stamped.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform.py'...
+[35.186s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_transform_stamped.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_stamped.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_twist_with_covariance_stamped.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_vector3_stamped.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_velocity_stamped.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench.py'...
+[35.187s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/msg/_wrench_stamped.py'...
+[35.190s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[35.190s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[35.191s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[35.191s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[35.192s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[35.192s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/local/lib/python3.10/dist-packages/geometry_msgs/geometry_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[35.192s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_generator_py.so
+[35.193s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib/libgeometry_msgs__rosidl_generator_py.so" to ""
+[35.193s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Accel.idl
+[35.194s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelStamped.idl
+[35.194s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelWithCovariance.idl
+[35.194s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelWithCovarianceStamped.idl
+[35.195s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Inertia.idl
+[35.195s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/InertiaStamped.idl
+[35.195s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Point.idl
+[35.195s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Point32.idl
+[35.195s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PointStamped.idl
+[35.196s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Polygon.idl
+[35.196s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonInstance.idl
+[35.196s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonInstanceStamped.idl
+[35.196s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonStamped.idl
+[35.197s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Pose.idl
+[35.197s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Pose2D.idl
+[35.197s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseArray.idl
+[35.197s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseStamped.idl
+[35.198s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseWithCovariance.idl
+[35.198s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseWithCovarianceStamped.idl
+[35.198s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Quaternion.idl
+[35.199s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/QuaternionStamped.idl
+[35.200s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Transform.idl
+[35.200s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TransformStamped.idl
+[35.200s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Twist.idl
+[35.200s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistStamped.idl
+[35.201s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistWithCovariance.idl
+[35.201s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistWithCovarianceStamped.idl
+[35.202s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Vector3.idl
+[35.202s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Vector3Stamped.idl
+[35.202s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/VelocityStamped.idl
+[35.202s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Wrench.idl
+[35.203s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/WrenchStamped.idl
+[35.203s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Accel.msg
+[35.203s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelStamped.msg
+[35.204s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelWithCovariance.msg
+[35.204s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/AccelWithCovarianceStamped.msg
+[35.205s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Inertia.msg
+[35.205s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/InertiaStamped.msg
+[35.205s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Point.msg
+[35.206s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Point32.msg
+[35.206s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PointStamped.msg
+[35.206s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Polygon.msg
+[35.207s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonInstance.msg
+[35.207s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonInstanceStamped.msg
+[35.207s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PolygonStamped.msg
+[35.207s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Pose.msg
+[35.208s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Pose2D.msg
+[35.208s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseArray.msg
+[35.208s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseStamped.msg
+[35.208s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseWithCovariance.msg
+[35.209s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/PoseWithCovarianceStamped.msg
+[35.209s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Quaternion.msg
+[35.209s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/QuaternionStamped.msg
+[35.209s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Transform.msg
+[35.210s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TransformStamped.msg
+[35.210s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Twist.msg
+[35.210s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistStamped.msg
+[35.211s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistWithCovariance.msg
+[35.211s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/TwistWithCovarianceStamped.msg
+[35.211s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Vector3.msg
+[35.211s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Vector3Stamped.msg
+[35.211s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/VelocityStamped.msg
+[35.212s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/Wrench.msg
+[35.213s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/msg/WrenchStamped.msg
+[35.213s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/ament_index/resource_index/package_run_dependencies/geometry_msgs
+[35.213s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/ament_index/resource_index/parent_prefix_path/geometry_msgs
+[35.214s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/ament_prefix_path.sh
+[35.214s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/ament_prefix_path.dsv
+[35.214s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/path.sh
+[35.215s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/environment/path.dsv
+[35.215s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/local_setup.bash
+[35.215s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/local_setup.sh
+[35.215s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/local_setup.zsh
+[35.216s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/local_setup.dsv
+[35.216s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/package.dsv
+[35.216s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/ament_index/resource_index/packages/geometry_msgs
+[35.217s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_generator_cExport.cmake
+[35.217s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_generator_cExport-noconfig.cmake
+[35.217s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[35.217s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[35.218s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_introspection_cExport.cmake
+[35.218s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[35.218s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_cExport.cmake
+[35.218s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[35.219s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_generator_cppExport.cmake
+[35.219s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[35.219s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[35.220s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[35.220s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[35.220s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_cppExport.cmake
+[35.221s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[35.221s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_generator_pyExport.cmake
+[35.221s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/export_geometry_msgs__rosidl_generator_pyExport-noconfig.cmake
+[35.222s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/rosidl_cmake-extras.cmake
+[35.222s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[35.223s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[35.234s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[35.235s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[35.235s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[35.235s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[35.235s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgsConfig.cmake
+[35.236s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/cmake/geometry_msgsConfig-version.cmake
+[35.236s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/share/geometry_msgs/package.xml
+[35.241s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/geometry_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/geometry_msgs

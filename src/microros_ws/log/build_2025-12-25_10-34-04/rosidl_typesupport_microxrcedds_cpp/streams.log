@@ -1,0 +1,102 @@
+[0.061s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/uros/rosidl_typesupport_microxrcedds/rosidl_typesupport_microxrcedds_cpp -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp
+[0.305s] -- The CXX compiler identification is GNU 11.4.0
+[0.333s] -- Detecting CXX compiler ABI info
+[0.659s] -- Detecting CXX compiler ABI info - done
+[0.684s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.684s] -- Detecting CXX compile features
+[0.684s] -- Detecting CXX compile features - done
+[0.687s] -- Found ament_cmake_python: 1.3.12 (/opt/ros/humble/share/ament_cmake_python/cmake)
+[0.699s] -- Found rosidl_runtime_c: 3.1.7 (/opt/ros/humble/share/rosidl_runtime_c/cmake)
+[1.069s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.357s] -- Found rosidl_typesupport_microxrcedds_c: 3.0.1 (/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/share/rosidl_typesupport_microxrcedds_c/cmake)
+[1.373s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.758s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.954s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.957s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.957s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/stang/ros2_ws/src/microros_ws/src/uros/rosidl_typesupport_microxrcedds/rosidl_typesupport_microxrcedds_cpp/include>
+[1.958s] -- Configured cppcheck exclude dirs and/or files: 
+[1.960s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.961s] -- Configured cpplint exclude dirs and/or files: 
+[1.962s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.965s] -- Added test 'lint_cmake' to check CMake code style
+[1.967s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.970s] -- Added test 'uncrustify' to check C / C++ code style
+[1.970s] -- Configured uncrustify additional arguments: 
+[1.971s] -- Added test 'xmllint' to check XML markup files
+[1.977s] -- Configuring done
+[2.011s] -- Generating done
+[2.011s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp
+[2.085s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/uros/rosidl_typesupport_microxrcedds/rosidl_typesupport_microxrcedds_cpp -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp
+[2.087s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp -- -j12 -l12
+[2.307s] [ 50%] [32mBuilding CXX object CMakeFiles/rosidl_typesupport_microxrcedds_cpp.dir/src/identifier.cpp.o[0m
+[2.307s] [ 50%] Built target ament_cmake_python_copy_rosidl_typesupport_microxrcedds_cpp
+[2.366s] [100%] [32m[1mLinking CXX static library librosidl_typesupport_microxrcedds_cpp.a[0m
+[2.589s] [100%] Built target rosidl_typesupport_microxrcedds_cpp
+[2.729s] running egg_info
+[2.729s] creating rosidl_typesupport_microxrcedds_cpp.egg-info
+[2.730s] writing rosidl_typesupport_microxrcedds_cpp.egg-info/PKG-INFO
+[2.730s] writing dependency_links to rosidl_typesupport_microxrcedds_cpp.egg-info/dependency_links.txt
+[2.731s] writing top-level names to rosidl_typesupport_microxrcedds_cpp.egg-info/top_level.txt
+[2.731s] writing manifest file 'rosidl_typesupport_microxrcedds_cpp.egg-info/SOURCES.txt'
+[2.734s] reading manifest file 'rosidl_typesupport_microxrcedds_cpp.egg-info/SOURCES.txt'
+[2.735s] writing manifest file 'rosidl_typesupport_microxrcedds_cpp.egg-info/SOURCES.txt'
+[2.803s] [100%] Built target ament_cmake_python_build_rosidl_typesupport_microxrcedds_cpp_egg
+[2.824s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp -- -j12 -l12
+[2.829s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp
+[4.722s] -- Install configuration: ""
+[4.725s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/pythonpath.sh
+[4.726s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/pythonpath.dsv
+[4.726s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp-3.0.1-py3.10.egg-info
+[4.727s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp-3.0.1-py3.10.egg-info/dependency_links.txt
+[4.727s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp-3.0.1-py3.10.egg-info/top_level.txt
+[4.727s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp-3.0.1-py3.10.egg-info/SOURCES.txt
+[4.728s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp-3.0.1-py3.10.egg-info/PKG-INFO
+[4.728s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp
+[4.730s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp/__init__.py
+[4.731s] Listing '/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp'...
+[4.731s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages/rosidl_typesupport_microxrcedds_cpp/__init__.py'...
+[4.731s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/library_path.sh
+[4.731s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/library_path.dsv
+[4.731s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/ament_index/resource_index/rosidl_typesupport_cpp/rosidl_typesupport_microxrcedds_cpp
+[4.731s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/ament_index/resource_index/package_run_dependencies/rosidl_typesupport_microxrcedds_cpp
+[4.733s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/ament_index/resource_index/parent_prefix_path/rosidl_typesupport_microxrcedds_cpp
+[4.734s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/ament_prefix_path.sh
+[4.734s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/ament_prefix_path.dsv
+[4.735s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/path.sh
+[4.736s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/environment/path.dsv
+[4.736s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/local_setup.bash
+[4.737s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/local_setup.sh
+[4.737s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/local_setup.zsh
+[4.737s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/local_setup.dsv
+[4.737s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/package.dsv
+[4.738s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/ament_index/resource_index/packages/rosidl_typesupport_microxrcedds_cpp
+[4.738s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cppExport.cmake
+[4.739s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cppExport-noconfig.cmake
+[4.739s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cpp-extras.cmake
+[4.739s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.739s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.739s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/ament_cmake_export_libraries-extras.cmake
+[4.740s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/ament_cmake_export_targets-extras.cmake
+[4.740s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cppConfig.cmake
+[4.740s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cppConfig-version.cmake
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/package.xml
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib/rosidl_typesupport_microxrcedds_cpp/rosidl_typesupport_microxrcedds_cpp
+[4.741s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/cmake/rosidl_typesupport_microxrcedds_cpp_generate_interfaces.cmake
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/idl__type_support_cpp.cpp.em
+[4.741s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/srv__type_support_cpp.cpp.em
+[4.742s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/srv__rosidl_typesupport_microxrcedds_cpp.hpp.em
+[4.742s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/rosidl_typesupport_microxrcedds_cpp__visibility_control.h.in
+[4.743s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/idl__rosidl_typesupport_microxrcedds_cpp.hpp.em
+[4.743s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/msg__rosidl_typesupport_microxrcedds_cpp.hpp.em
+[4.744s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/share/rosidl_typesupport_microxrcedds_cpp/resource/msg__type_support_cpp.cpp.em
+[4.744s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include
+[4.744s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp
+[4.744s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp/identifier.hpp
+[4.745s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp/message_type_support_decl.hpp
+[4.745s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp/identifier.h
+[4.745s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp/service_type_support_decl.hpp
+[4.745s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/include/rosidl_typesupport_microxrcedds_cpp/visibility_control.h
+[4.745s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib/librosidl_typesupport_microxrcedds_cpp.a
+[4.776s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/rosidl_typesupport_microxrcedds_cpp

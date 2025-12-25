@@ -1,0 +1,14 @@
+[0.074s] Invoking command in '/home/stang/ros2_ws/build/rosidl_typesupport_microxrcedds_c': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/rosidl_typesupport_microxrcedds_c -- -j12 -l12
+[0.155s] [ 50%] [32mBuilding C object CMakeFiles/rosidl_typesupport_microxrcedds_c.dir/src/identifier.c.o[0m
+[0.169s] [ 50%] Built target ament_cmake_python_copy_rosidl_typesupport_microxrcedds_c
+[0.682s] running egg_info
+[0.682s] creating rosidl_typesupport_microxrcedds_c.egg-info
+[0.682s] writing rosidl_typesupport_microxrcedds_c.egg-info/PKG-INFO
+[0.682s] writing dependency_links to rosidl_typesupport_microxrcedds_c.egg-info/dependency_links.txt
+[0.682s] writing top-level names to rosidl_typesupport_microxrcedds_c.egg-info/top_level.txt
+[0.682s] writing manifest file 'rosidl_typesupport_microxrcedds_c.egg-info/SOURCES.txt'
+[0.691s] reading manifest file 'rosidl_typesupport_microxrcedds_c.egg-info/SOURCES.txt'
+[0.697s] writing manifest file 'rosidl_typesupport_microxrcedds_c.egg-info/SOURCES.txt'
+[0.736s] [100%] [32m[1mLinking C static library librosidl_typesupport_microxrcedds_c.a[0m
+[0.802s] [100%] Built target ament_cmake_python_build_rosidl_typesupport_microxrcedds_c_egg
+[2.733s] [100%] Built target rosidl_typesupport_microxrcedds_c

@@ -1,0 +1,15 @@
+[0.077s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_utilities': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_utilities -- -j12 -l12
+[0.147s] [ 30%] [32mBuilding C object CMakeFiles/micro_ros_utilities.dir/src/string_utilities.c.o[0m
+[0.147s] [ 30%] [32mBuilding C object CMakeFiles/micro_ros_utilities.dir/src/type_utilities.c.o[0m
+[0.150s] [ 30%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[0.154s] [ 40%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[0.241s] [ 50%] [32m[1mLinking C static library libmicro_ros_utilities.a[0m
+[0.430s] [ 50%] Built target micro_ros_utilities
+[4.067s] [ 60%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[4.166s] [ 60%] Built target gtest_main
+[6.147s] [ 70%] [32m[1mLinking CXX static library libgtest.a[0m
+[6.254s] [ 70%] Built target gtest
+[6.298s] [ 90%] [32mBuilding CXX object CMakeFiles/micro_ros_utilities_test.dir/test/micro_ros_utilities/test_memory.cpp.o[0m
+[6.298s] [ 90%] [32mBuilding CXX object CMakeFiles/micro_ros_utilities_test.dir/test/micro_ros_utilities/test_string.cpp.o[0m
+[7.507s] [100%] [32m[1mLinking CXX executable micro_ros_utilities_test[0m
+[7.794s] [100%] Built target micro_ros_utilities_test

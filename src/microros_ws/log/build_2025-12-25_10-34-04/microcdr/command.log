@@ -1,0 +1,6 @@
+Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/microcdr
+Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/microcdr
+Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/microcdr -- -j12 -l12
+Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/microcdr -- -j12 -l12
+Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr': /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/microcdr
+Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/microcdr' returned '0': /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/microcdr

@@ -1,0 +1,299 @@
+[0.022s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/composition_interfaces -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces
+[0.103s] -- The C compiler identification is GNU 11.4.0
+[0.201s] -- The CXX compiler identification is GNU 11.4.0
+[0.225s] -- Detecting C compiler ABI info
+[0.349s] -- Detecting C compiler ABI info - done
+[0.358s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.358s] -- Detecting C compile features
+[0.360s] -- Detecting C compile features - done
+[0.362s] -- Detecting CXX compiler ABI info
+[0.486s] -- Detecting CXX compiler ABI info - done
+[0.495s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.495s] -- Detecting CXX compile features
+[0.496s] -- Detecting CXX compile features - done
+[0.507s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.712s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.903s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.917s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.939s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.026s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.077s] -- Found rcl_interfaces: 1.2.2 (/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/share/rcl_interfaces/cmake)
+[1.729s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.744s] -- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.754s] -- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.768s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.463s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.344s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.425s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.429s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.522s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.522s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.522s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.523s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.597s] -- Found PythonExtra: .so  
+[3.734s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[3.741s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[3.755s] -- Configuring done
+[3.858s] -- Generating done
+[3.898s] -- Build files have been written to: /home/stang/ros2_ws/src/microros_ws/build/composition_interfaces
+[3.947s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/composition_interfaces -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces
+[3.948s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/composition_interfaces -- -j12 -l12
+[4.143s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.051s] [  2%] Built target composition_interfaces__cpp
+[5.097s] [  2%] Built target ament_cmake_python_copy_composition_interfaces
+[5.114s] [  4%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.660s] [  6%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/composition_interfaces/srv/detail/load_node__type_support.cpp.o[0m
+[6.398s] [  8%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/composition_interfaces/srv/detail/unload_node__type_support.cpp.o[0m
+[6.803s] [ 10%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/composition_interfaces/srv/detail/list_nodes__type_support.cpp.o[0m
+[7.277s] [ 12%] [32m[1mLinking CXX shared library libcomposition_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[7.393s] [ 12%] Built target composition_interfaces__rosidl_typesupport_introspection_cpp
+[7.617s] running egg_info
+[7.618s] creating composition_interfaces.egg-info
+[7.619s] writing composition_interfaces.egg-info/PKG-INFO
+[7.619s] writing dependency_links to composition_interfaces.egg-info/dependency_links.txt
+[7.619s] writing top-level names to composition_interfaces.egg-info/top_level.txt
+[7.619s] writing manifest file 'composition_interfaces.egg-info/SOURCES.txt'
+[7.621s] reading manifest file 'composition_interfaces.egg-info/SOURCES.txt'
+[7.622s] writing manifest file 'composition_interfaces.egg-info/SOURCES.txt'
+[7.671s] [ 12%] Built target ament_cmake_python_build_composition_interfaces_egg
+[7.686s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.279s] [ 17%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/composition_interfaces/srv/detail/dds_fastrtps/load_node__type_support.cpp.o[0m
+[8.868s] [ 19%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/composition_interfaces/srv/detail/dds_fastrtps/unload_node__type_support.cpp.o[0m
+[9.299s] [ 21%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/composition_interfaces/srv/detail/dds_fastrtps/list_nodes__type_support.cpp.o[0m
+[9.915s] [ 23%] [32m[1mLinking CXX shared library libcomposition_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.075s] [ 23%] Built target composition_interfaces__rosidl_typesupport_fastrtps_cpp
+[10.102s] [ 27%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[10.102s] [ 27%] [34m[1mGenerating C code for ROS interfaces[0m
+[10.811s] [ 29%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/composition_interfaces/srv/list_nodes__type_support.cpp.o[0m
+[10.819s] [ 31%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/composition_interfaces/srv/load_node__type_support.cpp.o[0m
+[11.195s] [ 34%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_c.dir/rosidl_generator_c/composition_interfaces/srv/detail/list_nodes__functions.c.o[0m
+[11.197s] [ 36%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_c.dir/rosidl_generator_c/composition_interfaces/srv/detail/load_node__functions.c.o[0m
+[11.215s] [ 38%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/composition_interfaces/srv/unload_node__type_support.cpp.o[0m
+[11.310s] [ 40%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_c.dir/rosidl_generator_c/composition_interfaces/srv/detail/unload_node__functions.c.o[0m
+[11.402s] [ 42%] [32m[1mLinking C shared library libcomposition_interfaces__rosidl_generator_c.so[0m
+[11.472s] [ 42%] Built target composition_interfaces__rosidl_generator_c
+[11.497s] [ 44%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[11.590s] [ 46%] [32m[1mLinking CXX shared library libcomposition_interfaces__rosidl_typesupport_cpp.so[0m
+[11.662s] [ 46%] Built target composition_interfaces__rosidl_typesupport_cpp
+[11.683s] [ 48%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[12.275s] [ 53%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/composition_interfaces/srv/detail/load_node__type_support_c.cpp.o[0m
+[12.275s] [ 53%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/composition_interfaces/srv/detail/list_nodes__type_support_c.cpp.o[0m
+[12.329s] [ 55%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/composition_interfaces/srv/list_nodes__type_support.cpp.o[0m
+[12.339s] [ 57%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/composition_interfaces/srv/load_node__type_support.cpp.o[0m
+[12.435s] [ 59%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/composition_interfaces/srv/unload_node__type_support.cpp.o[0m
+[12.542s] [ 61%] [32m[1mLinking CXX shared library libcomposition_interfaces__rosidl_typesupport_c.so[0m
+[12.712s] [ 61%] Built target composition_interfaces__rosidl_typesupport_c
+[12.750s] [ 63%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[12.853s] [ 65%] [32mBuilding CXX object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/composition_interfaces/srv/detail/unload_node__type_support_c.cpp.o[0m
+[13.405s] [ 68%] [32m[1mLinking CXX shared library libcomposition_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[13.621s] [ 68%] Built target composition_interfaces__rosidl_typesupport_fastrtps_c
+[13.667s] [ 70%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/composition_interfaces/srv/detail/load_node__type_support.c.o[0m
+[13.672s] [ 72%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/composition_interfaces/srv/detail/list_nodes__type_support.c.o[0m
+[13.769s] [ 74%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/composition_interfaces/srv/detail/unload_node__type_support.c.o[0m
+[13.836s] [ 76%] [32m[1mLinking C shared library libcomposition_interfaces__rosidl_typesupport_introspection_c.so[0m
+[13.896s] [ 76%] Built target composition_interfaces__rosidl_typesupport_introspection_c
+[13.932s] [ 76%] Built target composition_interfaces
+[13.979s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[15.566s] [ 78%] Built target composition_interfaces__py
+[15.616s] [ 80%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_py.dir/rosidl_generator_py/composition_interfaces/srv/_load_node_s.c.o[0m
+[15.648s] [ 82%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_py.dir/rosidl_generator_py/composition_interfaces/srv/_list_nodes_s.c.o[0m
+[15.842s] [ 85%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_generator_py.dir/rosidl_generator_py/composition_interfaces/srv/_unload_node_s.c.o[0m
+[16.222s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/composition_interfaces/libcomposition_interfaces__rosidl_generator_py.so[0m
+[16.387s] [ 87%] Built target composition_interfaces__rosidl_generator_py
+[16.465s] [ 89%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[16.465s] [ 91%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.713s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/composition_interfaces/composition_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.716s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/composition_interfaces/composition_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.828s] [ 95%] Built target composition_interfaces__rosidl_typesupport_introspection_c__pyext
+[16.864s] [ 95%] Built target composition_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[16.881s] [ 97%] [32mBuilding C object CMakeFiles/composition_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[17.126s] [100%] [32m[1mLinking C shared library rosidl_generator_py/composition_interfaces/composition_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[17.276s] [100%] Built target composition_interfaces__rosidl_typesupport_c__pyext
+[17.299s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/src/microros_ws/build/composition_interfaces -- -j12 -l12
+[17.309s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/composition_interfaces
+[17.328s] -- Install configuration: ""
+[17.329s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/ament_index/resource_index/rosidl_interfaces/composition_interfaces
+[17.329s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg/rosidl_generator_c__visibility_control.h
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/list_nodes.h
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.330s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__struct.h
+[17.331s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__functions.h
+[17.334s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__struct.h
+[17.334s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__type_support.h
+[17.334s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__functions.c
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__struct.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__type_support.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__functions.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__functions.c
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__functions.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__type_support.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__functions.c
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/load_node.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/unload_node.h
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/library_path.sh
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/library_path.dsv
+[17.335s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_generator_c.so
+[17.335s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_generator_c.so" to ""
+[17.336s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.336s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg
+[17.336s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[17.339s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.339s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.339s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__rosidl_typesupport_fastrtps_c.h
+[17.339s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__rosidl_typesupport_fastrtps_c.h
+[17.340s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__rosidl_typesupport_fastrtps_c.h
+[17.342s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_c.so
+[17.346s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[17.346s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.346s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg
+[17.346s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[17.346s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.346s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.346s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__type_support.c
+[17.346s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__type_support.c
+[17.346s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__type_support.c
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__rosidl_typesupport_introspection_c.h
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__rosidl_typesupport_introspection_c.h
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__rosidl_typesupport_introspection_c.h
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_introspection_c.so
+[17.347s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_c.so
+[17.347s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_c.so" to ""
+[17.347s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.347s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[17.347s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/unload_node.hpp
+[17.347s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.347s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__type_support.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__type_support.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__type_support.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__builder.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__traits.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__builder.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__struct.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__struct.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__struct.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__builder.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__traits.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__traits.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/load_node.hpp
+[17.348s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/list_nodes.hpp
+[17.348s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.348s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg
+[17.349s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[17.353s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.353s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.353s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__rosidl_typesupport_fastrtps_cpp.hpp
+[17.353s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/dds_fastrtps
+[17.353s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__rosidl_typesupport_fastrtps_cpp.hpp
+[17.353s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__rosidl_typesupport_fastrtps_cpp.hpp
+[17.354s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[17.354s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[17.354s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces
+[17.354s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv
+[17.354s] -- Up-to-date: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail
+[17.354s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__rosidl_typesupport_introspection_cpp.hpp
+[17.367s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__type_support.cpp
+[17.367s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__type_support.cpp
+[17.368s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/load_node__rosidl_typesupport_introspection_cpp.hpp
+[17.368s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/list_nodes__rosidl_typesupport_introspection_cpp.hpp
+[17.368s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/include/composition_interfaces/composition_interfaces/srv/detail/unload_node__type_support.cpp
+[17.370s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_introspection_cpp.so
+[17.370s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[17.370s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_cpp.so
+[17.370s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_typesupport_cpp.so" to ""
+[17.370s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/pythonpath.sh
+[17.371s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/pythonpath.dsv
+[17.372s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces-1.2.2-py3.10.egg-info
+[17.372s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces-1.2.2-py3.10.egg-info/dependency_links.txt
+[17.372s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces-1.2.2-py3.10.egg-info/top_level.txt
+[17.372s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces-1.2.2-py3.10.egg-info/SOURCES.txt
+[17.372s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces-1.2.2-py3.10.egg-info/PKG-INFO
+[17.373s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv
+[17.375s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_list_nodes.py
+[17.376s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_unload_node_s.c
+[17.376s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_list_nodes_s.c
+[17.376s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/__init__.py
+[17.376s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_unload_node.py
+[17.376s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_load_node_s.c
+[17.380s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_load_node.py
+[17.380s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_c.c
+[17.380s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/__init__.py
+[17.380s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/libcomposition_interfaces__rosidl_generator_py.so
+[17.380s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/_composition_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[17.463s] Listing '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces'...
+[17.463s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/__init__.py'...
+[17.464s] Listing '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv'...
+[17.464s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/__init__.py'...
+[17.464s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_list_nodes.py'...
+[17.464s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_load_node.py'...
+[17.464s] Compiling '/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/srv/_unload_node.py'...
+[17.476s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[17.476s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.476s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[17.476s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.476s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[17.477s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/local/lib/python3.10/dist-packages/composition_interfaces/composition_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[17.479s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_generator_py.so
+[17.480s] -- Set runtime path of "/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib/libcomposition_interfaces__rosidl_generator_py.so" to ""
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/LoadNode.idl
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/ListNodes.idl
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/UnloadNode.idl
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/LoadNode.srv
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/LoadNode_Request.msg
+[17.484s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/LoadNode_Response.msg
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/ListNodes.srv
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/ListNodes_Request.msg
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/ListNodes_Response.msg
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/UnloadNode.srv
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/UnloadNode_Request.msg
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/srv/UnloadNode_Response.msg
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/ament_index/resource_index/package_run_dependencies/composition_interfaces
+[17.486s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/ament_index/resource_index/parent_prefix_path/composition_interfaces
+[17.487s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/ament_prefix_path.sh
+[17.487s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/ament_prefix_path.dsv
+[17.488s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/path.sh
+[17.488s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/environment/path.dsv
+[17.488s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/local_setup.bash
+[17.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/local_setup.sh
+[17.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/local_setup.zsh
+[17.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/local_setup.dsv
+[17.489s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/package.dsv
+[17.490s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/ament_index/resource_index/packages/composition_interfaces
+[17.490s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_generator_cExport.cmake
+[17.490s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_generator_cExport-noconfig.cmake
+[17.495s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[17.495s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.495s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[17.495s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.496s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_cExport.cmake
+[17.496s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[17.500s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_generator_cppExport.cmake
+[17.500s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.500s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.501s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[17.501s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.501s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_cppExport.cmake
+[17.502s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_generator_pyExport.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/export_composition_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/rosidl_cmake-extras.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[17.505s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[17.507s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.507s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.511s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfacesConfig.cmake
+[17.516s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/cmake/composition_interfacesConfig-version.cmake
+[17.516s] -- Installing: /home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/share/composition_interfaces/package.xml
+[17.516s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/build/composition_interfaces' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/install/test_package:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/src/microros_ws/build/composition_interfaces

@@ -1,0 +1,60 @@
+[0.490s] Invoking command in '/home/stang/ros2_ws/build/unique_identifier_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/unique_identifier_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/unique_identifier_msgs
+[0.998s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.319s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.321s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.327s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.643s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.687s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[2.688s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name
+[2.688s]   unique_identifier_msgs --arguments-file
+[2.688s]   /home/stang/ros2_ws/build/unique_identifier_msgs/rosidl_adapter__arguments__unique_identifier_msgs.json
+[2.688s]   --output-dir
+[2.688s]   /home/stang/ros2_ws/build/unique_identifier_msgs/rosidl_adapter/unique_identifier_msgs
+[2.688s]   --output-file
+[2.688s]   /home/stang/ros2_ws/build/unique_identifier_msgs/rosidl_adapter/unique_identifier_msgs.idls)
+[2.688s]   returned error code 1:
+[2.688s] 
+[2.688s]   AttributeError processing template 'msg.idl.em'
+[2.688s] 
+[2.688s]   Traceback (most recent call last):
+[2.688s] 
+[2.688s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 51, in evaluate_template
+[2.688s]       em.BUFFERED_OPT: True,
+[2.689s] 
+[2.689s]   AttributeError: module 'em' has no attribute 'BUFFERED_OPT'
+[2.689s] 
+[2.689s]   
+[2.689s] 
+[2.689s]   During handling of the above exception, another exception occurred:
+[2.689s] 
+[2.689s]   
+[2.689s] 
+[2.689s]   Traceback (most recent call last):
+[2.689s] 
+[2.689s]     File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[2.689s]       return _run_code(code, main_globals, None,
+[2.690s]     File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[2.690s]       exec(code, run_globals)
+[2.690s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[2.690s]       sys.exit(main())
+[2.690s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[2.690s]       abs_idl_file = convert_to_idl(
+[2.690s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 19, in convert_to_idl
+[2.690s]       return convert_msg_to_idl(
+[2.690s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 39, in convert_msg_to_idl
+[2.690s]       expand_template('msg.idl.em', data, output_file, encoding='iso-8859-1')
+[2.690s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 23, in expand_template
+[2.690s]       content = evaluate_template(template_name, data)
+[2.691s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 69, in evaluate_template
+[2.691s]       _interpreter.shutdown()
+[2.691s] 
+[2.691s]   AttributeError: 'NoneType' object has no attribute 'shutdown'
+[2.691s] 
+[2.691s] Call Stack (most recent call first):
+[2.691s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[2.691s]   CMakeLists.txt:21 (rosidl_generate_interfaces)
+[2.691s] 
+[2.691s] [0m
+[2.713s] -- Configuring incomplete, errors occurred!
+[2.713s] See also "/home/stang/ros2_ws/build/unique_identifier_msgs/CMakeFiles/CMakeOutput.log".
+[2.714s] Invoked command in '/home/stang/ros2_ws/build/unique_identifier_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/unique_identifier_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/unique_identifier_msgs

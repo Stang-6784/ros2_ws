@@ -1,7 +1,0 @@
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/uninstall.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/ament_cmake_version_uninstall.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/edit_cache.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/rebuild_cache.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/list_install_components.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/install.dir
-/home/stang/ros2_ws/src/src/firmware/dev_ws/build/ament_cmake_version/CMakeFiles/install/local.dir

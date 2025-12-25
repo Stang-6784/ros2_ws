@@ -1,0 +1,1 @@
+Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/microcdr:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-XRCE-DDS-Client -DUCLIENT_ISOLATED_INSTALL=OFF -DUCLIENT_SUPERBUILD=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/microxrcedds_client

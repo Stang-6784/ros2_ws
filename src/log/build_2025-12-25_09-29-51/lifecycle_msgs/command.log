@@ -1,0 +1,1 @@
+Invoking command in '/home/stang/ros2_ws/src/build/lifecycle_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/lifecycle_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/lifecycle_msgs

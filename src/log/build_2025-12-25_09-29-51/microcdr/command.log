@@ -1,0 +1,3 @@
+Invoking command in '/home/stang/ros2_ws/src/build/microcdr': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/microcdr
+Invoked command in '/home/stang/ros2_ws/src/build/microcdr' returned '0': /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/eProsima/Micro-CDR -DUCDR_ISOLATED_INSTALL=OFF -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/src/install/microcdr
+Invoking command in '/home/stang/ros2_ws/src/build/microcdr': /usr/bin/cmake --build /home/stang/ros2_ws/src/build/microcdr -- -j12 -l12

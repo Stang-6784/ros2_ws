@@ -1,0 +1,1 @@
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/temp_install/epoch_synchronization/epoch_synchronization

@@ -1,0 +1,13 @@
+# Target labels
+ string_subscriber
+# Source files and their labels
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/string_subscriber
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/string_subscriber.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/CMakeFiles/string_subscriber-complete.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-build.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-configure.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-download.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-install.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-mkdir.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-patch.rule
+/home/stang/ros2_ws/src/microros_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-stamp/string_subscriber-update.rule

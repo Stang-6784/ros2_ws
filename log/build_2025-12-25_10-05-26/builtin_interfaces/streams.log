@@ -1,0 +1,60 @@
+[0.261s] Invoking command in '/home/stang/ros2_ws/build/builtin_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/builtin_interfaces -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/builtin_interfaces
+[1.032s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.353s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.355s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.362s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.678s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.730s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[2.731s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name
+[2.731s]   builtin_interfaces --arguments-file
+[2.732s]   /home/stang/ros2_ws/build/builtin_interfaces/rosidl_adapter__arguments__builtin_interfaces.json
+[2.739s]   --output-dir
+[2.744s]   /home/stang/ros2_ws/build/builtin_interfaces/rosidl_adapter/builtin_interfaces
+[2.745s]   --output-file
+[2.746s]   /home/stang/ros2_ws/build/builtin_interfaces/rosidl_adapter/builtin_interfaces.idls)
+[2.746s]   returned error code 1:
+[2.746s] 
+[2.746s]   AttributeError processing template 'msg.idl.em'
+[2.746s] 
+[2.746s]   Traceback (most recent call last):
+[2.746s] 
+[2.746s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 51, in evaluate_template
+[2.746s]       em.BUFFERED_OPT: True,
+[2.746s] 
+[2.746s]   AttributeError: module 'em' has no attribute 'BUFFERED_OPT'
+[2.746s] 
+[2.746s]   
+[2.746s] 
+[2.746s]   During handling of the above exception, another exception occurred:
+[2.746s] 
+[2.746s]   
+[2.746s] 
+[2.746s]   Traceback (most recent call last):
+[2.746s] 
+[2.746s]     File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[2.746s]       return _run_code(code, main_globals, None,
+[2.746s]     File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+[2.747s]       exec(code, run_globals)
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[2.747s]       sys.exit(main())
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[2.747s]       abs_idl_file = convert_to_idl(
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 19, in convert_to_idl
+[2.747s]       return convert_msg_to_idl(
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 39, in convert_msg_to_idl
+[2.747s]       expand_template('msg.idl.em', data, output_file, encoding='iso-8859-1')
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 23, in expand_template
+[2.747s]       content = evaluate_template(template_name, data)
+[2.747s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 69, in evaluate_template
+[2.747s]       _interpreter.shutdown()
+[2.747s] 
+[2.747s]   AttributeError: 'NoneType' object has no attribute 'shutdown'
+[2.747s] 
+[2.747s] Call Stack (most recent call first):
+[2.747s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[2.747s]   CMakeLists.txt:16 (rosidl_generate_interfaces)
+[2.747s] 
+[2.747s] [0m
+[2.748s] -- Configuring incomplete, errors occurred!
+[2.748s] See also "/home/stang/ros2_ws/build/builtin_interfaces/CMakeFiles/CMakeOutput.log".
+[2.772s] Invoked command in '/home/stang/ros2_ws/build/builtin_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/opt/ros/humble /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/builtin_interfaces -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/builtin_interfaces
