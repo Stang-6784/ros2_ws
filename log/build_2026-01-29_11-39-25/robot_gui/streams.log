@@ -1,0 +1,21 @@
+[3.883s] Invoking command in '/home/stang/ros2_ws/src/robot_gui': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/build/robot_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/install/robot_gui/lib/python3.10/site-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gui build --build-base /home/stang/ros2_ws/build/robot_gui/build install --record /home/stang/ros2_ws/build/robot_gui/install.log --single-version-externally-managed install_data
+[4.448s] running egg_info
+[4.449s] writing ../../build/robot_gui/robot_gui.egg-info/PKG-INFO
+[4.450s] writing dependency_links to ../../build/robot_gui/robot_gui.egg-info/dependency_links.txt
+[4.451s] writing entry points to ../../build/robot_gui/robot_gui.egg-info/entry_points.txt
+[4.452s] writing requirements to ../../build/robot_gui/robot_gui.egg-info/requires.txt
+[4.452s] writing top-level names to ../../build/robot_gui/robot_gui.egg-info/top_level.txt
+[4.457s] reading manifest file '../../build/robot_gui/robot_gui.egg-info/SOURCES.txt'
+[4.462s] writing manifest file '../../build/robot_gui/robot_gui.egg-info/SOURCES.txt'
+[4.463s] running build
+[4.463s] running build_py
+[4.463s] running install
+[4.464s] running install_lib
+[4.468s] running install_data
+[4.472s] running install_egg_info
+[4.476s] removing '/home/stang/ros2_ws/install/robot_gui/lib/python3.10/site-packages/robot_gui-0.0.0-py3.10.egg-info' (and everything under it)
+[4.477s] Copying ../../build/robot_gui/robot_gui.egg-info to /home/stang/ros2_ws/install/robot_gui/lib/python3.10/site-packages/robot_gui-0.0.0-py3.10.egg-info
+[4.480s] running install_scripts
+[4.525s] Installing robot.gui script to /home/stang/ros2_ws/install/robot_gui/lib/robot_gui
+[4.532s] writing list of installed files to '/home/stang/ros2_ws/build/robot_gui/install.log'
+[4.576s] Invoked command in '/home/stang/ros2_ws/src/robot_gui' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/build/robot_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/install/robot_gui/lib/python3.10/site-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gui build --build-base /home/stang/ros2_ws/build/robot_gui/build install --record /home/stang/ros2_ws/build/robot_gui/install.log --single-version-externally-managed install_data

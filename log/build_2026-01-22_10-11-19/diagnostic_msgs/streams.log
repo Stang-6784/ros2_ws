@@ -1,0 +1,418 @@
+[0.050s] Invoking command in '/home/stang/ros2_ws/build/diagnostic_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/diagnostic_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/diagnostic_msgs
+[0.498s] -- The C compiler identification is GNU 11.4.0
+[0.749s] -- The CXX compiler identification is GNU 11.4.0
+[0.759s] -- Detecting C compiler ABI info
+[1.148s] -- Detecting C compiler ABI info - done
+[1.153s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.154s] -- Detecting C compile features
+[1.154s] -- Detecting C compile features - done
+[1.157s] -- Detecting CXX compiler ABI info
+[1.306s] -- Detecting CXX compiler ABI info - done
+[1.311s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.312s] -- Detecting CXX compile features
+[1.312s] -- Detecting CXX compile features - done
+[1.322s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.579s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.804s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.816s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.839s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.958s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.029s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[2.503s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[2.512s] -- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[2.522s] -- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[2.534s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.954s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.467s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.514s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.526s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.581s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.582s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.582s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.582s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.633s] -- Found PythonExtra: .so  
+[3.774s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[3.787s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[3.800s] -- Configuring done
+[3.960s] -- Generating done
+[3.985s] -- Build files have been written to: /home/stang/ros2_ws/build/diagnostic_msgs
+[4.008s] Invoked command in '/home/stang/ros2_ws/build/diagnostic_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/diagnostic_msgs -DCMAKE_INSTALL_PREFIX=/home/stang/ros2_ws/install/diagnostic_msgs
+[4.009s] Invoking command in '/home/stang/ros2_ws/build/diagnostic_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/diagnostic_msgs -- -j12 -l12
+[4.120s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.159s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.184s] [  2%] Built target ament_cmake_python_copy_diagnostic_msgs
+[4.656s] running egg_info
+[4.658s] creating diagnostic_msgs.egg-info
+[4.658s] writing diagnostic_msgs.egg-info/PKG-INFO
+[4.658s] writing dependency_links to diagnostic_msgs.egg-info/dependency_links.txt
+[4.658s] writing top-level names to diagnostic_msgs.egg-info/top_level.txt
+[4.658s] writing manifest file 'diagnostic_msgs.egg-info/SOURCES.txt'
+[4.662s] reading manifest file 'diagnostic_msgs.egg-info/SOURCES.txt'
+[4.662s] writing manifest file 'diagnostic_msgs.egg-info/SOURCES.txt'
+[4.753s] [  2%] Built target ament_cmake_python_build_diagnostic_msgs_egg
+[5.575s] [  3%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_c.dir/rosidl_generator_c/diagnostic_msgs/msg/detail/diagnostic_status__functions.c.o[0m
+[5.585s] [  5%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_c.dir/rosidl_generator_c/diagnostic_msgs/msg/detail/key_value__functions.c.o[0m
+[5.589s] [  6%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_c.dir/rosidl_generator_c/diagnostic_msgs/msg/detail/diagnostic_array__functions.c.o[0m
+[5.695s] [  7%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_c.dir/rosidl_generator_c/diagnostic_msgs/srv/detail/add_diagnostics__functions.c.o[0m
+[5.698s] [  8%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_c.dir/rosidl_generator_c/diagnostic_msgs/srv/detail/self_test__functions.c.o[0m
+[5.764s] [  8%] Built target diagnostic_msgs__cpp
+[5.808s] [ 10%] [34m[1mGenerating C++ type support for eProsima Micro XRCE-DDS[0m
+[5.822s] [ 11%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.835s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.863s] [ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.022s] [ 15%] [32m[1mLinking C shared library libdiagnostic_msgs__rosidl_generator_c.so[0m
+[6.192s] [ 15%] Built target diagnostic_msgs__rosidl_generator_c
+[6.268s] [ 16%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.268s] [ 17%] [34m[1mGenerating C type support for eProsima Micro XRCE-DDS[0m
+[6.276s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.307s] [ 20%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.089s] [ 21%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/diagnostic_msgs/msg/detail/diagnostic_array__type_support_c.cpp.o[0m
+[8.215s] [ 22%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/diagnostic_msgs/msg/diagnostic_array__type_support.cpp.o[0m
+[8.702s] [ 24%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/diagnostic_msgs/msg/diagnostic_array__type_support.cpp.o[0m
+[8.907s] [ 25%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/diagnostic_msgs/msg/diagnostic_status__type_support.cpp.o[0m
+[8.956s] [ 26%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/diagnostic_msgs/msg/detail/microxrcedds/diagnostic_array__type_support_c.c.o[0m
+[9.140s] [ 27%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/diagnostic_msgs/msg/key_value__type_support.cpp.o[0m
+[9.144s] [ 29%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/diagnostic_msgs/msg/detail/diagnostic_array__type_support.cpp.o[0m
+[9.186s] [ 30%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/diagnostic_msgs/msg/detail/dds_fastrtps/diagnostic_array__type_support.cpp.o[0m
+[9.251s] [ 31%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/diagnostic_msgs/msg/detail/microxrcedds/diagnostic_status__type_support_c.c.o[0m
+[9.283s] [ 32%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/diagnostic_msgs/srv/detail/self_test__type_support_c.cpp.o[0m
+[9.290s] [ 34%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/diagnostic_msgs/srv/add_diagnostics__type_support.cpp.o[0m
+[9.527s] [ 35%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/diagnostic_msgs/srv/self_test__type_support.cpp.o[0m
+[9.527s] [ 36%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.dir/rosidl_typesupport_microxrcedds_cpp/diagnostic_msgs/msg/detail/microxrcedds/diagnostic_array__type_support_cpp.cpp.o[0m
+[9.527s] [ 37%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/diagnostic_msgs/msg/diagnostic_status__type_support.cpp.o[0m
+[9.604s] [ 39%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/diagnostic_msgs/msg/detail/microxrcedds/key_value__type_support_c.c.o[0m
+[9.745s] [ 40%] [32m[1mLinking CXX shared library libdiagnostic_msgs__rosidl_typesupport_c.so[0m
+[9.865s] [ 41%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/diagnostic_msgs/srv/detail/microxrcedds/add_diagnostics__type_support_c.c.o[0m
+[10.064s] [ 43%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/diagnostic_msgs/msg/detail/diagnostic_array__type_support.c.o[0m
+[10.108s] [ 43%] Built target diagnostic_msgs__rosidl_typesupport_c
+[10.206s] [ 44%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c.dir/rosidl_typesupport_microxrcedds_c/diagnostic_msgs/srv/detail/microxrcedds/self_test__type_support_c.c.o[0m
+[10.280s] [ 45%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/diagnostic_msgs/msg/detail/diagnostic_status__type_support.c.o[0m
+[10.466s] [ 46%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/diagnostic_msgs/msg/detail/key_value__type_support.c.o[0m
+[10.482s] [ 48%] [32m[1mLinking C static library libdiagnostic_msgs__rosidl_typesupport_microxrcedds_c.a[0m
+[10.639s] [ 49%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.dir/rosidl_typesupport_microxrcedds_cpp/diagnostic_msgs/msg/detail/microxrcedds/diagnostic_status__type_support_cpp.cpp.o[0m
+[10.743s] [ 50%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/diagnostic_msgs/srv/detail/add_diagnostics__type_support.c.o[0m
+[10.864s] [ 50%] Built target diagnostic_msgs__rosidl_typesupport_microxrcedds_c
+[10.909s] [ 51%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/diagnostic_msgs/srv/detail/add_diagnostics__type_support_c.cpp.o[0m
+[10.947s] [ 53%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/diagnostic_msgs/srv/detail/self_test__type_support.c.o[0m
+[10.977s] [ 54%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/diagnostic_msgs/msg/detail/diagnostic_status__type_support.cpp.o[0m
+[11.020s] [ 55%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/diagnostic_msgs/srv/add_diagnostics__type_support.cpp.o[0m
+[11.072s] [ 56%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/diagnostic_msgs/msg/detail/dds_fastrtps/diagnostic_status__type_support.cpp.o[0m
+[11.191s] [ 58%] [32m[1mLinking C shared library libdiagnostic_msgs__rosidl_typesupport_introspection_c.so[0m
+[11.448s] [ 58%] Built target diagnostic_msgs__rosidl_typesupport_introspection_c
+[11.671s] [ 59%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.dir/rosidl_typesupport_microxrcedds_cpp/diagnostic_msgs/srv/detail/microxrcedds/self_test__type_support_cpp.cpp.o[0m
+[11.752s] [ 60%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/diagnostic_msgs/msg/detail/key_value__type_support_c.cpp.o[0m
+[12.096s] [ 62%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/diagnostic_msgs/srv/self_test__type_support.cpp.o[0m
+[12.339s] [ 63%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/diagnostic_msgs/msg/detail/key_value__type_support.cpp.o[0m
+[12.639s] [ 64%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/diagnostic_msgs/msg/key_value__type_support.cpp.o[0m
+[12.890s] [ 65%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.dir/rosidl_typesupport_microxrcedds_cpp/diagnostic_msgs/srv/detail/microxrcedds/add_diagnostics__type_support_cpp.cpp.o[0m
+[12.979s] [ 67%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/diagnostic_msgs/msg/detail/diagnostic_status__type_support_c.cpp.o[0m
+[13.181s] [ 68%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/diagnostic_msgs/srv/detail/dds_fastrtps/self_test__type_support.cpp.o[0m
+[13.336s] [ 69%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/diagnostic_msgs/srv/detail/self_test__type_support.cpp.o[0m
+[13.531s] [ 70%] [32m[1mLinking CXX shared library libdiagnostic_msgs__rosidl_typesupport_cpp.so[0m
+[13.753s] [ 70%] Built target diagnostic_msgs__rosidl_typesupport_cpp
+[13.759s] [ 72%] [32m[1mLinking CXX shared library libdiagnostic_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[14.107s] [ 72%] Built target diagnostic_msgs__rosidl_typesupport_fastrtps_c
+[14.109s] [ 73%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.dir/rosidl_typesupport_microxrcedds_cpp/diagnostic_msgs/msg/detail/microxrcedds/key_value__type_support_cpp.cpp.o[0m
+[14.358s] [ 74%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/diagnostic_msgs/srv/detail/dds_fastrtps/add_diagnostics__type_support.cpp.o[0m
+[14.546s] [ 75%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/diagnostic_msgs/srv/detail/add_diagnostics__type_support.cpp.o[0m
+[14.845s] [ 77%] [32m[1mLinking CXX static library libdiagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.a[0m
+[15.058s] [ 77%] Built target diagnostic_msgs__rosidl_typesupport_microxrcedds_cpp
+[15.240s] [ 78%] [32m[1mLinking CXX shared library libdiagnostic_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[15.320s] [ 79%] [32mBuilding CXX object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/diagnostic_msgs/msg/detail/dds_fastrtps/key_value__type_support.cpp.o[0m
+[15.465s] [ 79%] Built target diagnostic_msgs__rosidl_typesupport_introspection_cpp
+[15.956s] [ 81%] [32m[1mLinking CXX shared library libdiagnostic_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[16.166s] [ 81%] Built target diagnostic_msgs__rosidl_typesupport_fastrtps_cpp
+[16.231s] [ 81%] Built target diagnostic_msgs
+[16.294s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[18.180s] [ 82%] Built target diagnostic_msgs__py
+[18.236s] [ 83%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_py.dir/rosidl_generator_py/diagnostic_msgs/msg/_diagnostic_array_s.c.o[0m
+[18.416s] [ 84%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_py.dir/rosidl_generator_py/diagnostic_msgs/srv/_self_test_s.c.o[0m
+[18.580s] [ 86%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_py.dir/rosidl_generator_py/diagnostic_msgs/srv/_add_diagnostics_s.c.o[0m
+[18.751s] [ 87%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_py.dir/rosidl_generator_py/diagnostic_msgs/msg/_key_value_s.c.o[0m
+[18.911s] [ 88%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_generator_py.dir/rosidl_generator_py/diagnostic_msgs/msg/_diagnostic_status_s.c.o[0m
+[19.063s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/diagnostic_msgs/libdiagnostic_msgs__rosidl_generator_py.so[0m
+[19.170s] [ 89%] Built target diagnostic_msgs__rosidl_generator_py
+[19.227s] [ 91%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_microxrcedds_c__pyext.dir/rosidl_generator_py/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c.o[0m
+[19.401s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.474s] [ 92%] Built target diagnostic_msgs__rosidl_typesupport_microxrcedds_c__pyext
+[19.524s] [ 93%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[19.668s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.735s] [ 94%] Built target diagnostic_msgs__rosidl_typesupport_c__pyext
+[19.779s] [ 96%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[20.118s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[20.193s] [ 97%] Built target diagnostic_msgs__rosidl_typesupport_introspection_c__pyext
+[20.249s] [ 98%] [32mBuilding C object CMakeFiles/diagnostic_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[20.622s] [100%] [32m[1mLinking C shared library rosidl_generator_py/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[20.694s] [100%] Built target diagnostic_msgs__rosidl_typesupport_fastrtps_c__pyext
+[20.722s] Invoked command in '/home/stang/ros2_ws/build/diagnostic_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/diagnostic_msgs -- -j12 -l12
+[20.725s] Invoking command in '/home/stang/ros2_ws/build/diagnostic_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/diagnostic_msgs
+[20.741s] -- Install configuration: ""
+[20.742s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/ament_index/resource_index/rosidl_interfaces/diagnostic_msgs
+[20.742s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.742s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.742s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_generator_c__visibility_control.h
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__struct.h
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__functions.c
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__functions.h
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__functions.h
+[20.743s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__functions.c
+[20.744s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__type_support.h
+[20.744s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__functions.c
+[20.744s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__struct.h
+[20.744s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__struct.h
+[20.744s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__functions.h
+[20.745s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__type_support.h
+[20.745s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__type_support.h
+[20.745s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/diagnostic_status.h
+[20.745s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/diagnostic_array.h
+[20.745s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/key_value.h
+[20.746s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.746s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/add_diagnostics.h
+[20.746s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.746s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__functions.c
+[20.746s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__functions.h
+[20.747s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__type_support.h
+[20.747s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__functions.h
+[20.747s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__struct.h
+[20.747s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__functions.c
+[20.748s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__struct.h
+[20.748s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__type_support.h
+[20.748s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/self_test.h
+[20.749s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/library_path.sh
+[20.749s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/library_path.dsv
+[20.749s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_generator_c.so
+[20.750s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_generator_c.so" to ""
+[20.750s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.750s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.750s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.750s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_microxrcedds_c.h
+[20.750s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_microxrcedds_c.h
+[20.750s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/microxrcedds
+[20.751s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_microxrcedds_c.h
+[20.751s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[20.751s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.751s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.751s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_microxrcedds_c.h
+[20.751s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_microxrcedds_c.h
+[20.752s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/microxrcedds
+[20.752s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_microxrcedds_c.a
+[20.752s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.752s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.752s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.753s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_fastrtps_c.h
+[20.753s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_fastrtps_c.h
+[20.753s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_fastrtps_c.h
+[20.753s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[20.753s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.754s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.754s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_fastrtps_c.h
+[20.754s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_fastrtps_c.h
+[20.754s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_fastrtps_c.so
+[20.755s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[20.755s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.755s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.755s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.755s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__type_support.c
+[20.755s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__type_support.c
+[20.755s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__type_support.c
+[20.756s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_introspection_c.h
+[20.756s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_introspection_c.h
+[20.756s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_introspection_c.h
+[20.756s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[20.756s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.756s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.756s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__type_support.c
+[20.757s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_introspection_c.h
+[20.757s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__type_support.c
+[20.757s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_introspection_c.h
+[20.757s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_introspection_c.so
+[20.758s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_introspection_c.so" to ""
+[20.758s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_c.so
+[20.759s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_c.so" to ""
+[20.759s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.759s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.759s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[20.759s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/diagnostic_status.hpp
+[20.759s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/diagnostic_array.hpp
+[20.760s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.760s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__builder.hpp
+[20.760s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__struct.hpp
+[20.760s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__struct.hpp
+[20.760s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__builder.hpp
+[20.761s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__type_support.hpp
+[20.761s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__type_support.hpp
+[20.761s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__builder.hpp
+[20.761s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__traits.hpp
+[20.762s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__traits.hpp
+[20.762s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__traits.hpp
+[20.762s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__type_support.hpp
+[20.762s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__struct.hpp
+[20.763s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/key_value.hpp
+[20.763s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.763s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/add_diagnostics.hpp
+[20.763s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.763s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__traits.hpp
+[20.763s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__struct.hpp
+[20.764s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__traits.hpp
+[20.764s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__struct.hpp
+[20.764s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__builder.hpp
+[20.764s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__builder.hpp
+[20.765s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__type_support.hpp
+[20.765s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__type_support.hpp
+[20.765s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/self_test.hpp
+[20.765s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.765s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.766s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[20.766s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.766s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_microxrcedds_cpp.hpp
+[20.766s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_microxrcedds_cpp.hpp
+[20.766s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/microxrcedds
+[20.766s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_microxrcedds_cpp.hpp
+[20.767s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.767s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.767s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_microxrcedds_cpp.hpp
+[20.767s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/microxrcedds
+[20.767s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_microxrcedds_cpp.hpp
+[20.767s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_microxrcedds_cpp.a
+[20.769s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.769s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.769s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[20.770s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_fastrtps_cpp.hpp
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/dds_fastrtps
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_fastrtps_cpp.hpp
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_fastrtps_cpp.hpp
+[20.770s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.770s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/dds_fastrtps
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_fastrtps_cpp.hpp
+[20.770s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_fastrtps_cpp.hpp
+[20.771s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_fastrtps_cpp.so
+[20.771s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[20.771s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs
+[20.771s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg
+[20.772s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail
+[20.772s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__type_support.cpp
+[20.772s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__type_support.cpp
+[20.772s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__rosidl_typesupport_introspection_cpp.hpp
+[20.772s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_array__type_support.cpp
+[20.772s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/key_value__rosidl_typesupport_introspection_cpp.hpp
+[20.773s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__rosidl_typesupport_introspection_cpp.hpp
+[20.773s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv
+[20.773s] -- Up-to-date: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail
+[20.773s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__rosidl_typesupport_introspection_cpp.hpp
+[20.773s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__type_support.cpp
+[20.773s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/add_diagnostics__type_support.cpp
+[20.774s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/include/diagnostic_msgs/diagnostic_msgs/srv/detail/self_test__rosidl_typesupport_introspection_cpp.hpp
+[20.774s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_introspection_cpp.so
+[20.774s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[20.775s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_cpp.so
+[20.775s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_typesupport_cpp.so" to ""
+[20.775s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/pythonpath.sh
+[20.775s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/pythonpath.dsv
+[20.776s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs-4.9.0-py3.10.egg-info
+[20.776s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs-4.9.0-py3.10.egg-info/dependency_links.txt
+[20.776s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs-4.9.0-py3.10.egg-info/top_level.txt
+[20.776s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs-4.9.0-py3.10.egg-info/SOURCES.txt
+[20.776s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs-4.9.0-py3.10.egg-info/PKG-INFO
+[20.778s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs
+[20.778s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_c.c
+[20.778s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[20.778s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg
+[20.778s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_array_s.c
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_status_s.c
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_array.py
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_status.py
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_key_value_s.c
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_key_value.py
+[20.779s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/__init__.py
+[20.780s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[20.780s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[20.780s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[20.781s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv
+[20.781s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_add_diagnostics.py
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_self_test_s.c
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/__init__.py
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_self_test.py
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_add_diagnostics_s.c
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/__init__.py
+[20.783s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/libdiagnostic_msgs__rosidl_generator_py.so
+[20.784s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/_diagnostic_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c
+[20.784s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[20.784s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[20.850s] Listing '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs'...
+[20.850s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/__init__.py'...
+[20.851s] Listing '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/__init__.py'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_array.py'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_diagnostic_status.py'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/msg/_key_value.py'...
+[20.851s] Listing '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/__init__.py'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_add_diagnostics.py'...
+[20.851s] Compiling '/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/srv/_self_test.py'...
+[20.858s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[20.858s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so" to ""
+[20.858s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[20.858s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[20.859s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[20.859s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[20.860s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[20.860s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/local/lib/python3.10/dist-packages/diagnostic_msgs/diagnostic_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[20.860s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_generator_py.so
+[20.861s] -- Set runtime path of "/home/stang/ros2_ws/install/diagnostic_msgs/lib/libdiagnostic_msgs__rosidl_generator_py.so" to ""
+[20.861s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/DiagnosticArray.idl
+[20.861s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/DiagnosticStatus.idl
+[20.861s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/KeyValue.idl
+[20.861s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/AddDiagnostics.idl
+[20.862s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/SelfTest.idl
+[20.862s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/DiagnosticArray.msg
+[20.862s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/DiagnosticStatus.msg
+[20.863s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/msg/KeyValue.msg
+[20.863s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/AddDiagnostics.srv
+[20.863s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/AddDiagnostics_Request.msg
+[20.863s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/AddDiagnostics_Response.msg
+[20.864s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/SelfTest.srv
+[20.864s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/SelfTest_Request.msg
+[20.864s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/srv/SelfTest_Response.msg
+[20.864s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/ament_index/resource_index/package_run_dependencies/diagnostic_msgs
+[20.865s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/ament_index/resource_index/parent_prefix_path/diagnostic_msgs
+[20.865s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/ament_prefix_path.sh
+[20.865s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/ament_prefix_path.dsv
+[20.866s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/path.sh
+[20.866s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/environment/path.dsv
+[20.866s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/local_setup.bash
+[20.866s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/local_setup.sh
+[20.866s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/local_setup.zsh
+[20.867s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/local_setup.dsv
+[20.867s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/package.dsv
+[20.867s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/ament_index/resource_index/packages/diagnostic_msgs
+[20.868s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_generator_cExport.cmake
+[20.868s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_generator_cExport-noconfig.cmake
+[20.869s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[20.869s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[20.870s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_introspection_cExport.cmake
+[20.870s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[20.870s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_cExport.cmake
+[20.870s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[20.871s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_generator_cppExport.cmake
+[20.871s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[20.871s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[20.872s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[20.872s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[20.872s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_cppExport.cmake
+[20.873s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[20.873s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_generator_pyExport.cmake
+[20.873s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/export_diagnostic_msgs__rosidl_generator_pyExport-noconfig.cmake
+[20.873s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/rosidl_cmake-extras.cmake
+[20.874s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.874s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.874s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[20.874s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[20.874s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[20.875s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[20.875s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgsConfig.cmake
+[20.875s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/cmake/diagnostic_msgsConfig-version.cmake
+[20.875s] -- Installing: /home/stang/ros2_ws/install/diagnostic_msgs/share/diagnostic_msgs/package.xml
+[20.880s] Invoked command in '/home/stang/ros2_ws/build/diagnostic_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/diagnostic_msgs

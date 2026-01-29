@@ -1,0 +1,36 @@
+[0.063s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_utilities': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_utilities -- -j8 -l8
+[0.379s] [ 30%] Built target micro_ros_utilities
+[0.404s] [ 50%] Built target gtest
+[0.543s] [ 70%] Built target gtest_main
+[0.724s] [35m[1mConsolidate compiler generated dependencies of target micro_ros_utilities_test[0m
+[0.784s] [100%] Built target micro_ros_utilities_test
+[0.855s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_utilities' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_utilities -- -j8 -l8
+[0.866s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_utilities': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_utilities
+[1.005s] -- Install configuration: ""
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/visibility_control.h
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/string_utilities.h
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/type_utilities.h
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/lib/libmicro_ros_utilities.a
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.sh
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.dsv
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/package_run_dependencies/micro_ros_utilities
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/parent_prefix_path/micro_ros_utilities
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.sh
+[1.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.dsv
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.sh
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.dsv
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.bash
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.sh
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.zsh
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.dsv
+[1.006s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.dsv
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/packages/micro_ros_utilities
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_libraries-extras.cmake
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig.cmake
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig-version.cmake
+[1.006s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.xml
+[1.013s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_utilities' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_utilities

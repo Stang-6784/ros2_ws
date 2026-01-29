@@ -1,0 +1,230 @@
+[0.263s] Invoking command in '/home/stang/ros2_ws/build/trajectory_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/trajectory_msgs -- -j8 -l8
+[2.772s] [  1%] Built target trajectory_msgs__cpp
+[2.772s] [ 10%] Built target trajectory_msgs__rosidl_generator_c
+[2.772s] [ 18%] Built target trajectory_msgs__rosidl_typesupport_cpp
+[2.772s] [ 27%] Built target trajectory_msgs__rosidl_typesupport_introspection_cpp
+[2.772s] [ 27%] Built target ament_cmake_python_copy_trajectory_msgs
+[2.772s] [ 36%] Built target trajectory_msgs__rosidl_typesupport_introspection_c
+[2.772s] [ 44%] Built target trajectory_msgs__rosidl_typesupport_microxrcedds_cpp
+[2.772s] [ 53%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_cpp
+[2.772s] [ 62%] Built target trajectory_msgs__rosidl_typesupport_c
+[2.772s] [ 71%] Built target trajectory_msgs__rosidl_typesupport_microxrcedds_c
+[2.772s] [ 79%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_c
+[2.772s] [ 79%] Built target trajectory_msgs
+[2.773s] [ 81%] Built target trajectory_msgs__py
+[2.773s] [ 88%] Built target trajectory_msgs__rosidl_generator_py
+[2.773s] [ 91%] Built target trajectory_msgs__rosidl_typesupport_introspection_c__pyext
+[2.773s] [ 94%] Built target trajectory_msgs__rosidl_typesupport_c__pyext
+[2.773s] [ 97%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.783s] [100%] Built target trajectory_msgs__rosidl_typesupport_microxrcedds_c__pyext
+[3.010s] running egg_info
+[3.010s] writing trajectory_msgs.egg-info/PKG-INFO
+[3.010s] writing dependency_links to trajectory_msgs.egg-info/dependency_links.txt
+[3.010s] writing top-level names to trajectory_msgs.egg-info/top_level.txt
+[3.011s] reading manifest file 'trajectory_msgs.egg-info/SOURCES.txt'
+[3.011s] writing manifest file 'trajectory_msgs.egg-info/SOURCES.txt'
+[3.098s] [100%] Built target ament_cmake_python_build_trajectory_msgs_egg
+[3.152s] Invoked command in '/home/stang/ros2_ws/build/trajectory_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/trajectory_msgs -- -j8 -l8
+[3.153s] Invoking command in '/home/stang/ros2_ws/build/trajectory_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/trajectory_msgs
+[3.171s] -- Install configuration: ""
+[3.172s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/ament_index/resource_index/rosidl_interfaces/trajectory_msgs
+[3.172s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.173s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory_point.h
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__functions.c
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__functions.h
+[3.180s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.h
+[3.181s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__functions.h
+[3.181s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__struct.h
+[3.182s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.h
+[3.182s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__struct.h
+[3.182s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.h
+[3.182s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.h
+[3.184s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__struct.h
+[3.187s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__functions.c
+[3.187s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__functions.h
+[3.187s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__functions.c
+[3.188s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__functions.h
+[3.193s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__struct.h
+[3.195s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__functions.c
+[3.196s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory_point.h
+[3.196s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory.h
+[3.197s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory.h
+[3.198s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/library_path.sh
+[3.198s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/library_path.dsv
+[3.202s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_c.so
+[3.202s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.210s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.210s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.210s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_fastrtps_c.h
+[3.211s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_fastrtps_c.h
+[3.211s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_fastrtps_c.h
+[3.214s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_fastrtps_c.h
+[3.215s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.222s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_c.so
+[3.223s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.224s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.224s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory.hpp
+[3.225s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.236s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory.hpp
+[3.237s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__struct.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__struct.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__builder.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__builder.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__struct.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__traits.hpp
+[3.238s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__traits.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__builder.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__traits.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__struct.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__builder.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__traits.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory_point.hpp
+[3.239s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory_point.hpp
+[3.244s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.245s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.247s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.248s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.252s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/dds_fastrtps
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.253s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.255s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.255s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.273s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_microxrcedds_c.h
+[3.273s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_microxrcedds_c.h
+[3.273s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_microxrcedds_c.h
+[3.273s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/microxrcedds
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_microxrcedds_c.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_microxrcedds_c.a
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_introspection_c.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_introspection_c.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.c
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.c
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_introspection_c.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.c
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.c
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_introspection_c.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_c.so
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_c.so
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_microxrcedds_cpp.hpp
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_microxrcedds_cpp.hpp
+[3.279s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_microxrcedds_cpp.hpp
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/microxrcedds
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_microxrcedds_cpp.hpp
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_microxrcedds_cpp.a
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[3.280s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[3.281s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.cpp
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.cpp
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.cpp
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.cpp
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_cpp.so
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_cpp.so
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/pythonpath.sh
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/pythonpath.dsv
+[3.301s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-4.9.0-py3.10.egg-info
+[3.301s] -- Installing: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-4.9.0-py3.10.egg-info/dependency_links.txt
+[3.301s] -- Installing: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-4.9.0-py3.10.egg-info/top_level.txt
+[3.301s] -- Installing: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-4.9.0-py3.10.egg-info/SOURCES.txt
+[3.302s] -- Installing: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-4.9.0-py3.10.egg-info/PKG-INFO
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/libtrajectory_msgs__rosidl_generator_py.so
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory.py
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_point.py
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory.py
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_s.c
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_s.c
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_point.py
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_point_s.c
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/__init__.py
+[3.302s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_point_s.c
+[3.303s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.303s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.305s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[3.305s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/__init__.py
+[3.305s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c
+[3.305s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.305s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_c.c
+[3.375s] Listing '/home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs'...
+[3.375s] Listing '/home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg'...
+[3.391s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[3.391s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.391s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.397s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.399s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_py.so
+[3.401s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectory.idl
+[3.402s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectoryPoint.idl
+[3.404s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectory.idl
+[3.404s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectoryPoint.idl
+[3.404s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectory.msg
+[3.404s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectoryPoint.msg
+[3.404s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectory.msg
+[3.408s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectoryPoint.msg
+[3.408s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/ament_index/resource_index/package_run_dependencies/trajectory_msgs
+[3.409s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/ament_index/resource_index/parent_prefix_path/trajectory_msgs
+[3.409s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/ament_prefix_path.sh
+[3.409s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/ament_prefix_path.dsv
+[3.409s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/path.sh
+[3.409s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/environment/path.dsv
+[3.413s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/local_setup.bash
+[3.413s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/local_setup.sh
+[3.413s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/local_setup.zsh
+[3.413s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/local_setup.dsv
+[3.414s] -- Installing: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/package.dsv
+[3.414s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/ament_index/resource_index/packages/trajectory_msgs
+[3.414s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cExport.cmake
+[3.414s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.414s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.416s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.420s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cppExport.cmake
+[3.423s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.424s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.425s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.425s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.426s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cExport.cmake
+[3.427s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.428s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.428s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.430s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cppExport.cmake
+[3.430s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.431s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_pyExport.cmake
+[3.431s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_pyExport-noconfig.cmake
+[3.432s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake-extras.cmake
+[3.433s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.433s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.434s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[3.434s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[3.436s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.444s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.445s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgsConfig.cmake
+[3.445s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgsConfig-version.cmake
+[3.445s] -- Up-to-date: /home/stang/ros2_ws/install/trajectory_msgs/share/trajectory_msgs/package.xml
+[3.474s] Invoked command in '/home/stang/ros2_ws/build/trajectory_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/trajectory_msgs

@@ -1,0 +1,10 @@
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/Goals.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/GridCells.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/MapMetaData.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/OccupancyGrid.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/Odometry.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:msg/Path.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:srv/GetMap.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:srv/GetPlan.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:srv/LoadMap.idl
+/home/stang/ros2_ws/build/nav_msgs/rosidl_adapter/nav_msgs:srv/SetMap.idl

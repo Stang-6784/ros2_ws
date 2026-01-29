@@ -1,0 +1,39 @@
+[1.154s] Invoking command in '/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs_py': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/build/sensor_msgs_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../../build/sensor_msgs_py build --build-base /home/stang/ros2_ws/build/sensor_msgs_py/build install --record /home/stang/ros2_ws/build/sensor_msgs_py/install.log --single-version-externally-managed install_data
+[1.397s] running egg_info
+[1.397s] creating ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info
+[1.398s] writing ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/PKG-INFO
+[1.398s] writing dependency_links to ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/dependency_links.txt
+[1.398s] writing requirements to ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/requires.txt
+[1.398s] writing top-level names to ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/top_level.txt
+[1.398s] writing manifest file '../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[1.418s] reading manifest file '../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[1.419s] adding license file 'LICENSE'
+[1.420s] writing manifest file '../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[1.421s] running build
+[1.421s] running build_py
+[1.422s] creating /home/stang/ros2_ws/build/sensor_msgs_py/build
+[1.422s] creating /home/stang/ros2_ws/build/sensor_msgs_py/build/lib
+[1.422s] creating /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[1.422s] copying sensor_msgs_py/point_cloud2.py -> /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[1.508s] copying sensor_msgs_py/numpy_compat.py -> /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[1.546s] copying sensor_msgs_py/__init__.py -> /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[1.546s] running install
+[1.546s] running install_lib
+[1.547s] creating /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[1.547s] copying /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py/point_cloud2.py -> /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[1.547s] copying /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py/numpy_compat.py -> /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[1.547s] copying /home/stang/ros2_ws/build/sensor_msgs_py/build/lib/sensor_msgs_py/__init__.py -> /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[1.549s] byte-compiling /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/point_cloud2.py to point_cloud2.cpython-310.pyc
+[1.553s] byte-compiling /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/numpy_compat.py to numpy_compat.cpython-310.pyc
+[1.554s] byte-compiling /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/__init__.py to __init__.cpython-310.pyc
+[1.554s] running install_data
+[1.554s] creating /home/stang/ros2_ws/install/sensor_msgs_py/share/ament_index
+[1.554s] creating /home/stang/ros2_ws/install/sensor_msgs_py/share/ament_index/resource_index
+[1.554s] creating /home/stang/ros2_ws/install/sensor_msgs_py/share/ament_index/resource_index/packages
+[1.555s] copying resource/sensor_msgs_py -> /home/stang/ros2_ws/install/sensor_msgs_py/share/ament_index/resource_index/packages
+[1.555s] copying package.xml -> /home/stang/ros2_ws/install/sensor_msgs_py/share/sensor_msgs_py
+[1.556s] running install_egg_info
+[1.558s] Copying ../../../../../../build/sensor_msgs_py/sensor_msgs_py.egg-info to /home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py-4.9.0-py3.10.egg-info
+[1.559s] running install_scripts
+[1.582s] writing list of installed files to '/home/stang/ros2_ws/build/sensor_msgs_py/install.log'
+[1.615s] Invoked command in '/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/sensor_msgs_py' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/build/sensor_msgs_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stang/ros2_ws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../../build/sensor_msgs_py build --build-base /home/stang/ros2_ws/build/sensor_msgs_py/build install --record /home/stang/ros2_ws/build/sensor_msgs_py/install.log --single-version-externally-managed install_data

@@ -1,0 +1,318 @@
+[0.146s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/install/common_interfaces:/home/stang/ros2_ws/install/trajectory_msgs:/home/stang/ros2_ws/install/teleop_twist_joy:/home/stang/ros2_ws/install/stereo_msgs:/home/stang/ros2_ws/install/std_srvs:/home/stang/ros2_ws/install/shape_msgs:/home/stang/ros2_ws/install/nav_msgs:/home/stang/ros2_ws/install/diagnostic_msgs:/home/stang/ros2_ws/install/actionlib_msgs:/home/stang/ros2_ws/install/statistics_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/install/rosgraph_msgs:/home/stang/ros2_ws/install/composition_interfaces:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/micro_ros_agent:/home/stang/ros2_ws/install/lifecycle_msgs:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:/home/stang/ros2_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/install/teleop_twist_joy/lib:/home/stang/ros2_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/install/std_srvs/lib:/home/stang/ros2_ws/install/shape_msgs/lib:/home/stang/ros2_ws/install/nav_msgs/lib:/home/stang/ros2_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/test_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/action_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_srvs/lib:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc/lib:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_demos_rclc -- -j12 -l12
+[0.300s] [  0%] [34m[1mPerforming build step for 'int32_publisher'[0m
+[0.303s] [  0%] [34m[1mPerforming build step for 'subscription_count'[0m
+[0.304s] [  1%] [34m[1mPerforming build step for 'int32_subscriber'[0m
+[0.309s] [  1%] [34m[1mPerforming build step for 'publisher_count'[0m
+[0.311s] [  2%] [34m[1mPerforming build step for 'configured_publisher'[0m
+[0.312s] [  3%] [34m[1mPerforming build step for 'graph_visualizer'[0m
+[0.313s] [  4%] [34m[1mPerforming build step for 'configured_subscriber'[0m
+[0.324s] [  5%] [34m[1mPerforming build step for 'int32_multinode'[0m
+[0.324s] [  5%] [34m[1mPerforming build step for 'addtwoints_server'[0m
+[0.324s] [  5%] [34m[1mPerforming build step for 'fibonacci_action_client'[0m
+[0.335s] [  6%] [34m[1mPerforming build step for 'fibonacci_action_server'[0m
+[0.336s] [  6%] [34m[1mPerforming build step for 'addtwoints_client'[0m
+[0.497s] [100%] Built target subscription_count
+[0.505s] [100%] Built target int32_publisher
+[0.506s] [100%] Built target graph_visualizer
+[0.517s] [100%] Built target int32_multinode
+[0.536s] [100%] Built target publisher_count
+[0.536s] [100%] Built target fibonacci_action_server
+[0.536s] [100%] Built target configured_subscriber
+[0.540s] [100%] Built target int32_subscriber
+[0.545s] [100%] Built target configured_publisher
+[0.564s] [100%] Built target fibonacci_action_client
+[0.580s] [100%] Built target addtwoints_server
+[0.580s] [100%] Built target addtwoints_client
+[0.580s] [  7%] [34m[1mPerforming install step for 'int32_publisher'[0m
+[0.581s] [  7%] [34m[1mPerforming install step for 'subscription_count'[0m
+[0.596s] [  7%] [34m[1mPerforming install step for 'graph_visualizer'[0m
+[0.596s] [  8%] [34m[1mPerforming install step for 'publisher_count'[0m
+[0.596s] [  8%] [34m[1mPerforming install step for 'int32_multinode'[0m
+[0.601s] [  8%] [34m[1mPerforming install step for 'int32_subscriber'[0m
+[0.605s] [  8%] [34m[1mPerforming install step for 'configured_subscriber'[0m
+[0.621s] [  8%] [34m[1mPerforming install step for 'fibonacci_action_server'[0m
+[0.623s] [  8%] [34m[1mPerforming install step for 'configured_publisher'[0m
+[0.642s] [  8%] [34m[1mPerforming install step for 'fibonacci_action_client'[0m
+[0.654s] [  9%] [34m[1mPerforming install step for 'addtwoints_client'[0m
+[0.665s] [ 10%] [34m[1mPerforming install step for 'addtwoints_server'[0m
+[0.761s] [100%] Built target graph_visualizer
+[0.761s] [100%] Built target publisher_count
+[0.761s] [100%] Built target configured_subscriber
+[0.767s] [100%] Built target int32_publisher
+[0.787s] [100%] Built target int32_subscriber
+[0.787s] [100%] Built target subscription_count
+[0.797s] [100%] Built target configured_publisher
+[0.806s] [100%] Built target int32_multinode
+[0.817s] [100%] Built target fibonacci_action_server
+[0.817s] [36mInstall the project...[0m
+[0.821s] [100%] Built target fibonacci_action_client
+[0.823s] [36mInstall the project...[0m
+[0.833s] [36mInstall the project...[0m
+[0.834s] [100%] Built target addtwoints_client
+[0.835s] [100%] Built target addtwoints_server
+[0.847s] [36mInstall the project...[0m
+[0.849s] -- Install configuration: ""
+[0.849s] [36mInstall the project...[0m
+[0.849s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/graph_visualizer/graph_visualizer
+[0.849s] [36mInstall the project...[0m
+[0.851s] -- Install configuration: ""
+[0.852s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_subscriber/configured_subscriber
+[0.869s] -- Install configuration: ""
+[0.870s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher/int32_publisher
+[0.871s] [36mInstall the project...[0m
+[0.871s] [36mInstall the project...[0m
+[0.873s] -- Install configuration: ""
+[0.873s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/subscription_count/subscription_count
+[0.882s] -- Install configuration: ""
+[0.882s] -- Install configuration: ""
+[0.882s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/publisher_count/publisher_count
+[0.882s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_subscriber/int32_subscriber
+[0.888s] [36mInstall the project...[0m
+[0.895s] -- Install configuration: ""
+[0.895s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_publisher/configured_publisher
+[0.895s] -- Install configuration: ""
+[0.895s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_multinode/int32_multinode
+[0.896s] [36mInstall the project...[0m
+[0.909s] [36mInstall the project...[0m
+[0.911s] -- Install configuration: ""
+[0.912s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_client/fibonacci_action_client
+[0.914s] [36mInstall the project...[0m
+[0.928s] [ 10%] [34m[1mCompleted 'configured_subscriber'[0m
+[0.928s] [ 10%] [34m[1mCompleted 'graph_visualizer'[0m
+[0.928s] -- Install configuration: ""
+[0.928s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_client/addtwoints_client
+[0.935s] -- Install configuration: ""
+[0.935s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_server/fibonacci_action_server
+[0.941s] -- Install configuration: ""
+[0.942s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_server/addtwoints_server
+[0.945s] [ 11%] [34m[1mCompleted 'subscription_count'[0m
+[0.947s] [ 12%] [34m[1mCompleted 'publisher_count'[0m
+[0.947s] [ 12%] [34m[1mCompleted 'int32_subscriber'[0m
+[0.953s] [ 13%] [34m[1mCompleted 'int32_publisher'[0m
+[0.955s] [ 13%] [34m[1mCompleted 'int32_multinode'[0m
+[0.961s] [ 13%] [34m[1mCompleted 'configured_publisher'[0m
+[0.986s] [ 13%] [34m[1mCompleted 'addtwoints_client'[0m
+[0.997s] [ 14%] [34m[1mCompleted 'fibonacci_action_client'[0m
+[1.013s] [ 14%] [34m[1mCompleted 'fibonacci_action_server'[0m
+[1.026s] [ 15%] [34m[1mCompleted 'addtwoints_server'[0m
+[1.030s] [ 17%] Built target configured_subscriber
+[1.063s] [ 20%] Built target graph_visualizer
+[1.063s] [ 22%] Built target int32_subscriber
+[1.072s] [ 24%] Built target int32_publisher
+[1.084s] [ 27%] Built target subscription_count
+[1.085s] [ 31%] Built target configured_publisher
+[1.085s] [ 32%] Built target publisher_count
+[1.090s] [ 34%] Built target addtwoints_client
+[1.109s] [ 36%] Built target int32_multinode
+[1.109s] [ 39%] Built target fibonacci_action_client
+[1.127s] [ 39%] [34m[1mPerforming build step for 'int32_publisher_subscriber'[0m
+[1.133s] [ 42%] Built target fibonacci_action_server
+[1.143s] [ 43%] [34m[1mPerforming build step for 'ping_uros_agent'[0m
+[1.156s] [ 44%] [34m[1mPerforming build step for 'ping_pong'[0m
+[1.157s] [ 44%] [34m[1mPerforming build step for 'fragmented_publication'[0m
+[1.160s] [ 44%] [34m[1mPerforming build step for 'fragmented_subscription'[0m
+[1.161s] [ 45%] [34m[1mPerforming build step for 'timer'[0m
+[1.174s] [ 47%] Built target addtwoints_server
+[1.175s] [ 47%] [34m[1mPerforming build step for 'complex_msg_subscriber'[0m
+[1.197s] [ 48%] [34m[1mPerforming build step for 'complex_msg_publisher'[0m
+[1.201s] [ 48%] [34m[1mPerforming build step for 'string_subscriber'[0m
+[1.201s] [ 49%] [34m[1mPerforming build step for 'string_publisher'[0m
+[1.217s] [ 50%] [34m[1mPerforming build step for 'autodiscover_agent'[0m
+[1.256s] [ 51%] [34m[1mPerforming build step for 'static_type_handling'[0m
+[1.290s] [100%] Built target int32_publisher_subscriber
+[1.313s] [100%] Built target ping_uros_agent
+[1.320s] [100%] Built target fragmented_subscription
+[1.328s] [100%] Built target fragmented_publication
+[1.332s] [100%] Built target ping_pong
+[1.341s] [100%] Built target timer
+[1.349s] [ 51%] [34m[1mPerforming install step for 'int32_publisher_subscriber'[0m
+[1.354s] [100%] Built target complex_msg_subscriber
+[1.372s] [100%] Built target string_subscriber
+[1.372s] [100%] Built target complex_msg_publisher
+[1.380s] [ 52%] [34m[1mPerforming install step for 'fragmented_subscription'[0m
+[1.392s] [100%] Built target string_publisher
+[1.392s] [ 53%] [34m[1mPerforming install step for 'ping_uros_agent'[0m
+[1.392s] [ 54%] [34m[1mPerforming install step for 'fragmented_publication'[0m
+[1.402s] [100%] Built target autodiscover_agent
+[1.412s] [ 54%] [34m[1mPerforming install step for 'timer'[0m
+[1.422s] [ 54%] [34m[1mPerforming install step for 'ping_pong'[0m
+[1.424s] [ 55%] [34m[1mPerforming install step for 'complex_msg_subscriber'[0m
+[1.446s] [100%] Built target static_type_handling
+[1.446s] [ 56%] [34m[1mPerforming install step for 'complex_msg_publisher'[0m
+[1.448s] [ 57%] [34m[1mPerforming install step for 'string_subscriber'[0m
+[1.466s] [ 57%] [34m[1mPerforming install step for 'string_publisher'[0m
+[1.467s] [ 57%] [34m[1mPerforming install step for 'autodiscover_agent'[0m
+[1.496s] [ 57%] [34m[1mPerforming install step for 'static_type_handling'[0m
+[1.521s] [100%] Built target int32_publisher_subscriber
+[1.569s] [100%] Built target ping_uros_agent
+[1.572s] [100%] Built target fragmented_publication
+[1.588s] [100%] Built target fragmented_subscription
+[1.598s] [36mInstall the project...[0m
+[1.598s] [100%] Built target ping_pong
+[1.598s] [100%] Built target timer
+[1.612s] [100%] Built target complex_msg_publisher
+[1.616s] [100%] Built target complex_msg_subscriber
+[1.624s] -- Install configuration: ""
+[1.624s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher_subscriber/int32_publisher_subscriber
+[1.624s] [100%] Built target autodiscover_agent
+[1.632s] [100%] Built target string_publisher
+[1.632s] [100%] Built target string_subscriber
+[1.640s] [36mInstall the project...[0m
+[1.657s] [36mInstall the project...[0m
+[1.665s] [100%] Built target static_type_handling
+[1.666s] -- Install configuration: ""
+[1.669s] [36mInstall the project...[0m
+[1.669s] [36mInstall the project...[0m
+[1.669s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_uros_agent/ping_uros_agent
+[1.674s] [36mInstall the project...[0m
+[1.681s] -- Install configuration: ""
+[1.682s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_publication/fragmented_publication
+[1.684s] [36mInstall the project...[0m
+[1.686s] [36mInstall the project...[0m
+[1.692s] [36mInstall the project...[0m
+[1.692s] -- Install configuration: ""
+[1.692s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_subscription/fragmented_subscription
+[1.704s] -- Install configuration: ""
+[1.704s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_pong/ping_pong
+[1.708s] -- Install configuration: ""
+[1.709s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/timer/timer
+[1.709s] [36mInstall the project...[0m
+[1.716s] [36mInstall the project...[0m
+[1.719s] -- Install configuration: ""
+[1.720s] -- Install configuration: ""
+[1.720s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_publisher/string_publisher
+[1.720s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_subscriber/complex_msg_subscriber
+[1.734s] -- Install configuration: ""
+[1.734s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/autodiscover_agent/autodiscover_agent
+[1.734s] [ 57%] [34m[1mCompleted 'ping_uros_agent'[0m
+[1.740s] [ 58%] [34m[1mCompleted 'int32_publisher_subscriber'[0m
+[1.742s] -- Install configuration: ""
+[1.742s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_publisher/complex_msg_publisher
+[1.742s] [ 58%] [34m[1mCompleted 'fragmented_publication'[0m
+[1.753s] -- Install configuration: ""
+[1.753s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_subscriber/string_subscriber
+[1.761s] [36mInstall the project...[0m
+[1.767s] [ 59%] [34m[1mCompleted 'fragmented_subscription'[0m
+[1.775s] [ 59%] [34m[1mCompleted 'ping_pong'[0m
+[1.789s] [ 59%] [34m[1mCompleted 'timer'[0m
+[1.789s] -- Install configuration: ""
+[1.790s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/static_type_handling/static_type_handling
+[1.790s] [ 59%] [34m[1mCompleted 'string_publisher'[0m
+[1.800s] [ 59%] [34m[1mCompleted 'autodiscover_agent'[0m
+[1.811s] [ 60%] [34m[1mCompleted 'complex_msg_subscriber'[0m
+[1.827s] [ 61%] [34m[1mCompleted 'string_subscriber'[0m
+[1.832s] [ 61%] [34m[1mCompleted 'complex_msg_publisher'[0m
+[1.858s] [ 61%] [34m[1mCompleted 'static_type_handling'[0m
+[1.873s] [ 64%] Built target int32_publisher_subscriber
+[1.881s] [ 66%] Built target fragmented_publication
+[1.901s] [ 69%] Built target timer
+[1.905s] [ 71%] Built target fragmented_subscription
+[1.914s] [ 73%] Built target string_publisher
+[1.922s] [ 75%] Built target complex_msg_subscriber
+[1.924s] [ 76%] Built target ping_uros_agent
+[1.926s] [ 79%] Built target ping_pong
+[1.942s] [ 82%] Built target autodiscover_agent
+[1.948s] [ 83%] Built target complex_msg_publisher
+[1.951s] [ 83%] [34m[1mPerforming build step for 'epoch_synchronization'[0m
+[1.952s] [ 85%] Built target string_subscriber
+[1.964s] [ 85%] [34m[1mPerforming build step for 'parameter_server'[0m
+[1.975s] [ 85%] [34m[1mPerforming build step for 'multithread_publisher_subscriber'[0m
+[1.975s] [ 88%] Built target static_type_handling
+[2.074s] [100%] Built target epoch_synchronization
+[2.087s] [100%] Built target parameter_server
+[2.095s] [100%] Built target multithread_publisher_subscriber
+[2.124s] [ 89%] [34m[1mPerforming install step for 'epoch_synchronization'[0m
+[2.136s] [ 89%] [34m[1mPerforming install step for 'parameter_server'[0m
+[2.144s] [ 90%] [34m[1mPerforming install step for 'multithread_publisher_subscriber'[0m
+[2.251s] [100%] Built target epoch_synchronization
+[2.264s] [100%] Built target parameter_server
+[2.272s] [100%] Built target multithread_publisher_subscriber
+[2.304s] [36mInstall the project...[0m
+[2.314s] [36mInstall the project...[0m
+[2.325s] [36mInstall the project...[0m
+[2.325s] -- Install configuration: ""
+[2.325s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/epoch_synchronization/epoch_synchronization
+[2.337s] -- Install configuration: ""
+[2.337s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/parameter_server/parameter_server
+[2.347s] -- Install configuration: ""
+[2.348s] -- Up-to-date: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/multithread_publisher_subscriber/multithread_publisher_subscriber
+[2.378s] [ 91%] [34m[1mCompleted 'epoch_synchronization'[0m
+[2.391s] [ 92%] [34m[1mCompleted 'parameter_server'[0m
+[2.397s] [ 93%] [34m[1mCompleted 'multithread_publisher_subscriber'[0m
+[2.462s] [ 95%] Built target epoch_synchronization
+[2.475s] [ 98%] Built target parameter_server
+[2.478s] [100%] Built target multithread_publisher_subscriber
+[2.502s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/install/common_interfaces:/home/stang/ros2_ws/install/trajectory_msgs:/home/stang/ros2_ws/install/teleop_twist_joy:/home/stang/ros2_ws/install/stereo_msgs:/home/stang/ros2_ws/install/std_srvs:/home/stang/ros2_ws/install/shape_msgs:/home/stang/ros2_ws/install/nav_msgs:/home/stang/ros2_ws/install/diagnostic_msgs:/home/stang/ros2_ws/install/actionlib_msgs:/home/stang/ros2_ws/install/statistics_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/install/rosgraph_msgs:/home/stang/ros2_ws/install/composition_interfaces:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/micro_ros_agent:/home/stang/ros2_ws/install/lifecycle_msgs:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:/home/stang/ros2_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/install/teleop_twist_joy/lib:/home/stang/ros2_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/install/std_srvs/lib:/home/stang/ros2_ws/install/shape_msgs/lib:/home/stang/ros2_ws/install/nav_msgs/lib:/home/stang/ros2_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/test_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/action_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_srvs/lib:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc/lib:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_demos_rclc -- -j12 -l12
+[2.504s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/install/common_interfaces:/home/stang/ros2_ws/install/trajectory_msgs:/home/stang/ros2_ws/install/teleop_twist_joy:/home/stang/ros2_ws/install/stereo_msgs:/home/stang/ros2_ws/install/std_srvs:/home/stang/ros2_ws/install/shape_msgs:/home/stang/ros2_ws/install/nav_msgs:/home/stang/ros2_ws/install/diagnostic_msgs:/home/stang/ros2_ws/install/actionlib_msgs:/home/stang/ros2_ws/install/statistics_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/install/rosgraph_msgs:/home/stang/ros2_ws/install/composition_interfaces:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/micro_ros_agent:/home/stang/ros2_ws/install/lifecycle_msgs:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:/home/stang/ros2_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/install/teleop_twist_joy/lib:/home/stang/ros2_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/install/std_srvs/lib:/home/stang/ros2_ws/install/shape_msgs/lib:/home/stang/ros2_ws/install/nav_msgs/lib:/home/stang/ros2_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/test_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/action_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_srvs/lib:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc/lib:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_demos_rclc
+[2.520s] -- Install configuration: ""
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_subscription
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_subscription/fragmented_subscription
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_subscriber
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_subscriber/configured_subscriber
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_subscriber
+[2.521s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_subscriber/complex_msg_subscriber
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher/int32_publisher
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher_subscriber
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher_subscriber/int32_publisher_subscriber
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_client
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_client/addtwoints_client
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_publisher
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_publisher/string_publisher
+[2.522s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/publisher_count
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/publisher_count/publisher_count
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/graph_visualizer
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/graph_visualizer/graph_visualizer
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/subscription_count
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/subscription_count/subscription_count
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_uros_agent
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_uros_agent/ping_uros_agent
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_subscriber
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_subscriber/int32_subscriber
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_multinode
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_multinode/int32_multinode
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_server
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_server/fibonacci_action_server
+[2.523s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_publisher
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_publisher/complex_msg_publisher
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/static_type_handling
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/static_type_handling/static_type_handling
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_client
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_client/fibonacci_action_client
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_subscriber
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_subscriber/string_subscriber
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/timer
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/timer/timer
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_publication
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_publication/fragmented_publication
+[2.524s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/autodiscover_agent
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/autodiscover_agent/autodiscover_agent
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/parameter_server
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/parameter_server/parameter_server
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_pong
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_pong/ping_pong
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/multithread_publisher_subscriber
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/multithread_publisher_subscriber/multithread_publisher_subscriber
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_publisher
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_publisher/configured_publisher
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/epoch_synchronization
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/epoch_synchronization/epoch_synchronization
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_server
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_server/addtwoints_server
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/package_run_dependencies/micro_ros_demos_rclc
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/parent_prefix_path/micro_ros_demos_rclc
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/ament_prefix_path.sh
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/ament_prefix_path.dsv
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/path.sh
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/path.dsv
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.bash
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.sh
+[2.525s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.zsh
+[2.526s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.dsv
+[2.526s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/package.dsv
+[2.526s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/packages/micro_ros_demos_rclc
+[2.526s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/cmake/micro_ros_demos_rclcConfig.cmake
+[2.526s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/cmake/micro_ros_demos_rclcConfig-version.cmake
+[2.526s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/package.xml
+[2.528s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/install/common_interfaces:/home/stang/ros2_ws/install/trajectory_msgs:/home/stang/ros2_ws/install/teleop_twist_joy:/home/stang/ros2_ws/install/stereo_msgs:/home/stang/ros2_ws/install/std_srvs:/home/stang/ros2_ws/install/shape_msgs:/home/stang/ros2_ws/install/nav_msgs:/home/stang/ros2_ws/install/diagnostic_msgs:/home/stang/ros2_ws/install/actionlib_msgs:/home/stang/ros2_ws/install/statistics_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/install/rosgraph_msgs:/home/stang/ros2_ws/install/composition_interfaces:/home/stang/ros2_ws/install/micro_ros_setup:/home/stang/ros2_ws/install/micro_ros_agent:/home/stang/ros2_ws/install/lifecycle_msgs:/home/stang/ros2_ws/install/cmake_package:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:/home/stang/ros2_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/install/teleop_twist_joy/lib:/home/stang/ros2_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/install/std_srvs/lib:/home/stang/ros2_ws/install/shape_msgs/lib:/home/stang/ros2_ws/install/nav_msgs/lib:/home/stang/ros2_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/test_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/action_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_srvs/lib:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/std_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg/lib:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/src/microros_ws/install/rclc/lib:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent/lib:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs/lib:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_demos_rclc

@@ -125,7 +125,7 @@ micro_ros_utilities_test: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesuppo
 micro_ros_utilities_test: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_fastrtps_cpp.so
 micro_ros_utilities_test: /opt/ros/humble/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so
 micro_ros_utilities_test: /opt/ros/humble/lib/librosidl_typesupport_fastrtps_cpp.so
-micro_ros_utilities_test: /opt/ros/humble/lib/libfastcdr.so.1.0.24
+micro_ros_utilities_test: /opt/ros/humble/lib/libfastcdr.so.1.0.29
 micro_ros_utilities_test: /opt/ros/humble/lib/librmw.so
 micro_ros_utilities_test: /opt/ros/humble/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so
 micro_ros_utilities_test: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_introspection_c.so

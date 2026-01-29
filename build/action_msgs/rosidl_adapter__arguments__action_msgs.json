@@ -1,0 +1,9 @@
+{
+  "package_name": "action_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/action_msgs:msg/GoalInfo.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/action_msgs:msg/GoalStatus.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/action_msgs:msg/GoalStatusArray.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/action_msgs:srv/CancelGoal.srv"
+  ]
+}

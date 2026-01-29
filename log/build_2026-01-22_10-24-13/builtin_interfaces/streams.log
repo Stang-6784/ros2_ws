@@ -1,0 +1,200 @@
+[0.106s] Invoking command in '/home/stang/ros2_ws/build/builtin_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/builtin_interfaces -- -j12 -l12
+[0.318s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_generator_c[0m
+[0.319s] [  2%] Built target builtin_interfaces__cpp
+[0.368s] [  2%] Built target ament_cmake_python_copy_builtin_interfaces
+[0.399s] [ 10%] Built target builtin_interfaces__rosidl_generator_c
+[0.426s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_cpp[0m
+[0.426s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[0.426s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_microxrcedds_cpp[0m
+[0.426s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_introspection_cpp[0m
+[0.478s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_microxrcedds_c[0m
+[0.516s] [ 18%] Built target builtin_interfaces__rosidl_typesupport_introspection_cpp
+[0.516s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_fastrtps_c[0m
+[0.529s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_introspection_c[0m
+[0.532s] [ 26%] Built target builtin_interfaces__rosidl_typesupport_cpp
+[0.574s] [ 34%] Built target builtin_interfaces__rosidl_typesupport_microxrcedds_cpp
+[0.587s] [ 42%] Built target builtin_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.596s] [ 51%] Built target builtin_interfaces__rosidl_typesupport_microxrcedds_c
+[0.618s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_c[0m
+[0.658s] [ 59%] Built target builtin_interfaces__rosidl_typesupport_fastrtps_c
+[0.677s] [ 67%] Built target builtin_interfaces__rosidl_typesupport_introspection_c
+[0.743s] [ 75%] Built target builtin_interfaces__rosidl_typesupport_c
+[0.900s] [ 75%] Built target builtin_interfaces
+[1.020s] [ 77%] Built target builtin_interfaces__py
+[1.092s] running egg_info
+[1.092s] writing builtin_interfaces.egg-info/PKG-INFO
+[1.092s] writing dependency_links to builtin_interfaces.egg-info/dependency_links.txt
+[1.092s] writing top-level names to builtin_interfaces.egg-info/top_level.txt
+[1.095s] reading manifest file 'builtin_interfaces.egg-info/SOURCES.txt'
+[1.100s] writing manifest file 'builtin_interfaces.egg-info/SOURCES.txt'
+[1.103s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_generator_py[0m
+[1.160s] [ 83%] Built target builtin_interfaces__rosidl_generator_py
+[1.228s] [ 83%] Built target ament_cmake_python_build_builtin_interfaces_egg
+[1.255s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.262s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[1.266s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_microxrcedds_c__pyext[0m
+[1.282s] [35m[1mConsolidate compiler generated dependencies of target builtin_interfaces__rosidl_typesupport_c__pyext[0m
+[1.354s] [ 87%] Built target builtin_interfaces__rosidl_typesupport_microxrcedds_c__pyext
+[1.370s] [ 91%] Built target builtin_interfaces__rosidl_typesupport_introspection_c__pyext
+[1.370s] [ 95%] Built target builtin_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[1.372s] [100%] Built target builtin_interfaces__rosidl_typesupport_c__pyext
+[1.437s] Invoked command in '/home/stang/ros2_ws/build/builtin_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/builtin_interfaces -- -j12 -l12
+[1.471s] Invoking command in '/home/stang/ros2_ws/build/builtin_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/builtin_interfaces
+[1.514s] -- Install configuration: ""
+[1.514s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/ament_index/resource_index/rosidl_interfaces/builtin_interfaces
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/time.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__functions.c
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__functions.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__type_support.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__functions.h
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__functions.c
+[1.515s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__struct.h
+[1.516s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/library_path.sh
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/library_path.dsv
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_generator_c.so
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.517s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_microxrcedds_c.h
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/microxrcedds
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_microxrcedds_c.h
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_microxrcedds_c.a
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.518s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_fastrtps_c.h
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_fastrtps_c.h
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_introspection_c.h
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.c
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__type_support.c
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_introspection_c.h
+[1.519s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_c.so
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__builder.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__struct.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__builder.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__type_support.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__traits.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/time.hpp
+[1.520s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/microxrcedds
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_microxrcedds_cpp.a
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/dds_fastrtps
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_fastrtps_cpp.hpp
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_fastrtps_cpp.hpp
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.521s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__rosidl_typesupport_introspection_cpp.hpp
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__rosidl_typesupport_introspection_cpp.hpp
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__type_support.cpp
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.cpp
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/pythonpath.sh
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/pythonpath.dsv
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces-1.2.2-py3.10.egg-info
+[1.522s] -- Installing: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces-1.2.2-py3.10.egg-info/dependency_links.txt
+[1.522s] -- Installing: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces-1.2.2-py3.10.egg-info/top_level.txt
+[1.522s] -- Installing: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces-1.2.2-py3.10.egg-info/SOURCES.txt
+[1.522s] -- Installing: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces-1.2.2-py3.10.egg-info/PKG-INFO
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces
+[1.522s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/_builtin_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg/_duration_s.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg/_duration.py
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg/__init__.py
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg/_time.py
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg/_time_s.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/_builtin_interfaces_s.ep.rosidl_typesupport_microxrcedds_c.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/_builtin_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/_builtin_interfaces_s.ep.rosidl_typesupport_c.c
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.523s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/__init__.py
+[1.527s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.527s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/libbuiltin_interfaces__rosidl_generator_py.so
+[1.627s] Listing '/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces'...
+[1.627s] Listing '/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/msg'...
+[1.633s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.635s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.635s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.638s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages/builtin_interfaces/builtin_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.639s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/lib/libbuiltin_interfaces__rosidl_generator_py.so
+[1.640s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/msg/Duration.idl
+[1.640s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/msg/Time.idl
+[1.641s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/msg/Duration.msg
+[1.641s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/msg/Time.msg
+[1.641s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/ament_index/resource_index/package_run_dependencies/builtin_interfaces
+[1.641s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/ament_index/resource_index/parent_prefix_path/builtin_interfaces
+[1.641s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/ament_prefix_path.sh
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/ament_prefix_path.dsv
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/path.sh
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/environment/path.dsv
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/local_setup.bash
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/local_setup.sh
+[1.642s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/local_setup.zsh
+[1.643s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/local_setup.dsv
+[1.643s] -- Installing: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/package.dsv
+[1.647s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/ament_index/resource_index/packages/builtin_interfaces
+[1.647s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_generator_cExport.cmake
+[1.647s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.647s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.652s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.677s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.677s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.677s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_cExport.cmake
+[1.677s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_generator_cppExport.cmake
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_cppExport.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_generator_pyExport.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/export_builtin_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.711s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/cmake/builtin_interfacesConfig-version.cmake
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/builtin_interfaces/share/builtin_interfaces/package.xml
+[1.768s] Invoked command in '/home/stang/ros2_ws/build/builtin_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/install/sensor_msgs_py:/home/stang/ros2_ws/install/robot_gui:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/builtin_interfaces

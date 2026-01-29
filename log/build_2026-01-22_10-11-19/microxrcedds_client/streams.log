@@ -1,0 +1,117 @@
+[0.078s] Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j12 -l12
+[0.304s] -- Configuring done
+[0.683s] -- Generating done
+[0.730s] -- Build files have been written to: /home/stang/ros2_ws/build/microxrcedds_client
+[1.235s] [35m[1mConsolidate compiler generated dependencies of target microxrcedds_client[0m
+[2.160s] [  2%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_reliable_stream.c.o[0m
+[2.379s] [  5%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_reliable_stream.c.o[0m
+[2.459s] [  8%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_storage.c.o[0m
+[2.496s] [ 11%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/seq_num.c.o[0m
+[2.496s] [ 14%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_best_effort_stream.c.o[0m
+[2.497s] [ 17%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_best_effort_stream.c.o[0m
+[2.497s] [ 20%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_id.c.o[0m
+[2.568s] [ 23%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session.c.o[0m
+[2.588s] [ 26%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session_info.c.o[0m
+[2.589s] [ 29%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/object_id.c.o[0m
+[2.599s] [ 32%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/submessage.c.o[0m
+[2.686s] [ 35%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_types.c.o[0m
+[3.557s] [ 38%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_header.c.o[0m
+[8.362s] [ 41%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/time.c.o[0m
+[8.459s] [ 44%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_subheader.c.o[0m
+[8.484s] [ 47%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/ping.c.o[0m
+[8.992s] [ 50%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_xml.c.o[0m
+[9.013s] [ 52%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_bin.c.o[0m
+[9.038s] [ 55%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/read_access.c.o[0m
+[9.081s] [ 58%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/write_access.c.o[0m
+[9.091s] [ 61%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/common_create_entities.c.o[0m
+[9.097s] [ 64%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_ref.c.o[0m
+[9.164s] [ 67%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/stream_framing/stream_framing_protocol.c.o[0m
+[9.230s] [ 70%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport.c.o[0m
+[9.263s] [ 73%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport.c.o[0m
+[9.337s] [ 76%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport_posix.c.o[0m
+[9.628s] [ 79%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport_posix.c.o[0m
+[9.958s] [ 82%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport.c.o[0m
+[10.213s] [ 85%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport_posix.c.o[0m
+[13.563s] [ 88%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/ip_posix.c.o[0m
+[13.563s] [ 91%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/discovery.c.o[0m
+[14.398s] [ 94%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/custom/custom_transport.c.o[0m
+[14.398s] [ 97%] [32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/transport/udp_transport_datagram_posix.c.o[0m
+[24.972s] [100%] [32m[1mLinking C static library libmicroxrcedds_client.a[0m
+[30.594s] [100%] Built target microxrcedds_client
+[30.700s] Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j12 -l12
+[30.708s] Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client
+[30.849s] -- Install configuration: "Release"
+[30.849s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/lib/libmicroxrcedds_client.a
+[30.850s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client
+[30.851s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/defines.h
+[30.851s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/transport.h
+[30.851s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core
+[30.851s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/type
+[30.852s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/type/xrce_types.h
+[30.852s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/communication
+[30.853s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/communication/communication.h
+[30.853s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session
+[30.853s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/session.h
+[30.853s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/object_id.h
+[30.854s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/create_entities_bin.h
+[30.856s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream
+[30.856s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/stream_id.h
+[30.857s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/input_reliable_stream.h
+[30.857s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/seq_num.h
+[30.857s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/output_reliable_stream.h
+[30.857s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/reliable_stream.h
+[30.858s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/input_best_effort_stream.h
+[30.858s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/output_best_effort_stream.h
+[30.858s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/stream/stream_storage.h
+[30.861s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/create_entities_xml.h
+[30.861s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/session_info.h
+[30.861s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/time_sync.h
+[30.861s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/write_access.h
+[30.861s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/common_create_entities.h
+[30.862s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/create_entities_ref.h
+[30.862s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/core/session/read_access.h
+[30.862s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/client.h
+[30.874s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/util
+[30.881s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/util/time.h
+[30.913s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/util/ping.h
+[30.913s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/visibility.h
+[30.913s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile
+[30.913s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/multithread
+[30.913s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/multithread/multithread.h
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/custom
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/custom/custom_transport.h
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/serial
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/serial/serial_transport_platform.h
+[30.914s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h
+[30.933s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/serial/serial_transport_posix.h
+[30.934s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/serial/serial_transport.h
+[30.934s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/stream_framing
+[30.934s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h
+[30.934s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/can
+[30.948s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/can/can_transport.h
+[31.020s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/can/can_transport_posix.h
+[31.045s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip
+[31.049s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp
+[31.050s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport.h
+[31.050s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h
+[31.050s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h
+[31.187s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h
+[31.195s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h
+[31.196s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h
+[31.214s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp
+[31.214s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h
+[31.227s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h
+[31.245s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h
+[31.245s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h
+[31.263s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h
+[31.283s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/transport/ip/ip.h
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/discovery
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/profile/discovery/discovery.h
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/include/uxr/client/config.h
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake
+[31.305s] -- Installing: /home/stang/ros2_ws/install/microxrcedds_client/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake
+[31.320s] Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client

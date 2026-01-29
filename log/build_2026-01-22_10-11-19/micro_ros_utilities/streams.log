@@ -1,0 +1,68 @@
+[0.162s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_utilities': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_utilities -- -j12 -l12
+[1.481s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.620s] -- Found rosidl_typesupport_introspection_c: 3.1.7 (/opt/ros/humble/share/rosidl_typesupport_introspection_c/cmake)
+[2.730s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.544s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.556s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[3.616s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[3.955s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.035s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.052s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.412s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[5.302s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[5.668s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.669s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_utilities/include>;$<BUILD_INTERFACE:/home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_utilities/src>;/home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_utilities/include;/home/stang/ros2_ws/src/microros_ws/src/uros/micro_ros_utilities/src
+[5.669s] -- Configured cppcheck exclude dirs and/or files: 
+[5.678s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[5.678s] -- Configured cpplint exclude dirs and/or files: 
+[5.680s] -- Added test 'lint_cmake' to check CMake code style
+[5.689s] -- Added test 'uncrustify' to check C / C++ code style
+[5.689s] -- Configured uncrustify additional arguments: 
+[5.690s] -- Added test 'xmllint' to check XML markup files
+[5.740s] -- Configuring done
+[6.507s] -- Generating done
+[6.855s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_utilities
+[6.936s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[6.992s] [35m[1mConsolidate compiler generated dependencies of target micro_ros_utilities[0m
+[6.992s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[7.096s] [ 10%] [32mBuilding C object CMakeFiles/micro_ros_utilities.dir/src/string_utilities.c.o[0m
+[7.149s] [ 20%] [32mBuilding C object CMakeFiles/micro_ros_utilities.dir/src/type_utilities.c.o[0m
+[7.457s] [ 40%] Built target gtest_main
+[7.528s] [ 50%] [32m[1mLinking C static library libmicro_ros_utilities.a[0m
+[7.547s] [ 70%] Built target gtest
+[8.224s] [ 70%] Built target micro_ros_utilities
+[8.261s] [35m[1mConsolidate compiler generated dependencies of target micro_ros_utilities_test[0m
+[8.337s] [ 90%] [32mBuilding CXX object CMakeFiles/micro_ros_utilities_test.dir/test/micro_ros_utilities/test_string.cpp.o[0m
+[8.337s] [ 90%] [32mBuilding CXX object CMakeFiles/micro_ros_utilities_test.dir/test/micro_ros_utilities/test_memory.cpp.o[0m
+[40.873s] [100%] [32m[1mLinking CXX executable micro_ros_utilities_test[0m
+[43.814s] [100%] Built target micro_ros_utilities_test
+[43.870s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_utilities' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_utilities -- -j12 -l12
+[43.870s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_utilities': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_utilities
+[43.956s] -- Install configuration: ""
+[43.956s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include
+[43.956s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities
+[43.973s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/visibility_control.h
+[43.973s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/string_utilities.h
+[43.974s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/include/micro_ros_utilities/type_utilities.h
+[43.974s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/lib/libmicro_ros_utilities.a
+[43.980s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.sh
+[43.980s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/library_path.dsv
+[43.981s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/package_run_dependencies/micro_ros_utilities
+[43.986s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/parent_prefix_path/micro_ros_utilities
+[43.986s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.sh
+[43.986s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/ament_prefix_path.dsv
+[43.987s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.sh
+[43.987s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/environment/path.dsv
+[43.993s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.bash
+[43.994s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.sh
+[43.995s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.zsh
+[43.995s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/local_setup.dsv
+[43.996s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.dsv
+[43.998s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/ament_index/resource_index/packages/micro_ros_utilities
+[44.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_include_directories-extras.cmake
+[44.005s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_libraries-extras.cmake
+[44.010s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/ament_cmake_export_dependencies-extras.cmake
+[44.010s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig.cmake
+[44.010s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake/micro_ros_utilitiesConfig-version.cmake
+[44.010s] -- Installing: /home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/package.xml
+[44.026s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_utilities' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/stang/ros2_ws/install/test_package:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_utilities

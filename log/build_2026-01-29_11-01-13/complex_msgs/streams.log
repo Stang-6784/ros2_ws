@@ -1,0 +1,194 @@
+[0.064s] Invoking command in '/home/stang/ros2_ws/build/complex_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/complex_msgs -- -j8 -l8
+[0.408s] [  8%] Built target complex_msgs__rosidl_generator_c
+[0.487s] [ 10%] Built target complex_msgs__cpp
+[0.584s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_microxrcedds_cpp[0m
+[0.619s] [ 10%] Built target ament_cmake_python_copy_complex_msgs
+[0.670s] [ 18%] Built target complex_msgs__rosidl_typesupport_c
+[0.698s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_microxrcedds_c[0m
+[0.721s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_fastrtps_c[0m
+[0.742s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[0.766s] [ 26%] Built target complex_msgs__rosidl_typesupport_microxrcedds_cpp
+[0.779s] [ 34%] Built target complex_msgs__rosidl_typesupport_microxrcedds_c
+[0.794s] [ 42%] Built target complex_msgs__rosidl_typesupport_cpp
+[0.805s] [ 51%] Built target complex_msgs__rosidl_typesupport_introspection_cpp
+[0.805s] [ 59%] Built target complex_msgs__rosidl_typesupport_fastrtps_c
+[0.811s] [ 67%] Built target complex_msgs__rosidl_typesupport_introspection_c
+[0.812s] [ 75%] Built target complex_msgs__rosidl_typesupport_fastrtps_cpp
+[0.906s] [ 75%] Built target complex_msgs
+[1.027s] [ 77%] Built target complex_msgs__py
+[1.149s] [ 83%] Built target complex_msgs__rosidl_generator_py
+[1.208s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_microxrcedds_c__pyext[0m
+[1.209s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[1.235s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.243s] running egg_info
+[1.246s] writing complex_msgs.egg-info/PKG-INFO
+[1.246s] writing dependency_links to complex_msgs.egg-info/dependency_links.txt
+[1.270s] writing top-level names to complex_msgs.egg-info/top_level.txt
+[1.270s] reading manifest file 'complex_msgs.egg-info/SOURCES.txt'
+[1.271s] writing manifest file 'complex_msgs.egg-info/SOURCES.txt'
+[1.311s] [ 87%] Built target complex_msgs__rosidl_typesupport_introspection_c__pyext
+[1.311s] [35m[1mConsolidate compiler generated dependencies of target complex_msgs__rosidl_typesupport_c__pyext[0m
+[1.360s] [ 87%] Built target ament_cmake_python_build_complex_msgs_egg
+[1.360s] [ 91%] Built target complex_msgs__rosidl_typesupport_microxrcedds_c__pyext
+[1.365s] [ 95%] Built target complex_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.416s] [100%] Built target complex_msgs__rosidl_typesupport_c__pyext
+[1.517s] Invoked command in '/home/stang/ros2_ws/build/complex_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/complex_msgs -- -j8 -l8
+[1.521s] Invoking command in '/home/stang/ros2_ws/build/complex_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/complex_msgs
+[1.540s] -- Install configuration: ""
+[1.543s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/ament_index/resource_index/rosidl_interfaces/complex_msgs
+[1.544s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.547s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.547s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.547s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/multi_string_test.h
+[1.547s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.548s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__type_support.h
+[1.548s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__functions.c
+[1.548s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__struct.h
+[1.548s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__functions.h
+[1.549s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__functions.c
+[1.549s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__type_support.h
+[1.549s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__struct.h
+[1.549s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__functions.h
+[1.549s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/nested_msg_test.h
+[1.551s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/library_path.sh
+[1.551s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/library_path.dsv
+[1.557s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_generator_c.so
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_fastrtps_c.h
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_fastrtps_c.h
+[1.559s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.566s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_fastrtps_c.so
+[1.566s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__builder.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__type_support.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__builder.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__struct.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__traits.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__traits.hpp
+[1.567s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__struct.hpp
+[1.568s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__type_support.hpp
+[1.568s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/multi_string_test.hpp
+[1.568s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/nested_msg_test.hpp
+[1.572s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.575s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.575s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.579s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.584s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_fastrtps_cpp.hpp
+[1.584s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/dds_fastrtps
+[1.584s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_fastrtps_cpp.hpp
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_microxrcedds_c.h
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_microxrcedds_c.h
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/microxrcedds
+[1.593s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_microxrcedds_c.a
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__type_support.c
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_introspection_c.h
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_introspection_c.h
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__type_support.c
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.594s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_introspection_c.so
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_c.so
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.612s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.613s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.615s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/microxrcedds
+[1.615s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_microxrcedds_cpp.a
+[1.615s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs
+[1.615s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg
+[1.616s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail
+[1.616s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__rosidl_typesupport_introspection_cpp.hpp
+[1.616s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__type_support.cpp
+[1.616s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/nested_msg_test__rosidl_typesupport_introspection_cpp.hpp
+[1.618s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/include/complex_msgs/complex_msgs/msg/detail/multi_string_test__type_support.cpp
+[1.625s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_introspection_cpp.so
+[1.625s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_typesupport_cpp.so
+[1.625s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/pythonpath.sh
+[1.625s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/pythonpath.dsv
+[1.625s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs-3.0.2-py3.10.egg-info
+[1.626s] -- Installing: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs-3.0.2-py3.10.egg-info/dependency_links.txt
+[1.626s] -- Installing: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs-3.0.2-py3.10.egg-info/top_level.txt
+[1.626s] -- Installing: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs-3.0.2-py3.10.egg-info/SOURCES.txt
+[1.626s] -- Installing: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs-3.0.2-py3.10.egg-info/PKG-INFO
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/_complex_msgs_s.ep.rosidl_typesupport_c.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg/_multi_string_test_s.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg/_nested_msg_test.py
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg/_multi_string_test.py
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg/__init__.py
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg/_nested_msg_test_s.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/_complex_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/_complex_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/__init__.py
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/_complex_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.626s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.627s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/libcomplex_msgs__rosidl_generator_py.so
+[1.662s] Listing '/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs'...
+[1.662s] Listing '/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/msg'...
+[1.693s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.701s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.705s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages/complex_msgs/complex_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/lib/libcomplex_msgs__rosidl_generator_py.so
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/msg/MultiStringTest.idl
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/msg/NestedMsgTest.idl
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/msg/MultiStringTest.msg
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/msg/NestedMsgTest.msg
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/ament_index/resource_index/package_run_dependencies/complex_msgs
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/ament_index/resource_index/parent_prefix_path/complex_msgs
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/ament_prefix_path.sh
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/ament_prefix_path.dsv
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/path.sh
+[1.706s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/environment/path.dsv
+[1.707s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/local_setup.bash
+[1.707s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/local_setup.sh
+[1.707s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/local_setup.zsh
+[1.707s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/local_setup.dsv
+[1.707s] -- Installing: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/package.dsv
+[1.707s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/ament_index/resource_index/packages/complex_msgs
+[1.712s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_generator_cExport.cmake
+[1.713s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.713s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.714s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.714s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_generator_cppExport.cmake
+[1.718s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.719s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.722s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.724s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_cExport.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_cppExport.cmake
+[1.735s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.740s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_generator_pyExport.cmake
+[1.740s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/export_complex_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/rosidl_cmake-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.741s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.743s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgsConfig.cmake
+[1.743s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake/complex_msgsConfig-version.cmake
+[1.743s] -- Up-to-date: /home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/package.xml
+[1.780s] Invoked command in '/home/stang/ros2_ws/build/complex_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/complex_msgs

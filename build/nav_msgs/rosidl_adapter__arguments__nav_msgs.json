@@ -1,0 +1,15 @@
+{
+  "package_name": "nav_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/Goals.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/GridCells.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/MapMetaData.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/OccupancyGrid.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/Odometry.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:msg/Path.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:srv/GetMap.srv",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:srv/GetPlan.srv",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:srv/LoadMap.srv",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/nav_msgs:srv/SetMap.srv"
+  ]
+}

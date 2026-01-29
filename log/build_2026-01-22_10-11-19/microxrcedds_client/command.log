@@ -1,0 +1,4 @@
+Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j12 -l12
+Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j12 -l12
+Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client
+Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client

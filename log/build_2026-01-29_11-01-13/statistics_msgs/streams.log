@@ -1,0 +1,216 @@
+[0.112s] Invoking command in '/home/stang/ros2_ws/build/statistics_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/statistics_msgs -- -j8 -l8
+[0.345s] [  1%] Built target statistics_msgs__cpp
+[0.359s] [ 10%] Built target statistics_msgs__rosidl_generator_c
+[0.370s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_microxrcedds_cpp[0m
+[0.399s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[0.406s] [ 10%] Built target ament_cmake_python_copy_statistics_msgs
+[0.412s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_microxrcedds_c[0m
+[0.424s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_fastrtps_c[0m
+[0.445s] [ 18%] Built target statistics_msgs__rosidl_typesupport_cpp
+[0.483s] [ 27%] Built target statistics_msgs__rosidl_typesupport_microxrcedds_cpp
+[0.497s] [ 35%] Built target statistics_msgs__rosidl_typesupport_introspection_c
+[0.519s] [ 44%] Built target statistics_msgs__rosidl_typesupport_introspection_cpp
+[0.533s] [ 52%] Built target statistics_msgs__rosidl_typesupport_fastrtps_cpp
+[0.552s] [ 61%] Built target statistics_msgs__rosidl_typesupport_microxrcedds_c
+[0.557s] [ 69%] Built target statistics_msgs__rosidl_typesupport_fastrtps_c
+[0.571s] [ 77%] Built target statistics_msgs__rosidl_typesupport_c
+[0.624s] [ 77%] Built target statistics_msgs
+[0.636s] [ 79%] Built target statistics_msgs__py
+[0.664s] [ 86%] Built target statistics_msgs__rosidl_generator_py
+[0.702s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[0.702s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.704s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_c__pyext[0m
+[0.704s] [35m[1mConsolidate compiler generated dependencies of target statistics_msgs__rosidl_typesupport_microxrcedds_c__pyext[0m
+[0.728s] [ 89%] Built target statistics_msgs__rosidl_typesupport_introspection_c__pyext
+[0.733s] [ 94%] Built target statistics_msgs__rosidl_typesupport_c__pyext
+[0.735s] [ 96%] Built target statistics_msgs__rosidl_typesupport_microxrcedds_c__pyext
+[0.735s] [100%] Built target statistics_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.794s] running egg_info
+[0.794s] writing statistics_msgs.egg-info/PKG-INFO
+[0.795s] writing dependency_links to statistics_msgs.egg-info/dependency_links.txt
+[0.796s] writing top-level names to statistics_msgs.egg-info/top_level.txt
+[0.800s] reading manifest file 'statistics_msgs.egg-info/SOURCES.txt'
+[0.802s] writing manifest file 'statistics_msgs.egg-info/SOURCES.txt'
+[0.853s] [100%] Built target ament_cmake_python_build_statistics_msgs_egg
+[0.907s] Invoked command in '/home/stang/ros2_ws/build/statistics_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/statistics_msgs -- -j8 -l8
+[0.921s] Invoking command in '/home/stang/ros2_ws/build/statistics_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/statistics_msgs
+[1.928s] -- Install configuration: ""
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/ament_index/resource_index/rosidl_interfaces/statistics_msgs
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/statistic_data_point.h
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/metrics_message.h
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.928s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__type_support.h
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__functions.h
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__functions.c
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__type_support.h
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__struct.h
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__functions.h
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__functions.c
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__functions.c
+[1.929s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.h
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.h
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__type_support.h
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__functions.h
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/statistic_data_type.h
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/library_path.sh
+[1.930s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/library_path.dsv
+[1.931s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_generator_c.so
+[1.931s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.931s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.931s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_fastrtps_c.h
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_fastrtps_c.h
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_fastrtps_c.h
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_c.so
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.932s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/statistic_data_point.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/statistic_data_type.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__type_support.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__traits.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__builder.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__struct.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__traits.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__type_support.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__builder.hpp
+[1.933s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__builder.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__type_support.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__traits.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_fastrtps_cpp.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_fastrtps_cpp.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/dds_fastrtps
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_fastrtps_cpp.hpp
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_microxrcedds_c.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_microxrcedds_c.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_microxrcedds_c.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/microxrcedds
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_microxrcedds_c.a
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__type_support.c
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_introspection_c.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_introspection_c.h
+[1.934s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__type_support.c
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__type_support.c
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_introspection_c.h
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_introspection_c.so
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_c.so
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.935s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/microxrcedds
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_microxrcedds_cpp.hpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_microxrcedds_cpp.a
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__type_support.cpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__rosidl_typesupport_introspection_cpp.hpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__rosidl_typesupport_introspection_cpp.hpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__rosidl_typesupport_introspection_cpp.hpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__type_support.cpp
+[1.939s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_type__type_support.cpp
+[1.940s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_introspection_cpp.so
+[1.940s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_typesupport_cpp.so
+[1.940s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/pythonpath.sh
+[1.940s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/pythonpath.dsv
+[1.940s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs-1.2.2-py3.10.egg-info
+[1.940s] -- Installing: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs-1.2.2-py3.10.egg-info/dependency_links.txt
+[1.942s] -- Installing: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs-1.2.2-py3.10.egg-info/top_level.txt
+[1.942s] -- Installing: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs-1.2.2-py3.10.egg-info/SOURCES.txt
+[1.942s] -- Installing: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs-1.2.2-py3.10.egg-info/PKG-INFO
+[1.943s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs
+[1.943s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.944s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.947s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/_statistics_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_statistic_data_point_s.c
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_metrics_message.py
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_metrics_message_s.c
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_statistic_data_point.py
+[1.955s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_statistic_data_type.py
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/__init__.py
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg/_statistic_data_type_s.c
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/_statistics_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/libstatistics_msgs__rosidl_generator_py.so
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.956s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.958s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/_statistics_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.959s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/__init__.py
+[1.959s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/_statistics_msgs_s.ep.rosidl_typesupport_c.c
+[1.959s] Listing '/home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs'...
+[1.959s] Listing '/home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/msg'...
+[1.960s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.960s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.960s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/local/lib/python3.10/dist-packages/statistics_msgs/statistics_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/lib/libstatistics_msgs__rosidl_generator_py.so
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/MetricsMessage.idl
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/StatisticDataPoint.idl
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/StatisticDataType.idl
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/MetricsMessage.msg
+[1.964s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/StatisticDataPoint.msg
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/msg/StatisticDataType.msg
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/ament_index/resource_index/package_run_dependencies/statistics_msgs
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/ament_index/resource_index/parent_prefix_path/statistics_msgs
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/ament_prefix_path.sh
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/ament_prefix_path.dsv
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/path.sh
+[1.967s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/environment/path.dsv
+[1.968s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/local_setup.bash
+[1.968s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/local_setup.sh
+[1.968s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/local_setup.zsh
+[1.968s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/local_setup.dsv
+[1.970s] -- Installing: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/package.dsv
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/ament_index/resource_index/packages/statistics_msgs
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_generator_cExport.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_generator_cppExport.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.970s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.971s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.971s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.972s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_cExport.cmake
+[1.972s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.976s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.976s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.978s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_cppExport.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_generator_pyExport.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/export_statistics_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/rosidl_cmake-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgsConfig.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/cmake/statistics_msgsConfig-version.cmake
+[1.979s] -- Up-to-date: /home/stang/ros2_ws/install/statistics_msgs/share/statistics_msgs/package.xml
+[1.984s] Invoked command in '/home/stang/ros2_ws/build/statistics_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/statistics_msgs

@@ -1,0 +1,172 @@
+[0.079s] Invoking command in '/home/stang/ros2_ws/build/stereo_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/stereo_msgs -- -j8 -l8
+[0.241s] [  7%] Built target stereo_msgs__rosidl_generator_c
+[0.246s] [ 10%] Built target stereo_msgs__cpp
+[0.310s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_microxrcedds_cpp[0m
+[0.318s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[0.329s] [ 10%] Built target ament_cmake_python_copy_stereo_msgs
+[0.378s] [ 17%] Built target stereo_msgs__rosidl_typesupport_microxrcedds_cpp
+[0.408s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_fastrtps_c[0m
+[0.418s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_microxrcedds_c[0m
+[0.435s] [ 25%] Built target stereo_msgs__rosidl_typesupport_cpp
+[0.443s] [ 33%] Built target stereo_msgs__rosidl_typesupport_fastrtps_cpp
+[0.446s] [ 41%] Built target stereo_msgs__rosidl_typesupport_introspection_cpp
+[0.473s] [ 48%] Built target stereo_msgs__rosidl_typesupport_fastrtps_c
+[0.473s] [ 56%] Built target stereo_msgs__rosidl_typesupport_introspection_c
+[0.474s] [ 64%] Built target stereo_msgs__rosidl_typesupport_microxrcedds_c
+[0.503s] [ 71%] Built target stereo_msgs__rosidl_typesupport_c
+[0.565s] [ 71%] Built target stereo_msgs
+[0.623s] [ 74%] Built target stereo_msgs__py
+[0.693s] [ 79%] Built target stereo_msgs__rosidl_generator_py
+[0.767s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_microxrcedds_c__pyext[0m
+[0.794s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[0.794s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[0.798s] [35m[1mConsolidate compiler generated dependencies of target stereo_msgs__rosidl_typesupport_c__pyext[0m
+[0.801s] [ 84%] Built target stereo_msgs__rosidl_typesupport_microxrcedds_c__pyext
+[0.832s] running egg_info
+[0.833s] writing stereo_msgs.egg-info/PKG-INFO
+[0.833s] writing dependency_links to stereo_msgs.egg-info/dependency_links.txt
+[0.833s] writing top-level names to stereo_msgs.egg-info/top_level.txt
+[0.839s] reading manifest file 'stereo_msgs.egg-info/SOURCES.txt'
+[0.841s] writing manifest file 'stereo_msgs.egg-info/SOURCES.txt'
+[0.845s] [ 89%] Built target stereo_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.851s] [ 94%] Built target stereo_msgs__rosidl_typesupport_introspection_c__pyext
+[0.858s] [100%] Built target stereo_msgs__rosidl_typesupport_c__pyext
+[0.896s] [100%] Built target ament_cmake_python_build_stereo_msgs_egg
+[0.917s] Invoked command in '/home/stang/ros2_ws/build/stereo_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/stereo_msgs -- -j8 -l8
+[0.921s] Invoking command in '/home/stang/ros2_ws/build/stereo_msgs': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/stereo_msgs
+[0.941s] -- Install configuration: ""
+[0.943s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/ament_index/resource_index/rosidl_interfaces/stereo_msgs
+[0.944s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.944s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.945s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.945s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/disparity_image.h
+[0.945s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.946s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__functions.c
+[0.946s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__type_support.h
+[0.946s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__functions.h
+[0.946s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__struct.h
+[0.946s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/library_path.sh
+[0.947s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/library_path.dsv
+[0.948s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_generator_c.so
+[0.949s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.949s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.949s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.949s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/microxrcedds
+[0.953s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_microxrcedds_c.h
+[0.953s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_typesupport_microxrcedds_c__visibility_control.h
+[0.953s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_microxrcedds_c.a
+[0.953s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.953s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_fastrtps_c.h
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_fastrtps_c.so
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.954s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_introspection_c.h
+[0.955s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__type_support.c
+[0.955s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.957s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_introspection_c.so
+[0.958s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_c.so
+[0.958s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.958s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.958s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__struct.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__traits.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__type_support.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__builder.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/disparity_image.hpp
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_typesupport_microxrcedds_cpp__visibility_control.h
+[0.959s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.960s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_microxrcedds_cpp.hpp
+[0.960s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/microxrcedds
+[0.960s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_microxrcedds_cpp.a
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_fastrtps_cpp.hpp
+[0.961s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/dds_fastrtps
+[0.962s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.962s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs
+[0.962s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg
+[0.962s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail
+[0.962s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__rosidl_typesupport_introspection_cpp.hpp
+[0.963s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/include/stereo_msgs/stereo_msgs/msg/detail/disparity_image__type_support.cpp
+[0.964s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_introspection_cpp.so
+[0.965s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_typesupport_cpp.so
+[0.965s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/pythonpath.sh
+[0.965s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/pythonpath.dsv
+[0.968s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs-4.9.0-py3.10.egg-info
+[0.968s] -- Installing: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs-4.9.0-py3.10.egg-info/dependency_links.txt
+[0.968s] -- Installing: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs-4.9.0-py3.10.egg-info/top_level.txt
+[0.976s] -- Installing: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs-4.9.0-py3.10.egg-info/SOURCES.txt
+[0.976s] -- Installing: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs-4.9.0-py3.10.egg-info/PKG-INFO
+[0.976s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs
+[0.978s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/libstereo_msgs__rosidl_generator_py.so
+[0.979s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/_stereo_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.979s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/msg
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/msg/__init__.py
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/msg/_disparity_image.py
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/msg/_disparity_image_s.c
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/_stereo_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/_stereo_msgs_s.ep.rosidl_typesupport_microxrcedds_c.c
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.980s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/__init__.py
+[0.981s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.981s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/_stereo_msgs_s.ep.rosidl_typesupport_c.c
+[1.036s] Listing '/home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs'...
+[1.036s] Listing '/home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/msg'...
+[1.044s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_microxrcedds_c.cpython-310-x86_64-linux-gnu.so
+[1.045s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.046s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.048s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/local/lib/python3.10/dist-packages/stereo_msgs/stereo_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.050s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/lib/libstereo_msgs__rosidl_generator_py.so
+[1.050s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/msg/DisparityImage.idl
+[1.050s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/msg/DisparityImage.msg
+[1.050s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/ament_index/resource_index/package_run_dependencies/stereo_msgs
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/ament_index/resource_index/parent_prefix_path/stereo_msgs
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/ament_prefix_path.sh
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/ament_prefix_path.dsv
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/path.sh
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/environment/path.dsv
+[1.052s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/local_setup.bash
+[1.053s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/local_setup.sh
+[1.053s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/local_setup.zsh
+[1.053s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/local_setup.dsv
+[1.053s] -- Installing: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/package.dsv
+[1.054s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/ament_index/resource_index/packages/stereo_msgs
+[1.058s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_generator_cExport.cmake
+[1.059s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.059s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.059s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.061s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.061s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.061s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_cExport.cmake
+[1.061s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.063s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_generator_cppExport.cmake
+[1.064s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.064s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.065s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.066s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.067s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_cppExport.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_generator_pyExport.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/export_stereo_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/rosidl_cmake-extras.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.070s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.071s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.071s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.071s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.071s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.071s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgsConfig.cmake
+[1.072s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/cmake/stereo_msgsConfig-version.cmake
+[1.072s] -- Up-to-date: /home/stang/ros2_ws/install/stereo_msgs/share/stereo_msgs/package.xml
+[1.116s] Invoked command in '/home/stang/ros2_ws/build/stereo_msgs' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/stereo_msgs

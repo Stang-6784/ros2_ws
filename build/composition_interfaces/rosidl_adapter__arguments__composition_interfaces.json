@@ -1,0 +1,8 @@
+{
+  "package_name": "composition_interfaces",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/composition_interfaces:srv/LoadNode.srv",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/composition_interfaces:srv/ListNodes.srv",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/rcl_interfaces/composition_interfaces:srv/UnloadNode.srv"
+  ]
+}

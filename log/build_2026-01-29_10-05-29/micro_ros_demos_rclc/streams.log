@@ -1,0 +1,881 @@
+[0.146s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_demos_rclc -- -j8 -l8
+[0.319s] [  0%] [34m[1mPerforming build step for 'subscription_count'[0m
+[0.320s] [  0%] [34m[1mPerforming build step for 'int32_publisher'[0m
+[0.321s] [  0%] [34m[1mPerforming build step for 'publisher_count'[0m
+[0.321s] [  2%] [34m[1mPerforming build step for 'graph_visualizer'[0m
+[0.321s] [  2%] [34m[1mPerforming build step for 'int32_subscriber'[0m
+[0.383s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.384s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.384s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.384s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.385s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.600s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[0.600s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[0.601s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[0.604s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[0.604s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[0.625s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.629s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.630s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.630s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.631s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.631s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.633s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.634s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.635s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.636s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.637s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.637s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.639s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.643s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.644s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.646s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.647s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.648s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.657s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.657s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.664s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.669s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.669s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.678s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.679s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.702s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.704s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.705s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.705s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.707s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.708s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.713s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.716s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.717s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.719s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.868s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.869s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.874s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.879s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[0.879s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[0.881s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[0.882s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.891s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[0.893s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.902s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[0.908s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[0.908s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[0.916s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[0.920s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[0.922s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[0.925s] -- Configuring done
+[0.936s] -- Configuring done
+[0.937s] -- Configuring done
+[0.937s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[0.947s] -- Generating done
+[0.949s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[0.949s] -- Configuring done
+[0.951s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/graph_introspection/publisher_count/src/publisher_count-build
+[0.953s] -- Generating done
+[0.956s] -- Generating done
+[0.957s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/graph_introspection/subscription_count/src/subscription_count-build
+[0.959s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/int32_subscriber/src/int32_subscriber-build
+[0.972s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[0.981s] -- Generating done
+[0.981s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/graph_introspection/graph_visualizer/src/graph_visualizer-build
+[0.992s] -- Configuring done
+[1.016s] -- Generating done
+[1.023s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/int32_publisher/src/int32_publisher-build
+[1.023s] [35m[1mConsolidate compiler generated dependencies of target publisher_count[0m
+[1.027s] [35m[1mConsolidate compiler generated dependencies of target int32_subscriber[0m
+[1.032s] [35m[1mConsolidate compiler generated dependencies of target subscription_count[0m
+[1.054s] [35m[1mConsolidate compiler generated dependencies of target graph_visualizer[0m
+[1.054s] [ 50%] [32mBuilding C object CMakeFiles/publisher_count.dir/main.c.o[0m
+[1.060s] [ 50%] [32mBuilding C object CMakeFiles/int32_subscriber.dir/main.c.o[0m
+[1.061s] [ 50%] [32mBuilding C object CMakeFiles/subscription_count.dir/main.c.o[0m
+[1.079s] [35m[1mConsolidate compiler generated dependencies of target int32_publisher[0m
+[1.086s] [ 50%] [32mBuilding C object CMakeFiles/graph_visualizer.dir/main.c.o[0m
+[1.116s] [ 50%] [32mBuilding C object CMakeFiles/int32_publisher.dir/main.c.o[0m
+[1.199s] [100%] [32m[1mLinking C executable int32_subscriber[0m
+[1.199s] [100%] [32m[1mLinking C executable publisher_count[0m
+[1.201s] [100%] [32m[1mLinking C executable subscription_count[0m
+[1.202s] [100%] [32m[1mLinking C executable graph_visualizer[0m
+[1.236s] [100%] [32m[1mLinking C executable int32_publisher[0m
+[1.378s] [  2%] [34m[1mPerforming build step for 'addtwoints_server'[0m
+[1.389s] [100%] Built target graph_visualizer
+[1.394s] [100%] Built target int32_subscriber
+[1.405s] [  3%] [34m[1mPerforming build step for 'configured_publisher'[0m
+[1.405s] [100%] Built target subscription_count
+[1.410s] [100%] Built target publisher_count
+[1.411s] [  4%] [34m[1mPerforming build step for 'configured_subscriber'[0m
+[1.424s] [100%] Built target int32_publisher
+[1.451s] [  4%] [34m[1mPerforming install step for 'int32_subscriber'[0m
+[1.461s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.462s] [  5%] [34m[1mPerforming install step for 'publisher_count'[0m
+[1.462s] [  5%] [34m[1mPerforming install step for 'graph_visualizer'[0m
+[1.462s] [  5%] [34m[1mPerforming install step for 'subscription_count'[0m
+[1.468s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.468s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.472s] [  6%] [34m[1mPerforming install step for 'int32_publisher'[0m
+[1.569s] [35m[1mConsolidate compiler generated dependencies of target int32_subscriber[0m
+[1.595s] [35m[1mConsolidate compiler generated dependencies of target graph_visualizer[0m
+[1.598s] [35m[1mConsolidate compiler generated dependencies of target subscription_count[0m
+[1.609s] [35m[1mConsolidate compiler generated dependencies of target publisher_count[0m
+[1.609s] [100%] Built target int32_subscriber
+[1.630s] [100%] Built target subscription_count
+[1.631s] [100%] Built target graph_visualizer
+[1.637s] [35m[1mConsolidate compiler generated dependencies of target int32_publisher[0m
+[1.661s] [100%] Built target publisher_count
+[1.677s] [36mInstall the project...[0m
+[1.689s] [36mInstall the project...[0m
+[1.704s] -- Install configuration: ""
+[1.707s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_subscriber/int32_subscriber
+[1.712s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_subscriber/int32_subscriber" to ""
+[1.712s] [36mInstall the project...[0m
+[1.713s] [100%] Built target int32_publisher
+[1.713s] [36mInstall the project...[0m
+[1.720s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[1.723s] -- Install configuration: ""
+[1.734s] -- Install configuration: ""
+[1.734s] -- Install configuration: ""
+[1.735s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/subscription_count/subscription_count
+[1.738s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/subscription_count/subscription_count" to ""
+[1.738s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/publisher_count/publisher_count
+[1.742s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/publisher_count/publisher_count" to ""
+[1.742s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[1.742s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/graph_visualizer/graph_visualizer
+[1.742s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/graph_visualizer/graph_visualizer" to ""
+[1.748s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.751s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.758s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.760s] [  6%] [34m[1mCompleted 'int32_subscriber'[0m
+[1.772s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.780s] [36mInstall the project...[0m
+[1.799s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.800s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.806s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.806s] [  7%] [34m[1mCompleted 'publisher_count'[0m
+[1.813s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.813s] -- Install configuration: ""
+[1.816s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher/int32_publisher
+[1.817s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher/int32_publisher" to ""
+[1.819s] [  8%] [34m[1mCompleted 'subscription_count'[0m
+[1.820s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[1.823s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.825s] [  8%] [34m[1mCompleted 'graph_visualizer'[0m
+[1.843s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.843s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.844s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.853s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.860s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.869s] [  9%] [34m[1mCompleted 'int32_publisher'[0m
+[1.872s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.872s] [ 11%] Built target int32_subscriber
+[1.887s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.888s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.894s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.914s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.930s] [ 13%] Built target publisher_count
+[1.931s] [ 16%] Built target subscription_count
+[1.949s] [ 16%] [34m[1mPerforming build step for 'addtwoints_client'[0m
+[1.954s] [ 19%] Built target graph_visualizer
+[1.960s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.962s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.981s] [ 21%] Built target int32_publisher
+[2.022s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.022s] [ 21%] [34m[1mPerforming build step for 'fibonacci_action_client'[0m
+[2.022s] [ 22%] [34m[1mPerforming build step for 'int32_multinode'[0m
+[2.022s] [ 23%] [34m[1mPerforming build step for 'fibonacci_action_server'[0m
+[2.029s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.041s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.067s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.070s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.072s] [ 23%] [34m[1mPerforming build step for 'int32_publisher_subscriber'[0m
+[2.077s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.077s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.085s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.089s] -- Found example_interfaces: 0.9.3 (/home/stang/ros2_ws/install/example_interfaces/share/example_interfaces/cmake)
+[2.111s] -- Configuring done
+[2.113s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[2.129s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[2.148s] -- Configuring done
+[2.150s] -- Generating done
+[2.151s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/addtwoints_server/src/addtwoints_server-build
+[2.157s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.161s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.165s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.189s] -- Generating done
+[2.200s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/configuration_example/configured_subscriber/src/configured_subscriber-build
+[2.211s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[2.229s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[2.234s] [35m[1mConsolidate compiler generated dependencies of target addtwoints_server[0m
+[2.243s] -- Configuring done
+[2.269s] -- Generating done
+[2.271s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/configuration_example/configured_publisher/src/configured_publisher-build
+[2.285s] [35m[1mConsolidate compiler generated dependencies of target configured_subscriber[0m
+[2.289s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[2.294s] [ 50%] [32mBuilding C object CMakeFiles/addtwoints_server.dir/main.c.o[0m
+[2.323s] [ 50%] [32mBuilding C object CMakeFiles/configured_subscriber.dir/main.c.o[0m
+[2.340s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.344s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.346s] [35m[1mConsolidate compiler generated dependencies of target configured_publisher[0m
+[2.353s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.361s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[2.367s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.384s] [ 50%] [32mBuilding C object CMakeFiles/configured_publisher.dir/main.c.o[0m
+[2.394s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.400s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[2.402s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[2.410s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.413s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.421s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.437s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.437s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.437s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.438s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.438s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.444s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.449s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[2.449s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.451s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.453s] [100%] [32m[1mLinking C executable addtwoints_server[0m
+[2.459s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.459s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.460s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.473s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.485s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.502s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.504s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.505s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.510s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.510s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.515s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.519s] [100%] [32m[1mLinking C executable configured_subscriber[0m
+[2.527s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.528s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.531s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.537s] [100%] [32m[1mLinking C executable configured_publisher[0m
+[2.546s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.550s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.557s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.615s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.615s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.681s] [100%] Built target addtwoints_server
+[2.700s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.711s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.752s] -- Found example_interfaces: 0.9.3 (/home/stang/ros2_ws/install/example_interfaces/share/example_interfaces/cmake)
+[2.764s] [ 24%] [34m[1mPerforming install step for 'addtwoints_server'[0m
+[2.765s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.769s] [100%] Built target configured_subscriber
+[2.776s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.783s] -- Configuring done
+[2.783s] [100%] Built target configured_publisher
+[2.805s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.811s] -- Found example_interfaces: 0.9.3 (/home/stang/ros2_ws/install/example_interfaces/share/example_interfaces/cmake)
+[2.816s] -- Generating done
+[2.818s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.819s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/addtwoints_client/src/addtwoints_client-build
+[2.828s] -- Configuring done
+[2.832s] [ 24%] [34m[1mPerforming install step for 'configured_subscriber'[0m
+[2.832s] [ 24%] [34m[1mPerforming install step for 'configured_publisher'[0m
+[2.856s] -- Found example_interfaces: 0.9.3 (/home/stang/ros2_ws/install/example_interfaces/share/example_interfaces/cmake)
+[2.857s] -- Generating done
+[2.860s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/fibonacci_action_server/src/fibonacci_action_server-build
+[2.863s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.875s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.878s] -- Configuring done
+[2.887s] [35m[1mConsolidate compiler generated dependencies of target addtwoints_server[0m
+[2.907s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.917s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[2.920s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[2.920s] [35m[1mConsolidate compiler generated dependencies of target addtwoints_client[0m
+[2.921s] -- Generating done
+[2.929s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/fibonacci_action_client/src/fibonacci_action_client-build
+[2.929s] [100%] Built target addtwoints_server
+[2.931s] -- Configuring done
+[2.944s] [35m[1mConsolidate compiler generated dependencies of target configured_subscriber[0m
+[2.953s] [35m[1mConsolidate compiler generated dependencies of target fibonacci_action_server[0m
+[2.955s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[2.957s] -- Generating done
+[2.960s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/int32_multinode/src/int32_multinode-build
+[2.966s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[2.971s] [35m[1mConsolidate compiler generated dependencies of target configured_publisher[0m
+[2.971s] [ 50%] [32mBuilding C object CMakeFiles/addtwoints_client.dir/main.c.o[0m
+[2.983s] -- Configuring done
+[2.995s] [35m[1mConsolidate compiler generated dependencies of target fibonacci_action_client[0m
+[3.004s] [100%] Built target configured_subscriber
+[3.004s] [100%] Built target configured_publisher
+[3.010s] [ 50%] [32mBuilding C object CMakeFiles/fibonacci_action_server.dir/main.c.o[0m
+[3.015s] [36mInstall the project...[0m
+[3.028s] -- Generating done
+[3.037s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/int32_publisher_subscriber/src/int32_publisher_subscriber-build
+[3.039s] [ 50%] [32mBuilding C object CMakeFiles/fibonacci_action_client.dir/main.c.o[0m
+[3.047s] -- Install configuration: ""
+[3.052s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_server/addtwoints_server
+[3.053s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_server/addtwoints_server" to ""
+[3.066s] [35m[1mConsolidate compiler generated dependencies of target int32_multinode[0m
+[3.071s] [36mInstall the project...[0m
+[3.082s] [36mInstall the project...[0m
+[3.101s] -- Install configuration: ""
+[3.106s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_subscriber/configured_subscriber
+[3.109s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_subscriber/configured_subscriber" to ""
+[3.116s] -- Install configuration: ""
+[3.120s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_publisher/configured_publisher
+[3.120s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/configured_publisher/configured_publisher" to ""
+[3.122s] [ 50%] [32mBuilding C object CMakeFiles/int32_multinode.dir/main.c.o[0m
+[3.128s] [ 25%] [34m[1mCompleted 'addtwoints_server'[0m
+[3.134s] [35m[1mConsolidate compiler generated dependencies of target int32_publisher_subscriber[0m
+[3.141s] [100%] [32m[1mLinking C executable addtwoints_client[0m
+[3.176s] [ 25%] [34m[1mCompleted 'configured_subscriber'[0m
+[3.178s] [ 50%] [32mBuilding C object CMakeFiles/int32_publisher_subscriber.dir/main.c.o[0m
+[3.192s] [ 25%] [34m[1mCompleted 'configured_publisher'[0m
+[3.218s] [100%] [32m[1mLinking C executable fibonacci_action_client[0m
+[3.228s] [100%] [32m[1mLinking C executable fibonacci_action_server[0m
+[3.259s] [ 27%] Built target addtwoints_server
+[3.275s] [100%] [32m[1mLinking C executable int32_multinode[0m
+[3.293s] [ 30%] Built target configured_publisher
+[3.318s] [ 32%] Built target configured_subscriber
+[3.325s] [100%] Built target addtwoints_client
+[3.337s] [ 33%] [34m[1mPerforming build step for 'ping_pong'[0m
+[3.337s] [100%] [32m[1mLinking C executable int32_publisher_subscriber[0m
+[3.377s] [ 34%] [34m[1mPerforming build step for 'ping_uros_agent'[0m
+[3.387s] [ 34%] [34m[1mPerforming build step for 'fragmented_publication'[0m
+[3.390s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.405s] [ 35%] [34m[1mPerforming install step for 'addtwoints_client'[0m
+[3.410s] [100%] Built target fibonacci_action_server
+[3.420s] [100%] Built target fibonacci_action_client
+[3.449s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.460s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.467s] [100%] Built target int32_multinode
+[3.480s] [ 35%] [34m[1mPerforming install step for 'fibonacci_action_client'[0m
+[3.489s] [ 35%] [34m[1mPerforming install step for 'fibonacci_action_server'[0m
+[3.516s] [100%] Built target int32_publisher_subscriber
+[3.522s] [ 35%] [34m[1mPerforming install step for 'int32_multinode'[0m
+[3.537s] [35m[1mConsolidate compiler generated dependencies of target addtwoints_client[0m
+[3.568s] [ 35%] [34m[1mPerforming install step for 'int32_publisher_subscriber'[0m
+[3.572s] [35m[1mConsolidate compiler generated dependencies of target fibonacci_action_server[0m
+[3.580s] [100%] Built target addtwoints_client
+[3.581s] [35m[1mConsolidate compiler generated dependencies of target fibonacci_action_client[0m
+[3.609s] [100%] Built target fibonacci_action_server
+[3.624s] [100%] Built target fibonacci_action_client
+[3.638s] [35m[1mConsolidate compiler generated dependencies of target int32_multinode[0m
+[3.644s] [36mInstall the project...[0m
+[3.652s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[3.657s] [36mInstall the project...[0m
+[3.668s] -- Install configuration: ""
+[3.669s] [100%] Built target int32_multinode
+[3.672s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_client/addtwoints_client
+[3.672s] [35m[1mConsolidate compiler generated dependencies of target int32_publisher_subscriber[0m
+[3.672s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/addtwoints_client/addtwoints_client" to ""
+[3.676s] -- Install configuration: ""
+[3.678s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_server/fibonacci_action_server
+[3.680s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_server/fibonacci_action_server" to ""
+[3.688s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[3.688s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.690s] [36mInstall the project...[0m
+[3.691s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.697s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.713s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.715s] -- Install configuration: ""
+[3.718s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_client/fibonacci_action_client
+[3.720s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fibonacci_action_client/fibonacci_action_client" to ""
+[3.722s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[3.723s] [100%] Built target int32_publisher_subscriber
+[3.728s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.731s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.737s] [36mInstall the project...[0m
+[3.737s] [ 35%] [34m[1mCompleted 'fibonacci_action_server'[0m
+[3.737s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.743s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.746s] [ 35%] [34m[1mCompleted 'addtwoints_client'[0m
+[3.746s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.753s] -- Install configuration: ""
+[3.761s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_multinode/int32_multinode
+[3.761s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_multinode/int32_multinode" to ""
+[3.762s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.764s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.773s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.773s] [36mInstall the project...[0m
+[3.773s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.776s] [ 36%] [34m[1mCompleted 'fibonacci_action_client'[0m
+[3.789s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.792s] -- Install configuration: ""
+[3.792s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.792s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher_subscriber/int32_publisher_subscriber
+[3.792s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/int32_publisher_subscriber/int32_publisher_subscriber" to ""
+[3.794s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.807s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.808s] [ 36%] [34m[1mCompleted 'int32_multinode'[0m
+[3.812s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.817s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.850s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.850s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.850s] [ 37%] [34m[1mCompleted 'int32_publisher_subscriber'[0m
+[3.880s] [ 39%] Built target addtwoints_client
+[3.889s] [ 42%] Built target fibonacci_action_client
+[3.890s] [ 45%] Built target fibonacci_action_server
+[3.916s] [ 47%] Built target int32_multinode
+[3.943s] [ 50%] Built target int32_publisher_subscriber
+[3.952s] [ 50%] [34m[1mPerforming build step for 'fragmented_subscription'[0m
+[3.967s] [ 51%] [34m[1mPerforming build step for 'complex_msg_publisher'[0m
+[3.967s] [ 51%] [34m[1mPerforming build step for 'complex_msg_subscriber'[0m
+[3.988s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.994s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.997s] [ 52%] [34m[1mPerforming build step for 'timer'[0m
+[4.003s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.016s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.019s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.024s] [ 53%] [34m[1mPerforming build step for 'string_publisher'[0m
+[4.025s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.034s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.036s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.046s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.051s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.053s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.066s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.074s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.081s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.083s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.083s] -- Configuring done
+[4.086s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.089s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.109s] -- Configuring done
+[4.111s] -- Generating done
+[4.112s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/ping_pong/src/ping_pong-build
+[4.124s] -- Configuring done
+[4.144s] -- Generating done
+[4.148s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/ping_uros_agent/src/ping_uros_agent-build
+[4.158s] -- Generating done
+[4.169s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/fragmented_publication/src/fragmented_publication-build
+[4.185s] [35m[1mConsolidate compiler generated dependencies of target ping_pong[0m
+[4.226s] [ 50%] [32mBuilding C object CMakeFiles/ping_pong.dir/main.c.o[0m
+[4.227s] [35m[1mConsolidate compiler generated dependencies of target ping_uros_agent[0m
+[4.235s] [35m[1mConsolidate compiler generated dependencies of target fragmented_publication[0m
+[4.247s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[4.253s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[4.271s] [ 50%] [32mBuilding C object CMakeFiles/fragmented_publication.dir/main.c.o[0m
+[4.273s] [ 50%] [32mBuilding C object CMakeFiles/ping_uros_agent.dir/main.c.o[0m
+[4.287s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[4.287s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.290s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.290s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.294s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.299s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.301s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.315s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.320s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.324s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.324s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[4.324s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.330s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.335s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.336s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[4.343s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.344s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.364s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.364s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.367s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.367s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.368s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.371s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.374s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.374s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.376s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.387s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.388s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.388s] [100%] [32m[1mLinking C executable ping_pong[0m
+[4.390s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.401s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.404s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.409s] [100%] [32m[1mLinking C executable fragmented_publication[0m
+[4.410s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.413s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.416s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.422s] [100%] [32m[1mLinking C executable ping_uros_agent[0m
+[4.445s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.452s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.452s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.456s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.557s] [100%] Built target ping_pong
+[4.559s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.567s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.576s] [100%] Built target fragmented_publication
+[4.596s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.598s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.610s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.610s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.619s] [100%] Built target ping_uros_agent
+[4.626s] [ 54%] [34m[1mPerforming install step for 'fragmented_publication'[0m
+[4.626s] -- Configuring done
+[4.626s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.634s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.634s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.639s] [ 54%] [34m[1mPerforming install step for 'ping_pong'[0m
+[4.642s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.649s] -- Found complex_msgs: 3.0.2 (/home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake)
+[4.657s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.659s] -- Generating done
+[4.665s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/fragmented_subscription/src/fragmented_subscription-build
+[4.666s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[4.669s] -- Found complex_msgs: 3.0.2 (/home/stang/ros2_ws/install/complex_msgs/share/complex_msgs/cmake)
+[4.671s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.676s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.683s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.689s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.690s] -- Configuring done
+[4.698s] -- Configuring done
+[4.701s] -- Configuring done
+[4.710s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[4.721s] -- Generating done
+[4.722s] [ 55%] [34m[1mPerforming install step for 'ping_uros_agent'[0m
+[4.724s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[4.725s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/complex_msg_publisher/src/complex_msg_publisher-build
+[4.738s] -- Generating done
+[4.738s] -- Generating done
+[4.738s] [35m[1mConsolidate compiler generated dependencies of target fragmented_publication[0m
+[4.743s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/string_publisher/src/string_publisher-build
+[4.747s] -- Configuring done
+[4.747s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/complex_msg_subscriber/src/complex_msg_subscriber-build
+[4.748s] [35m[1mConsolidate compiler generated dependencies of target fragmented_subscription[0m
+[4.767s] [100%] Built target fragmented_publication
+[4.768s] [35m[1mConsolidate compiler generated dependencies of target ping_pong[0m
+[4.769s] -- Generating done
+[4.775s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/timer/src/timer-build
+[4.797s] [35m[1mConsolidate compiler generated dependencies of target complex_msg_publisher[0m
+[4.797s] [ 50%] [32mBuilding C object CMakeFiles/fragmented_subscription.dir/main.c.o[0m
+[4.806s] [100%] Built target ping_pong
+[4.820s] [36mInstall the project...[0m
+[4.820s] [35m[1mConsolidate compiler generated dependencies of target complex_msg_subscriber[0m
+[4.821s] [35m[1mConsolidate compiler generated dependencies of target string_publisher[0m
+[4.837s] -- Install configuration: ""
+[4.839s] [ 50%] [32mBuilding C object CMakeFiles/complex_msg_publisher.dir/main.c.o[0m
+[4.840s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_publication/fragmented_publication
+[4.840s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_publication/fragmented_publication" to ""
+[4.844s] [35m[1mConsolidate compiler generated dependencies of target timer[0m
+[4.851s] [35m[1mConsolidate compiler generated dependencies of target ping_uros_agent[0m
+[4.857s] [ 50%] [32mBuilding C object CMakeFiles/string_publisher.dir/main.c.o[0m
+[4.869s] [36mInstall the project...[0m
+[4.872s] [ 50%] [32mBuilding C object CMakeFiles/complex_msg_subscriber.dir/main.c.o[0m
+[4.885s] [ 50%] [32mBuilding C object CMakeFiles/timer.dir/main.c.o[0m
+[4.897s] [ 55%] [34m[1mCompleted 'fragmented_publication'[0m
+[4.902s] -- Install configuration: ""
+[4.903s] [100%] Built target ping_uros_agent
+[4.904s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_pong/ping_pong
+[4.906s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_pong/ping_pong" to ""
+[4.924s] [100%] [32m[1mLinking C executable fragmented_subscription[0m
+[4.960s] [ 55%] [34m[1mCompleted 'ping_pong'[0m
+[4.977s] [36mInstall the project...[0m
+[4.984s] [100%] [32m[1mLinking C executable string_publisher[0m
+[4.994s] [100%] [32m[1mLinking C executable complex_msg_publisher[0m
+[4.999s] [ 57%] Built target fragmented_publication
+[4.999s] -- Install configuration: ""
+[5.008s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_uros_agent/ping_uros_agent
+[5.008s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/ping_uros_agent/ping_uros_agent" to ""
+[5.013s] [100%] [32m[1mLinking C executable complex_msg_subscriber[0m
+[5.032s] [100%] [32m[1mLinking C executable timer[0m
+[5.068s] [ 60%] [34m[1mCompleted 'ping_uros_agent'[0m
+[5.072s] [ 60%] Built target ping_pong
+[5.096s] [100%] Built target fragmented_subscription
+[5.098s] [ 60%] [34m[1mPerforming build step for 'string_subscriber'[0m
+[5.142s] [ 61%] [34m[1mPerforming install step for 'fragmented_subscription'[0m
+[5.142s] [100%] Built target complex_msg_publisher
+[5.152s] [100%] Built target string_publisher
+[5.162s] [ 62%] [34m[1mPerforming build step for 'autodiscover_agent'[0m
+[5.163s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.187s] [ 63%] Built target ping_uros_agent
+[5.190s] [100%] Built target complex_msg_subscriber
+[5.200s] [ 64%] [34m[1mPerforming install step for 'complex_msg_publisher'[0m
+[5.202s] [100%] Built target timer
+[5.211s] [ 64%] [34m[1mPerforming install step for 'string_publisher'[0m
+[5.215s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.241s] [35m[1mConsolidate compiler generated dependencies of target fragmented_subscription[0m
+[5.253s] [ 64%] [34m[1mPerforming install step for 'timer'[0m
+[5.263s] [ 65%] [34m[1mPerforming install step for 'complex_msg_subscriber'[0m
+[5.274s] [ 66%] [34m[1mPerforming build step for 'static_type_handling'[0m
+[5.275s] [100%] Built target fragmented_subscription
+[5.298s] [35m[1mConsolidate compiler generated dependencies of target complex_msg_publisher[0m
+[5.298s] [35m[1mConsolidate compiler generated dependencies of target string_publisher[0m
+[5.329s] [36mInstall the project...[0m
+[5.335s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.345s] [100%] Built target complex_msg_publisher
+[5.349s] [100%] Built target string_publisher
+[5.354s] -- Install configuration: ""
+[5.356s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_subscription/fragmented_subscription
+[5.357s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/fragmented_subscription/fragmented_subscription" to ""
+[5.365s] [35m[1mConsolidate compiler generated dependencies of target complex_msg_subscriber[0m
+[5.383s] [35m[1mConsolidate compiler generated dependencies of target timer[0m
+[5.400s] [36mInstall the project...[0m
+[5.400s] [100%] Built target complex_msg_subscriber
+[5.401s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.413s] -- Install configuration: ""
+[5.414s] [ 67%] [34m[1mCompleted 'fragmented_subscription'[0m
+[5.415s] [36mInstall the project...[0m
+[5.415s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_publisher/complex_msg_publisher
+[5.424s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_publisher/complex_msg_publisher" to ""
+[5.442s] -- Install configuration: ""
+[5.443s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_publisher/string_publisher
+[5.446s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_publisher/string_publisher" to ""
+[5.451s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.451s] [36mInstall the project...[0m
+[5.452s] [100%] Built target timer
+[5.452s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.453s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.460s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.468s] [ 67%] [34m[1mCompleted 'complex_msg_publisher'[0m
+[5.472s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.476s] -- Install configuration: ""
+[5.483s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_subscriber/complex_msg_subscriber
+[5.484s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/complex_msg_subscriber/complex_msg_subscriber" to ""
+[5.491s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.505s] [36mInstall the project...[0m
+[5.507s] [ 69%] Built target fragmented_subscription
+[5.518s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.523s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.531s] [ 69%] [34m[1mCompleted 'string_publisher'[0m
+[5.531s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.531s] -- Install configuration: ""
+[5.533s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/timer/timer
+[5.533s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/timer/timer" to ""
+[5.538s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.542s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.546s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.549s] [ 70%] Built target complex_msg_publisher
+[5.554s] [ 71%] [34m[1mCompleted 'complex_msg_subscriber'[0m
+[5.568s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.570s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.586s] [ 71%] [34m[1mPerforming build step for 'epoch_synchronization'[0m
+[5.593s] [ 71%] [34m[1mCompleted 'timer'[0m
+[5.603s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.606s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.613s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.618s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.621s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.629s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.641s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.642s] [ 73%] Built target string_publisher
+[5.642s] [ 73%] [34m[1mPerforming build step for 'parameter_server'[0m
+[5.650s] [ 75%] Built target complex_msg_subscriber
+[5.660s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.685s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.695s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.699s] [ 78%] Built target timer
+[5.700s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.706s] [ 78%] [34m[1mPerforming build step for 'multithread_publisher_subscriber'[0m
+[5.734s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.745s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[5.756s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.781s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[5.796s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[5.811s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.814s] -- Configuring done
+[5.821s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[5.854s] -- Generating done
+[5.854s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/string_subscriber/src/string_subscriber-build
+[5.862s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[5.862s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.880s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[5.886s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.890s] -- Configuring done
+[5.890s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[5.894s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.896s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.903s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.914s] -- Generating done
+[5.914s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.914s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/autodiscover_agent/src/autodiscover_agent-build
+[5.914s] [35m[1mConsolidate compiler generated dependencies of target string_subscriber[0m
+[5.915s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.924s] -- Found visualization_msgs: 4.9.0 (/home/stang/ros2_ws/install/visualization_msgs/share/visualization_msgs/cmake)
+[5.939s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.947s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.949s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.949s] [ 50%] [32mBuilding C object CMakeFiles/string_subscriber.dir/main.c.o[0m
+[5.954s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.968s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.977s] [35m[1mConsolidate compiler generated dependencies of target autodiscover_agent[0m
+[5.978s] -- Found rcl: 5.3.11 (/opt/ros/humble/share/rcl/cmake)
+[5.978s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.981s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.993s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.002s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.003s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.007s] [ 50%] [32mBuilding C object CMakeFiles/autodiscover_agent.dir/main.c.o[0m
+[6.009s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.019s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_microxrcedds_c;rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.035s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[6.039s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_microxrcedds_cpp;rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.039s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.039s] -- Found micro_ros_utilities: 3.0.2 (/home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake)
+[6.046s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.053s] -- Configuring done
+[6.063s] [100%] [32m[1mLinking C executable string_subscriber[0m
+[6.075s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.078s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.081s] -- Generating done
+[6.084s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/static_type_handling/src/static_type_handling-build
+[6.136s] [100%] [32m[1mLinking C executable autodiscover_agent[0m
+[6.148s] [35m[1mConsolidate compiler generated dependencies of target static_type_handling[0m
+[6.149s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.157s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[6.184s] [ 50%] [32mBuilding C object CMakeFiles/static_type_handling.dir/main.c.o[0m
+[6.190s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[6.198s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[6.198s] [100%] Built target string_subscriber
+[6.208s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.215s] -- Configuring done
+[6.216s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[6.241s] -- Generating done
+[6.245s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/epoch_synchronization/src/epoch_synchronization-build
+[6.252s] [ 79%] [34m[1mPerforming install step for 'string_subscriber'[0m
+[6.253s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.260s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[6.261s] -- Found rclc: 4.0.2 (/home/stang/ros2_ws/install/rclc/share/rclc/cmake)
+[6.277s] -- Found rclc_parameter: 4.0.2 (/home/stang/ros2_ws/install/rclc_parameter/share/rclc_parameter/cmake)
+[6.283s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[6.287s] [100%] Built target autodiscover_agent
+[6.298s] -- Found std_msgs: 4.9.0 (/home/stang/ros2_ws/install/std_msgs/share/std_msgs/cmake)
+[6.300s] -- Configuring done
+[6.312s] [35m[1mConsolidate compiler generated dependencies of target epoch_synchronization[0m
+[6.312s] -- Found rmw_microxrcedds: 3.0.3 (/home/stang/ros2_ws/install/rmw_microxrcedds/share/rmw_microxrcedds/cmake)
+[6.315s] -- Found micro_ros_utilities: 3.0.2 (/home/stang/ros2_ws/install/micro_ros_utilities/share/micro_ros_utilities/cmake)
+[6.336s] [ 79%] [34m[1mPerforming install step for 'autodiscover_agent'[0m
+[6.342s] -- Configuring done
+[6.344s] [35m[1mConsolidate compiler generated dependencies of target string_subscriber[0m
+[6.353s] [ 50%] [32mBuilding C object CMakeFiles/epoch_synchronization.dir/main.c.o[0m
+[6.353s] -- Generating done
+[6.358s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/parameter_server/src/parameter_server-build
+[6.386s] [100%] Built target string_subscriber
+[6.386s] [100%] [32m[1mLinking C executable static_type_handling[0m
+[6.428s] [35m[1mConsolidate compiler generated dependencies of target autodiscover_agent[0m
+[6.438s] [36mInstall the project...[0m
+[6.458s] -- Install configuration: ""
+[6.462s] [100%] Built target autodiscover_agent
+[6.472s] [35m[1mConsolidate compiler generated dependencies of target parameter_server[0m
+[6.472s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_subscriber/string_subscriber
+[6.473s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/string_subscriber/string_subscriber" to ""
+[6.474s] -- Generating done
+[6.481s] -- Build files have been written to: /home/stang/ros2_ws/build/micro_ros_demos_rclc/multithread_publisher_subscriber/src/multithread_publisher_subscriber-build
+[6.482s] [100%] [32m[1mLinking C executable epoch_synchronization[0m
+[6.503s] [ 50%] [32mBuilding C object CMakeFiles/parameter_server.dir/main.c.o[0m
+[6.512s] [36mInstall the project...[0m
+[6.516s] [ 80%] [34m[1mCompleted 'string_subscriber'[0m
+[6.536s] -- Install configuration: ""
+[6.541s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/autodiscover_agent/autodiscover_agent
+[6.543s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/autodiscover_agent/autodiscover_agent" to ""
+[6.547s] [35m[1mConsolidate compiler generated dependencies of target multithread_publisher_subscriber[0m
+[6.581s] [100%] Built target static_type_handling
+[6.581s] [ 50%] [32mBuilding C object CMakeFiles/multithread_publisher_subscriber.dir/main.c.o[0m
+[6.590s] [ 80%] [34m[1mCompleted 'autodiscover_agent'[0m
+[6.600s] [ 82%] Built target string_subscriber
+[6.620s] [100%] Built target epoch_synchronization
+[6.621s] [ 82%] [34m[1mPerforming install step for 'static_type_handling'[0m
+[6.646s] [100%] [32m[1mLinking C executable parameter_server[0m
+[6.665s] [ 83%] [34m[1mPerforming install step for 'epoch_synchronization'[0m
+[6.672s] [ 86%] Built target autodiscover_agent
+[6.707s] [35m[1mConsolidate compiler generated dependencies of target static_type_handling[0m
+[6.740s] [100%] Built target static_type_handling
+[6.752s] [35m[1mConsolidate compiler generated dependencies of target epoch_synchronization[0m
+[6.774s] [100%] Built target parameter_server
+[6.776s] [100%] [32m[1mLinking C executable multithread_publisher_subscriber[0m
+[6.782s] [100%] Built target epoch_synchronization
+[6.790s] [36mInstall the project...[0m
+[6.809s] -- Install configuration: ""
+[6.811s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/static_type_handling/static_type_handling
+[6.812s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/static_type_handling/static_type_handling" to ""
+[6.816s] [ 86%] [34m[1mPerforming install step for 'parameter_server'[0m
+[6.836s] [36mInstall the project...[0m
+[6.853s] -- Install configuration: ""
+[6.855s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/epoch_synchronization/epoch_synchronization
+[6.855s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/epoch_synchronization/epoch_synchronization" to ""
+[6.859s] [ 86%] [34m[1mCompleted 'static_type_handling'[0m
+[6.900s] [35m[1mConsolidate compiler generated dependencies of target parameter_server[0m
+[6.900s] [ 87%] [34m[1mCompleted 'epoch_synchronization'[0m
+[6.901s] [100%] Built target multithread_publisher_subscriber
+[6.934s] [100%] Built target parameter_server
+[6.939s] [ 90%] Built target static_type_handling
+[6.951s] [ 91%] [34m[1mPerforming install step for 'multithread_publisher_subscriber'[0m
+[6.979s] [36mInstall the project...[0m
+[6.980s] [ 93%] Built target epoch_synchronization
+[6.998s] -- Install configuration: ""
+[7.002s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/parameter_server/parameter_server
+[7.003s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/parameter_server/parameter_server" to ""
+[7.029s] [35m[1mConsolidate compiler generated dependencies of target multithread_publisher_subscriber[0m
+[7.049s] [ 94%] [34m[1mCompleted 'parameter_server'[0m
+[7.061s] [100%] Built target multithread_publisher_subscriber
+[7.107s] [36mInstall the project...[0m
+[7.123s] [ 97%] Built target parameter_server
+[7.124s] -- Install configuration: ""
+[7.128s] -- Installing: /home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/multithread_publisher_subscriber/multithread_publisher_subscriber
+[7.129s] -- Set runtime path of "/home/stang/ros2_ws/build/micro_ros_demos_rclc/temp_install/multithread_publisher_subscriber/multithread_publisher_subscriber" to ""
+[7.177s] [ 98%] [34m[1mCompleted 'multithread_publisher_subscriber'[0m
+[7.255s] [100%] Built target multithread_publisher_subscriber
+[7.281s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/micro_ros_demos_rclc -- -j8 -l8
+[7.289s] Invoking command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_demos_rclc
+[7.316s] -- Install configuration: ""
+[7.317s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc
+[7.317s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_subscription
+[7.318s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_subscription/fragmented_subscription
+[7.318s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_subscriber
+[7.319s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_subscriber/configured_subscriber
+[7.319s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_subscriber
+[7.320s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_subscriber/complex_msg_subscriber
+[7.320s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher
+[7.321s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher/int32_publisher
+[7.321s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher_subscriber
+[7.322s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_publisher_subscriber/int32_publisher_subscriber
+[7.322s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_client
+[7.336s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_client/addtwoints_client
+[7.337s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_publisher
+[7.337s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_publisher/string_publisher
+[7.337s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/publisher_count
+[7.338s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/publisher_count/publisher_count
+[7.338s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/graph_visualizer
+[7.339s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/graph_visualizer/graph_visualizer
+[7.342s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/subscription_count
+[7.342s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/subscription_count/subscription_count
+[7.342s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_uros_agent
+[7.343s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_uros_agent/ping_uros_agent
+[7.343s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_subscriber
+[7.344s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_subscriber/int32_subscriber
+[7.344s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_multinode
+[7.345s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/int32_multinode/int32_multinode
+[7.345s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_server
+[7.346s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_server/fibonacci_action_server
+[7.346s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_publisher
+[7.347s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/complex_msg_publisher/complex_msg_publisher
+[7.347s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/static_type_handling
+[7.347s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/static_type_handling/static_type_handling
+[7.348s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_client
+[7.348s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fibonacci_action_client/fibonacci_action_client
+[7.349s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_subscriber
+[7.349s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/string_subscriber/string_subscriber
+[7.349s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/timer
+[7.350s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/timer/timer
+[7.350s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_publication
+[7.351s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/fragmented_publication/fragmented_publication
+[7.351s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/autodiscover_agent
+[7.351s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/autodiscover_agent/autodiscover_agent
+[7.352s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/parameter_server
+[7.352s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/parameter_server/parameter_server
+[7.352s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_pong
+[7.353s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/ping_pong/ping_pong
+[7.353s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/multithread_publisher_subscriber
+[7.354s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/multithread_publisher_subscriber/multithread_publisher_subscriber
+[7.354s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_publisher
+[7.355s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/configured_publisher/configured_publisher
+[7.355s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/epoch_synchronization
+[7.355s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/epoch_synchronization/epoch_synchronization
+[7.355s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_server
+[7.356s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/lib/micro_ros_demos_rclc/addtwoints_server/addtwoints_server
+[7.358s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/package_run_dependencies/micro_ros_demos_rclc
+[7.359s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/parent_prefix_path/micro_ros_demos_rclc
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/ament_prefix_path.sh
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/ament_prefix_path.dsv
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/path.sh
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/environment/path.dsv
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.bash
+[7.360s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.sh
+[7.361s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.zsh
+[7.361s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/local_setup.dsv
+[7.361s] -- Installing: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/package.dsv
+[7.362s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/ament_index/resource_index/packages/micro_ros_demos_rclc
+[7.362s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/cmake/micro_ros_demos_rclcConfig.cmake
+[7.362s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/cmake/micro_ros_demos_rclcConfig-version.cmake
+[7.363s] -- Up-to-date: /home/stang/ros2_ws/install/micro_ros_demos_rclc/share/micro_ros_demos_rclc/package.xml
+[7.368s] Invoked command in '/home/stang/ros2_ws/build/micro_ros_demos_rclc' returned '0': AMENT_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/visualization_msgs:/home/stang/ros2_ws/install/rclc_parameter:/home/stang/ros2_ws/install/sensor_msgs:/home/stang/ros2_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/install/rclc:/home/stang/ros2_ws/install/test_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/install/geometry_msgs:/home/stang/ros2_ws/install/example_interfaces:/home/stang/ros2_ws/install/std_msgs:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/install/rcl_interfaces:/home/stang/ros2_ws/install/microxrcedds_client:/home/stang/ros2_ws/install/complex_msgs:/home/stang/ros2_ws/install/action_msgs:/home/stang/ros2_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/install/microcdr:/home/stang/ros2_ws/install/micro_ros_utilities:/home/stang/ros2_ws/install/micro_ros_msgs:/home/stang/ros2_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_demos_rclc:/home/stang/ros2_ws/src/microros_ws/install/common_interfaces:/home/stang/ros2_ws/src/microros_ws/install/visualization_msgs:/home/stang/ros2_ws/src/microros_ws/install/test_msgs:/home/stang/ros2_ws/src/microros_ws/install/example_interfaces:/home/stang/ros2_ws/src/microros_ws/install/action_msgs:/home/stang/ros2_ws/src/microros_ws/install/unique_identifier_msgs:/home/stang/ros2_ws/src/microros_ws/install/trajectory_msgs:/home/stang/ros2_ws/src/microros_ws/install/stereo_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_srvs:/home/stang/ros2_ws/src/microros_ws/install/shape_msgs:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs:/home/stang/ros2_ws/src/microros_ws/install/nav_msgs:/home/stang/ros2_ws/src/microros_ws/install/diagnostic_msgs:/home/stang/ros2_ws/src/microros_ws/install/geometry_msgs:/home/stang/ros2_ws/src/microros_ws/install/actionlib_msgs:/home/stang/ros2_ws/src/microros_ws/install/std_msgs:/home/stang/ros2_ws/src/microros_ws/install/statistics_msgs:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_test_msg:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp_tests:/home/stang/ros2_ws/src/microros_ws/install/rmw_microxrcedds:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_cpp:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c_tests:/home/stang/ros2_ws/src/microros_ws/install/rosidl_typesupport_microxrcedds_c:/home/stang/ros2_ws/src/microros_ws/install/rosgraph_msgs:/home/stang/ros2_ws/src/microros_ws/install/rclc_parameter:/home/stang/ros2_ws/src/microros_ws/install/rclc:/home/stang/ros2_ws/src/microros_ws/install/composition_interfaces:/home/stang/ros2_ws/src/microros_ws/install/rcl_interfaces:/home/stang/ros2_ws/src/microros_ws/install/microxrcedds_client:/home/stang/ros2_ws/src/microros_ws/install/microcdr:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_utilities:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_setup:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_agent:/home/stang/ros2_ws/src/microros_ws/install/micro_ros_msgs:/home/stang/ros2_ws/src/microros_ws/install/lifecycle_msgs:/home/stang/ros2_ws/src/microros_ws/install/complex_msgs:/home/stang/ros2_ws/src/microros_ws/install/builtin_interfaces:/home/stang/ros2_ws/src/microros_ws/install/sensor_msgs_py:/opt/ros/humble LD_LIBRARY_PATH=/home/stang/ros2_ws/install/visualization_msgs/lib:/home/stang/ros2_ws/install/rclc_parameter/lib:/home/stang/ros2_ws/install/sensor_msgs/lib:/home/stang/ros2_ws/install/rmw_microxrcedds/lib:/home/stang/ros2_ws/install/rclc/lib:/home/stang/ros2_ws/install/test_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/lib:/home/stang/ros2_ws/install/geometry_msgs/lib:/home/stang/ros2_ws/install/example_interfaces/lib:/home/stang/ros2_ws/install/std_msgs/lib:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/lib:/home/stang/ros2_ws/install/rcl_interfaces/lib:/home/stang/ros2_ws/install/complex_msgs/lib:/home/stang/ros2_ws/install/action_msgs/lib:/home/stang/ros2_ws/install/unique_identifier_msgs/lib:/home/stang/ros2_ws/install/micro_ros_utilities/lib:/home/stang/ros2_ws/install/micro_ros_msgs/lib:/home/stang/ros2_ws/install/builtin_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stang/ros2_ws/install/visualization_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/test_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_cpp/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/example_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/std_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rosidl_typesupport_microxrcedds_c/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/rcl_interfaces/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/complex_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/action_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/unique_identifier_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/stang/ros2_ws/install/builtin_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/micro_ros_demos_rclc

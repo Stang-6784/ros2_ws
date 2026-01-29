@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+35f3dc2995528b209a4ef2e0fe05f561 CMakeFiles/static_type_handling_uninstall

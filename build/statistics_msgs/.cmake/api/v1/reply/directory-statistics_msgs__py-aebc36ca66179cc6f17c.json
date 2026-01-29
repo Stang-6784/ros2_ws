@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "statistics_msgs__py",
+		"source" : "/home/stang/ros2_ws/build/statistics_msgs/statistics_msgs__py"
+	}
+}

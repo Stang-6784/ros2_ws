@@ -1,0 +1,8 @@
+{
+  "package_name": "actionlib_msgs",
+  "non_idl_tuples": [
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/actionlib_msgs:msg/GoalID.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/actionlib_msgs:msg/GoalStatus.msg",
+    "/home/stang/ros2_ws/src/microros_ws/src/ros2/common_interfaces/actionlib_msgs:msg/GoalStatusArray.msg"
+  ]
+}

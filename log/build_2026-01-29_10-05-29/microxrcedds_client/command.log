@@ -1,0 +1,4 @@
+Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/microcdr:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j8 -l8
+Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/microcdr:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/stang/ros2_ws/build/microxrcedds_client -- -j8 -l8
+Invoking command in '/home/stang/ros2_ws/build/microxrcedds_client': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/microcdr:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client
+Invoked command in '/home/stang/ros2_ws/build/microxrcedds_client' returned '0': CMAKE_PREFIX_PATH=/home/stang/ros2_ws/install/microcdr:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/stang/ros2_ws/build/microxrcedds_client
